@@ -2,17 +2,33 @@
 
 [Try the graph comparison](https://sj2006-stack.github.io/spectra-3gpp/impact.html#cutoff) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare 523 questions](https://sj2006-stack.github.io/spectra-3gpp/compare.html)
 
-SPECTRA helps wireless validation engineers trace simulator inputs to a 3GPP edition, table and cell. SelfGraph extracts structured facts. HydraDB connects clauses, tables and cells.
+**Would you sign off on a satellite simulation if the engineer copied a valid number from the wrong frequency band?** SPECTRA helps wireless engineers check each input against the exact report edition, table, row and column before they approve a run.
 
-**The reader sees three passages.** [Ask for the scaling factor at 20 clusters](https://sj2006-stack.github.io/spectra-3gpp/compare.html#01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad). The reference ranks fourth with the structured control, fourth with direct cell access and fourth when table references are disabled. Following the reference to Table 7.5-4 moves it to third. Gemini cites that passage and answers **1.178**.
+3GPP publishes technical reports that describe how to model radio signals. Engineers use their tables to simulate conditions such as a building blocking the direct signal. A value can depend on the frequency band, the satellite’s angle above the horizon and the report edition. Changing one of those conditions can change which cell applies.
 
-**What changed across the official split?** The graph retrieved 414 of 523 mapped passages in the first three results versus 395 for the structured control, gaining 19 and losing none. With direct cell access retained, the gain was four net hits (five wins, one loss, p = 0.219). The V2 pipeline scored 35.65% exact versus 19.85% for vector RAG and statistically tied the structured control at 35.45%.
+## Why follow a link?
+
+[Try the 20-cluster question](https://sj2006-stack.github.io/spectra-3gpp/compare.html#01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad). Radio waves can bounce off buildings and reach an antenna by many paths. Engineers group similar paths into *clusters*. For 20 clusters, what number should the simulator use to calculate the vertical angles at which signals leave and arrive?
+
+1. **Search finds the explanation.** The paragraph points to Table 7.5-4. The structured search ranks the table fourth. Gemini gets only three excerpts, so it reports insufficient evidence.
+2. **The graph follows the citation.** SelfGraph structures the source material. SPECTRA uses HydraDB to follow the [saved path](spectra-v2/frozen/replayed-wins.json) from the paragraph to Table 7.5-4 and the passage containing it. That moves the table into third place.
+3. **The engineer can check the answer.** Gemini returns **1.178** and cites excerpt three. In the [recorded comparison](podium-review/neighbor_cases.json), the table ranked fourth both with direct cell access alone and with table references disabled.
+
+## How often does that help?
+
+On the official Telco-DPR test, the correct source reached the first three results for **414 of 523 questions** with the graph and 395 with structured search. The graph gained 19 and lost none. Giving the comparison system [the same direct cell access](spectra-v2/docs/graph-contribution.md) narrowed the difference to four net hits (five wins, one loss, p = 0.219).
+
+**Finding the source and reading it correctly are separate tests.** On 519 questions with answer labels, V2 matched the expected answer exactly **35.65%** of the time. Vector RAG, which selects passages by similarity to the question, scored **19.85%**. The stronger structured search scored **35.45%**, a statistical tie with V2. All used the same Gemini 3.5 Flash-Lite reader. V2 also checks candidate cells against the visible excerpts.
 
 **Where the gain went.** On the 19 retrieval gains, the graph produced nine exact answers versus one for the control. All nine cited the mapped passage. This subset was selected by retrieval outcome. Across the other 194 labeled questions with changed context, verified answers fell from 73 to 64. The full result was 172 versus 171 verified answers across 519 labels. [Reproduce the breakdown](podium-review/JUDGE-NOTES.md).
 
+## What would an engineer do with this?
+
 **Who would pay?** We propose a [$1,500 two-week pilot](https://sj2006-stack.github.io/spectra-3gpp/pilot.html) for a wireless validation lead. Compare 30 checks on one sheet, targeting 25% less review time, no additional errors and zero wrong-edition approvals. These are targets. No paid adoption is claimed.
 
-[**Wrong edition or wrong band?**](https://sj2006-stack.github.io/spectra-3gpp/impact.html) At 10° in Urban NLOS, the DS–ZSD correlation changed from 0.98 to 0.69. The baseline simulator matrix gives 0.68, exactly the Ka-band value. Of 77 changed S-band correlations, 52 baseline values matched neither S-band edition. All 52 matched their Ka-band counterparts. The [static audit](spectra-v2/docs/analysis-tools.md) joins coordinates by table, elevation and variable pair. It is separate from the HydraDB benchmark. All 77 proposed values match the corrected edition.
+[**Wrong edition or wrong band?**](https://sj2006-stack.github.io/spectra-3gpp/impact.html) Consider a satellite 10° above the horizon in a city where buildings block the direct signal. One input describes how the spread of signal arrival times varies with the spread of vertical departure angles (DS–ZSD correlation). For S-band, 3GPP corrected that value from **0.98 to 0.69**. The ns-3 simulator gave **0.68**, exactly the value for a different frequency band, Ka. That gives the reviewer a concrete next step. Check which band the code selects before updating the report edition.
+
+ Of 77 changed S-band correlations, 52 baseline values matched neither S-band edition. All 52 matched their Ka-band counterparts. The [static audit](spectra-v2/docs/analysis-tools.md) joins coordinates by table, elevation and variable pair. It is separate from the HydraDB benchmark. All 77 proposed values match the corrected edition.
 
 **Real-world check.** We independently verified an [existing ns-3 fix](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3096). Static comparison against four tables found 330 discrepancies in the reference revision and none in the proposed revision across 1,260 comparable values. The ns-3 developers authored the fix.
 

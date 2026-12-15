@@ -106,6 +106,10 @@ In the combined archive, `spectra/` is the V1 benchmark and `spectra-v2/` is thi
 
 ## How it works
 
+**What is in the graph?** Think of a technical report with clickable cross-references. A passage can point to a table in another passage. Within a table, each cell belongs to a row and a column. Those links let a reviewer trace a number back to the conditions that give it meaning. The [20-cluster example](../README.md#why-follow-a-link) shows how following one citation changes what the model gets to read.
+
+**When is a simple lookup enough?** In TR 38.811, Table 6.7.2-1a sends the reader to Table 6.6.2-1 for shadow fading, a measure of how signal strength varies with the surroundings. For a dense city, S-band, a clear line of sight and 10° elevation, the destination gives **3.5 dB**. Both HydraDB and a plain lookup following the same references solved [all 72 checks](../evidence/dependency/README.md). The useful part here is preserving the reference and the conditions so a reviewer can retrace the lookup. This separate diagnostic uses prepared questions and a deterministic reader.
+
 ```mermaid
 flowchart LR
     D[3GPP passages] --> S[MiniLM + BM25 + table matching]
