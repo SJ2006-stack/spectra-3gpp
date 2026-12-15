@@ -68,7 +68,7 @@ export function Edition() {
       <button aria-pressed={!ntnMode} onClick={()=>setNtnMode(false)}>38.901 · Scale factors</button>
       <button aria-pressed={ntnMode} onClick={()=>setNtnMode(true)}>38.811 · Satellite corrections</button>
     </div>
-    <p style={{marginBottom: 16}}><a href="./editions.html">Inspect all 375 version checks</a> · <a href="./walkthrough.mp4">Watch 60s demo</a> · <a href="./sample-audit.csv" download>Download 80 changes (CSV)</a></p>
+    <p style={{marginBottom: 16}}><a href="#analysis">Explore audits and results</a> · <a href="./editions.html">Inspect all 375 version checks</a> · <a href="./walkthrough.mp4">Watch 60s demo</a> · <a href="./sample-audit.csv" download>Download 80 changes (CSV)</a></p>
     {ntnMode ? <Satellite /> : <Terrestrial />}
   </div>;
 }

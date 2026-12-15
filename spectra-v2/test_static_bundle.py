@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from zipfile import ZipFile
 
-from static_bundle import LICENSES, build
+from static_bundle import ANALYSIS_PAGES, LICENSES, build
 
 
 class StaticBundleTests(unittest.TestCase):
@@ -17,6 +17,8 @@ class StaticBundleTests(unittest.TestCase):
             (offline / "SPECTRA.html").write_bytes(index)
             (offline / "pilot.html").write_bytes(pilot)
             (root / ".env").write_text("API_KEY=fixture")
+            for page in ANALYSIS_PAGES:
+                (offline / page).write_bytes(b'<a href="./SPECTRA.html#analysis">Return</a>')
             licenses = {}
             for name, package in LICENSES.items():
                 path = root / "web" / "node_modules" / package / "LICENSE"
@@ -33,6 +35,7 @@ class StaticBundleTests(unittest.TestCase):
                     {
                         "index.html": index,
                         "pilot.html": b'<a href="./index.html">Evidence workbench</a>',
+                        **{p: b'<a href="./index.html#analysis">Return</a>' for p in ANALYSIS_PAGES},
                         **licenses,
                     },
                 )

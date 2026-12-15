@@ -4,6 +4,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
+ANALYSIS_PAGES = ("review.html", "ns3.html", "compare.html", "cost.html", "breakdown.html", "report.html")
 LICENSES = {
     "geist": "@fontsource-variable/geist",
     "geist-mono": "@fontsource-variable/geist-mono",
@@ -31,6 +32,9 @@ def build(root: Path = ROOT, output: Path | None = None) -> Path:
     for asset in ('editions.html','sample-audit.csv','scope.txt','explorer.html','walkthrough.mp4'):
         if (offline/asset).is_file():
             entries[asset]=(offline/asset).read_bytes()
+    for page in ANALYSIS_PAGES:
+        if (offline / page).is_file():
+            entries[page] = (offline / page).read_bytes().replace(b'./SPECTRA.html', b'./index.html')
     modules = root / "web" / "node_modules"
     for name, package in LICENSES.items():
         entries[f"licenses/{name}.txt"] = (modules / package / "LICENSE").read_bytes()

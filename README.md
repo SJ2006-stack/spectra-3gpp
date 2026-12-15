@@ -2,6 +2,10 @@
 
 [Open the demo](https://sj2006-stack.github.io/spectra-3gpp/#edition) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare all 523 V1 questions](https://sj2006-stack.github.io/spectra-3gpp/explorer.html)
 
+[Trace CR0008 through ns-3](https://sj2006-stack.github.io/spectra-3gpp/ns3.html#impact) · [Open all six tools](https://sj2006-stack.github.io/spectra-3gpp/#analysis) · [Rebuild the analysis](spectra-v2/docs/analysis-tools.md)
+
+**Would an edition check alone explain the mismatch?** Of 77 changed S-band correlations, 52 baseline values matched neither edition. Filter those coordinates, export the review list and inspect the upstream revision. All 77 proposed values match the corrected edition.
+
 SPECTRA helps radio engineers check simulation inputs against the right 3GPP edition, table and configuration before sign-off. SelfGraph extracts structured facts, and HydraDB connects clauses, tables and cells. The public workbench uses recorded evidence and processes CSVs locally.
 
 **Prove It · HydraDB Hackathon** — On the official Telco-DPR split, V2 scored 35.65% exact accuracy against 19.85% for vector RAG with the same reader. The stronger structured control scored 35.45%. The graph retrieved 19 additional reference passages within three excerpts and lost none. Retaining direct cell access reduced that advantage to four net hits.

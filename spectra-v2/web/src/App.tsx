@@ -10,15 +10,17 @@ import { EvidencePane, Loading, SourceDialog } from './evidence';
 import { AnswerPanel, Benchmark, Comparison, Configurator } from './workspaces';
 
 import { Review } from './Review';
+import { Analysis } from './Analysis';
 import { Edition } from './Edition';
 import { Batch } from './Batch';
 import { Proof } from './Proof';
 
-type View = 'edition' | 'batch' | 'review' | 'proof' | 'investigate' | 'configure' | 'prove-it' | 'benchmark';
+type View = 'analysis' | 'edition' | 'batch' | 'review' | 'proof' | 'investigate' | 'configure' | 'prove-it' | 'benchmark';
 
 const navItems = [
   { id: 'review', label: 'Review', icon: CellSignalFull },
   { id: 'edition', label: 'Version check', icon: GitDiff },
+  { id: 'analysis', label: 'Analysis', icon: ChartBar },
   { id: 'batch', label: 'Audit CSV', icon: Database },
   { id: 'proof', label: 'Proof', icon: TreeStructure },
   { id: 'investigate', label: 'Investigate', icon: Compass },
@@ -31,6 +33,7 @@ const available = navItems.filter(item => !recorded || !['investigate','prove-it
 const headings: Record<View, { title: string; description: string }> = {
   review: { title: 'Review simulation inputs', description: 'Check each proposed value against the source. Resolve or flag exceptions before sign-off.' },
   edition: { title: 'Version check', description: 'Verify a simulation input against a specific edition of the standard.' },
+  analysis: { title: 'Evidence and analysis', description: 'Explore two completed runs and check how a simulator update changed the evidence.' },
   batch: { title: 'Audit simulation inputs', description: 'Check a sheet against 3GPP table cells. Your data stays in this browser.' },
   proof: { title: 'Proof', description: 'Explore recorded benchmark cases and check each answer against the source table.' },
   investigate: { title: 'Investigate a standard', description: 'Ask a 3GPP question and trace the answer back to the source.' },
@@ -235,6 +238,7 @@ export default function App() {
           <h1>{heading.title}</h1>
           <p>{heading.description}</p>
         </header>
+        {view === 'analysis' && <Analysis />}
         {view === 'review' && <Review />}
         {view === 'edition' && <Edition />}
         {view === 'batch' && <Batch />}

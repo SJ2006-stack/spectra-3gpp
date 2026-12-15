@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reader cost and accuracy | SPECTRA</title>
+<style>
+:root{color-scheme:dark;--navy:#0c172a;--panel:#14233a;--line:#30435c;--text:#ecf3fa;--muted:#b4c4d7;--teal:#6ee7d0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--text);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1220px;margin:auto;padding:28px clamp(16px,4vw,56px) 64px}
+a{color:var(--teal);text-underline-offset:4px}
+h1{font-size:clamp(2rem,5vw,3.75rem);line-height:1.06;letter-spacing:-.05em;margin:28px 0 10px}
+h2{font-size:1.15rem;margin:0 0 8px}
+p{margin:0;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:27px 0;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+label{font-weight:700;display:block;margin-bottom:5px}
+input{font:inherit;color:var(--text);background:var(--navy);padding:8px 10px;border:1px solid #647a96;border-radius:6px;width:160px}
+input:focus-visible,a:focus-visible,.table-wrap:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+section{margin-top:24px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line)}
+thead th{vertical-align:bottom;color:var(--muted);font-size:.82rem}
+tbody tr:last-child>*{border-bottom:0}
+th:first-child{text-align:left;white-space:nowrap}
+td{white-space:nowrap}
+.graph{background:#163339}
+small{font-size:.84rem;color:var(--muted)}
+.model{font-weight:400;color:var(--muted);margin-left:6px}
+.notes{max-width:78ch}
+.notes p + p{margin-top:8px}
+</style>
+</head>
+<body>
+<main>
+<a href="./index.html#analysis">← SPECTRA analysis</a>
+<h1>Reader cost and accuracy</h1>
+<p>Compare four retrieval methods with each of the two archived Gemini readers.</p>
+<div class="controls">
+<div><label for="volume">Question volume</label><input id="volume" type="number" min="1" max="1000000000" step="1" value="10000" aria-describedby="volume-help"></div>
+<p id="volume-help">Enter 1 to 1 billion questions to project reader spend at the archived average.</p>
+</div>
+<div id="results"></div>
+<noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+<section class="notes" aria-labelledby="assumptions">
+<h2 id="assumptions">How estimates are calculated</h2>
+<p>Spend uses archived token-based reader estimates in USD. Actual billed costs may differ. Each average includes all 523 questions, including abstentions and four questions without labels. Projected spend multiplies the average by your volume and assumes the same question mix and rates.</p>
+<p>Accuracy uses the 519 labeled questions. An exact answer with a mapped citation matches the reference answer and cites the passage mapped to the question. Cost per cited exact divides total reader cost for all 523 questions by the number of these results. Archived p50 and p95 report end-to-end latency per question, including retrieval.</p>
+<p>The estimate excludes infrastructure, indexing and human review labor. The runs provide no measurement of labor savings.</p>
+</section>
+</main>
+<script id="archive" type="application/json">[{"name":"V1","model":"gemini-3.1-flash-lite","arms":[{"name":"Vector","cost":0.16880975,"exact":108,"cited":93,"p50":1949.2,"p95":6297.24},{"name":"Hybrid","cost":0.16873575,"exact":141,"cited":129,"p50":2135.96,"p95":8331.77},{"name":"Graph-off","cost":0.17372525,"exact":181,"cited":170,"p50":1898.98,"p95":7207.21},{"name":"Graph","cost":0.17397225,"exact":185,"cited":173,"p50":2251.97,"p95":7409.06}]},{"name":"V2","model":"gemini-3.5-flash-lite","arms":[{"name":"Vector","cost":0.200574,"exact":103,"cited":92,"p50":2110.18,"p95":5858.16},{"name":"Hybrid","cost":0.20181759999999999,"exact":141,"cited":127,"p50":2019.81,"p95":5868.23},{"name":"Graph-off","cost":0.20852679999999998,"exact":184,"cited":171,"p50":2192.92,"p95":5969.03},{"name":"Graph","cost":0.21126789999999998,"exact":185,"cited":172,"p50":3920.57,"p95":9805.38}]}]</script>
+<script>
+const editions = JSON.parse(document.querySelector("#archive").textContent);
+const volume = document.querySelector("#volume");
+const results = document.querySelector("#results");
+const usd = (value, digits) => new Intl.NumberFormat("en-US", {
+  style: "currency", currency: "USD", minimumFractionDigits: digits, maximumFractionDigits: digits
+}).format(value);
+const rate = count => `${(count / 519 * 100).toFixed(1)}%`;
+const seconds = ms => `${(ms / 1000).toFixed(2)} s`;
+
+results.innerHTML = editions.map(({name, model, arms}) => `
+<section aria-labelledby="${name}">
+<h2 id="${name}">${name} <span class="model">${model}</span></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-labelledby="${name}">
+<table aria-labelledby="${name}">
+<thead><tr><th scope="col">Retrieval</th><th scope="col">Exact</th><th scope="col">Exact + mapped citation</th>
+<th scope="col">Estimated cost / question</th><th scope="col">Estimated cost / cited exact</th>
+<th scope="col">Latency p50 / p95</th><th scope="col">Projected reader spend</th></tr></thead>
+<tbody>${arms.map(arm => `
+<tr class="${arm.name === "Graph" ? "graph" : ""}"><th scope="row">${arm.name}</th>
+<td>${rate(arm.exact)}<br><small>${arm.exact} / 519</small></td>
+<td>${rate(arm.cited)}<br><small>${arm.cited} / 519</small></td>
+<td>${usd(arm.cost / 523, 6)}</td><td>${usd(arm.cost / arm.cited, 6)}</td>
+<td>${seconds(arm.p50)} / ${seconds(arm.p95)}</td><td data-cost="${arm.cost}"></td></tr>`).join("")}</tbody>
+</table>
+</div>
+</section>`).join("");
+
+function updateSpend() {
+  const count = volume.valueAsNumber;
+  const valid = volume.validity.valid && Number.isInteger(count);
+  volume.setAttribute("aria-invalid", String(!valid));
+  for (const cell of results.querySelectorAll("[data-cost]")) {
+    cell.textContent = valid ? usd(Number(cell.dataset.cost) / 523 * count, count < 100 ? 4 : 2) : "—";
+  }
+}
+
+volume.addEventListener("input", updateSpend);
+updateSpend();
+</script>
+</body>
+</html>

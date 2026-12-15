@@ -9,6 +9,7 @@ os.environ['SPECTRA_RECORDED']='1'
 os.environ.pop('SPECTRA_V1_RESULTS',None)
 import app
 from corpus import ROOT
+from static_bundle import ANALYSIS_PAGES
 
 
 def build():
@@ -36,8 +37,11 @@ def build():
     (target/'ambiguity.html').write_text((dist/'ambiguity.html').read_text().replace('href="./"','href="./SPECTRA.html"'))
     for asset in ('editions.html','sample-audit.csv','scope.txt','explorer.html','walkthrough.mp4'):
         (target/asset).write_bytes((dist/asset).read_bytes())
+    for name in ANALYSIS_PAGES:
+        html = (dist / name).read_text().replace('./index.html', './SPECTRA.html')
+        (target / name).write_text(html)
     with ZipFile(ROOT/'SPECTRA-offline.zip','w',ZIP_DEFLATED) as z:
-        for name in ('SPECTRA.html','pilot.html','ambiguity.html','editions.html','sample-audit.csv','scope.txt','explorer.html','walkthrough.mp4'):
+        for name in (*ANALYSIS_PAGES,'SPECTRA.html','pilot.html','ambiguity.html','editions.html','sample-audit.csv','scope.txt','explorer.html','walkthrough.mp4'):
             z.write(target/name,name)
         for f in (ROOT/'web/node_modules/@fontsource-variable').glob('*/LICENSE*'):
             z.write(f,'licenses/'+f.parent.name+'.txt')

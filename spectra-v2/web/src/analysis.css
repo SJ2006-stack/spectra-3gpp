@@ -1,0 +1,27 @@
+.analysis-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;max-width:1180px}
+.analysis-grid h2{margin:0;letter-spacing:-.035em;line-height:1.22}
+.analysis-grid p,.analysis-links span{font-size:14px;line-height:1.55;color:var(--muted)}
+.revision-highlight,.queue-study{padding:clamp(20px,2.3vw,34px)}
+.revision-highlight>span{display:block;color:var(--teal);font:600 12px var(--mono);letter-spacing:.05em;margin-bottom:21px}
+.revision-highlight h2{font-size:clamp(23px,2vw,31px)}
+.revision-totals{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin:24px 0;padding:20px 0;border-block:1px solid var(--border)}
+.revision-totals small{display:block;font-size:13px}
+.revision-totals strong{font:600 34px var(--mono);color:var(--ink);margin-right:4px}
+.revision-totals div:last-child strong{color:var(--teal)}
+.revision-highlight a{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:white;padding:12px 17px;border-radius:7px;font-size:14px;font-weight:600;text-decoration:none}
+.revision-highlight a:hover{background:var(--blue-ink)}
+.revision-highlight .audit-note{font-size:12px;margin:17px 0 0}
+.analysis-links{display:grid;align-content:stretch;overflow:hidden}
+.analysis-links a{display:grid;align-items:center;grid-template-columns:24px 1fr 18px;gap:15px;padding:17px 23px;color:var(--ink);text-decoration:none}
+.analysis-links a+a{border-top:1px solid var(--border)}
+.analysis-links a:hover,.analysis-links a:focus-visible{background:var(--blue-light)}
+.analysis-links svg{color:var(--blue)}
+.analysis-links span{display:block;margin-top:4px;font-size:13px}
+.queue-study{grid-column:1/-1}
+.queue-study h2{display:flex;gap:10px;align-items:center;font-size:19px}
+.queue-study>div{display:grid;grid-template-columns:190px 1fr 48px;align-items:center;gap:12px;font-size:14px;margin:12px 0}
+.queue-study>div>div{height:12px;background:var(--light-border)}
+.queue-study i{display:block;height:100%;background:var(--teal)}
+.queue-study>div:last-of-type i{background:#7088a5}
+.queue-study p:last-child{margin-bottom:0;font-size:13px}
+@media(max-width:1000px){.analysis-grid{grid-template-columns:1fr}.analysis-links a{padding:16px}.queue-study>div{grid-template-columns:1fr 45px;gap:6px}.queue-study>div>span{grid-column:1/-1}}
