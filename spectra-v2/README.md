@@ -157,7 +157,7 @@ To reproduce the complete V1 statistics from the sibling checkout or the V1 arch
 .venv/bin/python full_stats.py ../spectra/results/answers.jsonl
 ```
 
-With live dependencies ready, choose a fresh run. Hosted calls may incur charges.
+The [repository root](../README.md#run-the-submission-from-the-repository-root) runs the full V2 submission with `make eval`. The following development targets apply only when running commands **inside spectra-v2/**. Hosted calls may incur charges.
 
 - `make eval` runs all 523 retrieval questions and 980 reader requests across 245 questions in `rerun-245/`.
 - `make full` runs all 523 questions for both stages with 2,092 reader requests in `rerun-523/`.

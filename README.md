@@ -43,13 +43,17 @@ Graph versus vector RAG yielded 96 wins and 14 losses (+15.80 percentage points,
 
 The graph arm includes an additional visible-cell check. The comparison measures the whole pipeline. The recorded demo retains a historical 245-question V2 snapshot. The two versions use different readers.
 
-## Replay without a reader key
+## Run the submission from the repository root
 
-Install uv, Python 3.12, Node.js 22+, npm and Make. Run these commands in the extracted directory.
+Install Make, uv and Python 3.12. Run `make eval` from a fresh checkout. It sets up the Python dependencies. With no Gemini key it recomputes the V2 benchmark from the 2,092 recorded responses and per-question rankings, including accuracy, citation checks, cost, mean and p95 latency, paired comparisons and the retrieval breakdown. It also counts the saved neighbor ablations and ns-3 source comparisons. Recorded times and token costs are historical observations.
 
-```sh
-make setup
-make verify
-```
+**Fresh inference costs money.** With Docker running and `GEMINI_KEY_FILE` set to a private key file outside the repository, the same `make eval` command additionally builds the HydraDB index and runs 523 questions across four methods using Gemini 3.5 Flash-Lite. It writes new traces to `spectra-v2/rerun-523/` and computes a separate live report. Allow quota for 2,092 reader requests plus retries. New model outputs and timings can vary. Run from a clean checkout to avoid overwriting an existing rerun. V1 and V2 share Docker ports and a container name, so use separate live environments.
 
-For fresh inference, `make eval` runs all 523 V2 questions across four methods. Use Docker and set GEMINI_KEY_FILE to a file containing the Gemini key first. This can incur charges for 2,092 calls. Use `make eval VERSION=v1` to rerun the earlier reader in a separate working copy. Each full run requires its own model quota. Use `make verify` to replay both saved runs without a key. The two live versions use the same default Docker name and ports, so use separate environments for their live indexes.
+| Root command | Purpose |
+|---|---|
+| `make eval LIVE=0` | Force archive-only scoring even with a key set |
+| `make eval LIVE=1` | Require a key and run fresh V2 inference after scoring the archive |
+| `make eval VERSION=v1` | Use the earlier reader, with the same key selection rules |
+| `make setup && make verify` | Replay supplemental studies and frozen hashes, including the historical 245-question checkpoint. Setup also needs Node.js 22+ and npm. |
+
+[Rebuild the static source comparison from pinned inputs](spectra-v2/docs/analysis-tools.md) · [Review the full split and its caveats](spectra-v2/docs/results.md#v2-full-run)
