@@ -82,6 +82,12 @@ export const recorded = (window as Window & {spectraData?: Record<string, unknow
 
 export async function json<T>(path: string, payload?: object, signal?: AbortSignal): Promise<T> {
   if (recorded) {
+    const url = (window as Window & { spectraFiles?: Record<string,string> }).spectraFiles?.[path];
+    if (!(path in recorded) && url) {
+      const response = await fetch(url, { signal });
+      if (!response.ok) throw new Error('Could not load the archived results.');
+      recorded[path] = await response.json();
+    }
     if (!(path in recorded)) throw new Error('Start the local app to run a new question.');
     return recorded[path] as T;
   }

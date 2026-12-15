@@ -1,6 +1,6 @@
 # SPECTRA · 3GPP engineering review
 
-[Try the graph comparison](https://sj2006-stack.github.io/spectra-3gpp/impact.html#cutoff) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare 523 questions](https://sj2006-stack.github.io/spectra-3gpp/compare.html)
+[Open the guided demo](https://spectra-live.shrianshjaiswal.me/) · [Try the graph comparison](https://sj2006-stack.github.io/spectra-3gpp/impact.html#cutoff) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare 523 questions](https://sj2006-stack.github.io/spectra-3gpp/compare.html)
 
 **Would you sign off on a satellite simulation if the engineer copied a valid number from the wrong frequency band?** SPECTRA helps wireless engineers check each input against the exact report edition, table, row and column before they approve a run.
 

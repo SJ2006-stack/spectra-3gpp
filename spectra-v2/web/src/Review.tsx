@@ -86,9 +86,9 @@ export function Review() {
 
   return <>
     <section className="rv" aria-label="Simulation assumption review">
-      <div className="rv-line">
+      <div className="rv-line rv-toolbar">
         <div><strong>Recorded sample · 3GPP simulation · Local review</strong>
-          <p role="status">{items.length - pending} of {items.length} reviewed · {entries.filter(e => e.decision === 'Flagged').length} flagged</p>
+          <p role="status"><progress aria-label="Review progress" max={items.length} value={items.length - pending} />{items.length - pending} of {items.length} reviewed · {entries.filter(e => e.decision === 'Flagged').length} flagged</p>
         </div>
         <div className="rv-actions">
           <button onClick={download}><DownloadSimple /> Export review JSON</button>
@@ -99,8 +99,8 @@ export function Review() {
       <div className="rv-grid">
         <div className="rv-list" aria-label="Assumptions" role="group">
           {items.map((row, i) => <button key={row.id} aria-pressed={index === i} onClick={() => select(i)}>
-            <strong>{row.parameter}</strong>
-            <span>{row.scenario}</span>
+            <span className="rv-id">{row.id}</span>
+            <strong>{row.scenario}</strong>
             <span className="rv-line"><b data-status={compare(row, entries[i]).status}>{labels[compare(row, entries[i]).status]}</b>{entries[i].decision}</span>
           </button>)}
         </div>
@@ -108,8 +108,8 @@ export function Review() {
           <div className="rv-line">
             <h2>{item.parameter}</h2><b data-status={comparison.status}>{labels[comparison.status]}</b>
           </div>
-          <p>{item.scenario}</p>
-          <div className="rv-pair">
+          <p className="rv-scenario">{item.id} · {item.scenario}</p>
+          <div className="rv-pair" data-result={comparison.status}>
             <div><label>Proposed setting (kHz)
               <input type="number" step="any" min="0" required value={comparison.value}
                 aria-invalid={!comparison.valid} onChange={e => update({
@@ -122,25 +122,24 @@ export function Review() {
           </div>
           {comparison.status === 'ambiguous' && <p>Flag this assumption and request the configuration type before approval.</p>}
           {comparison.status === 'conflict' && <p>Correct the proposed input or flag the discrepancy for review.</p>}
-          <h3>Graph path</h3>
+          <SourceExcerpt item={item} />
+          <details className="rv-trace">
+            <summary>Graph path</summary>
           <div className="rv-path">{item.path.map((part, i) => <span key={i}>
             {i > 0 && <ArrowRight aria-hidden="true" />} {part}
           </span>)}</div>
-          <figure>
-            <blockquote>{item.quote}</blockquote>
-            <figcaption>{item.source}</figcaption>
-          </figure>
+          </details>
           <label>Reviewer notes
             <textarea rows={3} value={entry.notes} onChange={e => update({ notes: e.target.value })}
               placeholder="Record a justification or describe what needs checking." />
           </label>
-          <div className="rv-line">
+          <div className="rv-line rv-decisions">
             <div className="rv-actions">
-              <button disabled={comparison.status !== 'match'} aria-pressed={entry.decision === 'Approved'} onClick={() => update({ decision: 'Approved' })}><Check /> Approve</button>
-              <button disabled={!comparison.valid} aria-pressed={entry.decision === 'Flagged'} onClick={() => update({ decision: 'Flagged' })}><Flag /> Flag</button>
+              <button disabled={comparison.status !== 'match'} className="rv-approve" aria-pressed={entry.decision === 'Approved'} onClick={() => update({ decision: 'Approved' })}><Check /> Approve</button>
+              <button className="rv-flag" disabled={!comparison.valid} aria-pressed={entry.decision === 'Flagged'} onClick={() => update({ decision: 'Flagged' })}><Flag /> Flag</button>
               {entry.decision !== 'Pending' && <button onClick={() => update({ decision: 'Pending' })}>Reopen</button>}
             </div>
-            {other >= 0 && <button onClick={() => select(other)}>Next pending <ArrowRight /></button>}
+            {other >= 0 && <button className="rv-next" onClick={() => select(other)}>Next pending <ArrowRight /></button>}
           </div>
           <p role="status">{entry.decision}{!warning && ' · Settings, notes and decisions save in this browser only.'}</p>
         </article>
@@ -193,4 +192,22 @@ export function Review() {
       })}
     </section>
   </>;
+}
+
+function SourceExcerpt({ item }: { item: Item }) {
+  const lines = item.quote.trim().split('\n');
+  const [headers, values] = lines.slice(0, 2).map(line => line.split('|').map(part => part.trim()));
+  const column = item.path[6]?.split(' / ').at(-1);
+  const canTabulate = lines.length === 3 && headers.length > 1 && headers.length === values?.length;
+  return <figure>
+    <figcaption>{item.source}</figcaption>
+    {canTabulate ? <table>
+      <caption>{lines[2]}</caption>
+      <thead><tr>{headers.map((label, i) =>
+        <th key={i} scope="col" data-selected={label === column}>{label}</th>)}</tr></thead>
+      <tbody><tr>{values.map((value, i) => i === 0
+        ? <th key={i} scope="row">{value}</th>
+        : <td key={i} data-selected={headers[i] === column}>{value}</td>)}</tr></tbody>
+    </table> : <blockquote>{item.quote}</blockquote>}
+  </figure>;
 }

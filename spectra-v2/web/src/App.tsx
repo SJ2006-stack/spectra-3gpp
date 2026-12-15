@@ -9,13 +9,14 @@ import type { Arm, Doc, Highlight, Result, Status } from './api';
 import { EvidencePane, Loading, SourceDialog } from './evidence';
 import { AnswerPanel, Benchmark, Comparison, Configurator } from './workspaces';
 
+import Home, { Wordmark } from './Home';
 import { Review } from './Review';
 import { Analysis } from './Analysis';
 import { Edition } from './Edition';
 import { Batch } from './Batch';
 import { Proof } from './Proof';
 
-type View = 'analysis' | 'edition' | 'batch' | 'review' | 'proof' | 'investigate' | 'configure' | 'prove-it' | 'benchmark';
+type View = 'home' | 'analysis' | 'edition' | 'batch' | 'review' | 'proof' | 'investigate' | 'configure' | 'prove-it' | 'benchmark';
 
 const navItems = [
   { id: 'review', label: 'Review', icon: CellSignalFull },
@@ -31,6 +32,7 @@ const navItems = [
 
 const available = navItems.filter(item => !recorded || !['investigate','prove-it'].includes(item.id));
 const headings: Record<View, { title: string; description: string }> = {
+  home: { title: 'SPECTRA', description: '' },
   review: { title: 'Review simulation inputs', description: 'Check each proposed value against the source. Resolve or flag exceptions before sign-off.' },
   edition: { title: 'Version check', description: 'Verify a simulation input against a specific edition of the standard.' },
   analysis: { title: 'Evidence and analysis', description: 'Explore two completed runs and check how a simulator update changed the evidence.' },
@@ -44,16 +46,14 @@ const headings: Record<View, { title: string; description: string }> = {
 
 function getView(): View {
   const hash = window.location.hash.slice(1);
+  if (hash === 'home' || (recorded && !hash && !window.location.search.includes('case='))) return 'home';
   if (!hash && new URLSearchParams(window.location.search).has('case')) return 'proof';
   return available.find(item => item.id === hash)?.id ?? 'review';
 }
 
 function Sidebar({ view, status }: { view: View; status: Status | null | undefined }) {
   return <aside className="sidebar">
-    <a href="#review" className="brand" aria-label="SPECTRA investigate">
-      <span className="brand-mark" aria-hidden="true"><CellSignalFull size={26} weight="bold" /></span>
-      <span><strong>SPECTRA</strong><small>Standards workbench</small></span>
-    </a>
+    <Wordmark />
     <div className="sidebar-main">
       <span className="nav-label">Workspace</span>
       <nav aria-label="Workspace">{available.map(({ id, label, icon: Icon }) => (
@@ -223,6 +223,7 @@ export default function App() {
     window.location.hash = 'prove-it';
   }
 
+  if (view === 'home') return <Home />;
   const heading = headings[view];
   const activeNav = available.find(item => item.id === view);
   return <div className="shell">
