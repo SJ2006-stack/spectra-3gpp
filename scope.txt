@@ -1,0 +1,13 @@
+SPECTRA  /  20-minute scoping review
+
+Use public data only. Keep proprietary configurations and credentials out of the example.
+1. Which simulator build and public reference configuration should we reproduce?
+2. What two 3GPP report versions are in scope?
+3. Which input should we trace first? Include the value, units and scenario.
+4. When is the next sign-off, and who approves the result?
+5. How many checks needed rework last time? What evidence was required?
+
+Decision after the call
+Agree on a supported sample and named reviewer before proposing a paid audit.
+The proposed fee is $1,500 for two weeks and up to 30 agreed checks.
+No customer has committed to this price. This file is local and sends nothing.
