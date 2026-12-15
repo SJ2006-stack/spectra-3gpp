@@ -1,5 +1,7 @@
 # SPECTRA: check simulation inputs against the right 3GPP version
 
+[V2 submission results](../README.md#v2-results) · [Architecture](../ARCHITECTURE.md) · [Guided tour](DEMO.md)
+
 [Open the recorded demo](https://sj2006-stack.github.io/spectra-3gpp/#edition) · [Audit a sheet locally](https://sj2006-stack.github.io/spectra-3gpp/#batch) · [Pilot scope](https://sj2006-stack.github.io/spectra-3gpp/pilot.html)
 
 [60-second walkthrough](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare all 523 V1 questions](https://sj2006-stack.github.io/spectra-3gpp/explorer.html) · [Inference costs and pilot economics](docs/cost-study.md) · [Routing experiment](docs/routing-results.md)
@@ -16,10 +18,10 @@ Status: a hackathon research prototype. There are no customers and no outreach r
 |---|---|---|
 | HydraDB + SelfGraph used | [Retrieval results](frozen/retrieval.json), [path audit](docs/graph-audit.md), [How it works](#how-it-works) | Graph arm = Graph-off + HydraDB paths |
 | Public benchmark, official split | Telco-DPR, 523 test questions, [manifest](data/manifest.json), [split audit](split_audit.py) | Official test IDs all retained |
-| Beat vector RAG | Retrieval and answers below, [retrieval](frozen/retrieval.json), [V1 report](docs/results.md) | Yes, both |
+| Beat vector RAG | Retrieval and answers below, [retrieval](frozen/retrieval.json), [V2 report](docs/results.md#v2-full-run) | Yes, both |
 | Fair controls | Graph-off (hybrid plus table and row matching) with the same three-passage reader budget; [paired analysis](frozen/paired-top3.json), [cell ablation](frozen/no-cells.jsonl) | Retrieval: graph wins. Answers: tie with the control |
-| Latency and cost | [V1 report](docs/results.md), [V2 timing](docs/latency.md), [checkpoint profile](docs/checkpoint-profile.json) | Graph retrieval is slower |
-| `make eval` | [Reproduce](#reproduce-the-comparison) | Needs Docker and a reader key |
+| Latency and cost | [Full V2 timing and costs](docs/results.md#v2-full-run) | Graph retrieval is slower |
+| Root `make eval` | [Run from the repository root](../README.md#run-the-submission-from-the-repository-root) | Replay with `LIVE=0` for free. Fresh inference requires Docker and Gemini. |
 | Buyer and go-to-market | [Buyers](docs/buyers.md), [market](docs/market.md), [public signals](../GTM-public-signals.md) | Hypotheses, nothing validated |
 
 ## Headline
