@@ -18,14 +18,22 @@ test:
 	"$(PY)" -m pytest -q evidence/dependency/test_flat.py
 	$(MAKE) -C spectra test PY="$(PY)"
 	$(MAKE) -C spectra-v2 test PY="$(PY)"
-VERSION ?= v1
+VERSION ?= v2
+EVAL_PY = $(PY)
+ifeq ($(origin PY),file)
+EVAL_PY = ../spectra-v2/.venv/bin/python
+eval: eval-python
+.PHONY: eval-python
+eval-python:
+	$(MAKE) -C spectra-v2 setup-python
+endif
 eval:
 ifeq ($(VERSION),v2)
-	$(MAKE) -C spectra-v2 full PY="$(PY)"
+	$(MAKE) -C spectra-v2 full PY="$(EVAL_PY)"
 else ifeq ($(VERSION),v1)
-	@test ! -e rerun-v1 || (echo 'rerun-v1 already exists. Use a new extraction for a fresh benchmark.' && exit 1)
-	cp -R spectra rerun-v1
-	$(MAKE) -C rerun-v1 eval PY="$(PY)"
+	@mkdir rerun-v1 || (echo 'Use a new extraction for a fresh V1 benchmark.' && exit 1)
+	cp -R spectra/. rerun-v1/
+	$(MAKE) -C rerun-v1 eval PY="$(EVAL_PY)"
 else
 	$(error Set VERSION to v1 or v2)
 endif

@@ -138,7 +138,7 @@ footer p{max-width:90ch}
 </head>
 <body>
 <header><div class="wrap">
-<a href="./index.html#analysis">← SPECTRA</a> · <a href="#impact">Trace CR0008</a> · <a href="./report.html">Audit report</a>
+<a href="./index.html#analysis">← SPECTRA</a> · <a href="./impact.html">Trace one cell</a> · <a href="#impact">Export CR0008 checks</a> · <a href="./report.html">Audit report</a>
 <h1>ns-3 before and after</h1>
 <p>Compare the baseline with upstream merge request !3096 against the Urban and Suburban NLOS tables in 3GPP TR 38.811 v15.4.0.</p>
 </div></header>

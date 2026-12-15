@@ -21,7 +21,7 @@ export function Analysis() {
         <div><small>Proposed fix</small><strong>0</strong> differences</div>
       </div>
       <a href="./ns3.html">Inspect the 1,260 checks <ArrowRight size={17}/></a>
-      <p><a href="./ns3.html#impact">Trace CR0008 through 77 changed cells <ArrowRight size={17}/></a></p>
+      <p><a href="./impact.html">Trace CR0008 through 77 changed cells <ArrowRight size={17}/></a></p>
       <p className="audit-note">Static comparison of source values. Upstream developers proposed the fix in merge request !3096. Simulation output was outside the audit.</p>
     </section>
     <nav className="panel analysis-links" aria-label="Analysis tools">

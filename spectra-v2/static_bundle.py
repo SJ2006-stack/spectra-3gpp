@@ -4,7 +4,7 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
-ANALYSIS_PAGES = ("review.html", "ns3.html", "compare.html", "cost.html", "breakdown.html", "report.html")
+ANALYSIS_PAGES = ("impact.html", "review.html", "ns3.html", "compare.html", "cost.html", "breakdown.html", "report.html")
 LICENSES = {
     "geist": "@fontsource-variable/geist",
     "geist-mono": "@fontsource-variable/geist-mono",

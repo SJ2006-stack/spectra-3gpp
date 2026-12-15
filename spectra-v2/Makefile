@@ -1,9 +1,10 @@
 PY=.venv/bin/python
 .PHONY: setup web index serve demo test eval full verify fresh
-setup:
-	uv venv --allow-existing --python 3.12
-	uv pip install -r requirements.txt
-	$(MAKE) web
+setup: setup-python web
+.PHONY: setup-python
+setup-python:
+	uv venv --allow-existing --python 3.12 .venv
+	uv pip install --python .venv/bin/python -r requirements.txt
 web:
 	cd web && npm ci && npm run build
 index:
@@ -18,7 +19,9 @@ test:
 	$(PY) -m pytest -q
 eval: COUNT=245
 full: COUNT=523
-eval full: index
+eval full:
+	@mkdir rerun-$(COUNT) || (echo 'Move the existing rerun-$(COUNT) directory to preserve it before starting a fresh benchmark.' && exit 1)
+	$(MAKE) index
 	SPECTRA_RESULTS=rerun-$(COUNT) $(PY) -u evaluate.py --retrieval --limit 523
 	SPECTRA_RESULTS=rerun-$(COUNT) $(PY) -u evaluate.py --limit $(COUNT)
 	$(PY) paired_retrieval.py rerun-$(COUNT)

@@ -1,6 +1,6 @@
 # From a standards correction to a simulator check
 
-[Inspect CR0008](https://sj2006-stack.github.io/spectra-3gpp/ns3.html#impact) or open ns3.html from the offline bundle. Choose **Matches neither** to export the coordinates that an edition check alone cannot explain.
+[Inspect CR0008](https://sj2006-stack.github.io/spectra-3gpp/impact.html) or open ns3.html from the offline bundle. Choose **Matches neither** to export the coordinates that an edition check alone cannot explain.
 
 The [verified changes](../../evidence/38811/changes.csv) identify 77 correlations in TR 38.811 Table 6.7.2-4a. We join by table, elevation and unordered variable pair because correlation matrices are symmetric. We check both ns-3 revisions against v15.4.0 and compare the baseline against v15.3.0 at the [audit precision](../../evidence/ns3-official/REPORT.md).
 
@@ -15,6 +15,7 @@ python review_yield.py >docs/review-yield.json
 for tool in review compare breakdown cost report; do python "build_${tool}_ui.py" || exit 1; done
 python build_ns3_ui.py /path/to/38811-f40.zip /path/to/three-gpp-channel-model.cc
 (cd web && npm ci && npm run build)
+python build_impact_ui.py
 python offline.py
 python static_bundle.py
 ```
