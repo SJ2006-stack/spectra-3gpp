@@ -1,0 +1,44 @@
+{
+  "questions": 523,
+  "frozen_fingerprint": "860aadcc53d91876930abec5a7ee06975b36754a35bf5b801eccee08f8676f9f",
+  "frozen_timings": {
+    "graph": {
+      "p50_ms": 573.86,
+      "p95_ms": 7121.11
+    },
+    "graph_off": {
+      "p50_ms": 7.4,
+      "p95_ms": 21.09
+    }
+  },
+  "measurement_host": {
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "logical_cpus": 8
+  },
+  "experiment": {
+    "timings": {
+      "fresh_graph": {
+        "p50_ms": 397.61,
+        "p95_ms": 4014.05
+      },
+      "cached_graph": {
+        "p50_ms": 385.04,
+        "p95_ms": 3966.01
+      },
+      "fresh_control": {
+        "p50_ms": 7.08,
+        "p95_ms": 13.37
+      }
+    },
+    "differences": {
+      "cached_vs_fresh": [],
+      "fresh_vs_frozen": [],
+      "cached_vs_frozen": []
+    },
+    "cache": {
+      "hits": 74,
+      "misses": 4930
+    }
+  }
+}

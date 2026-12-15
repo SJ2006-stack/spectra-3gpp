@@ -1,0 +1,178 @@
+[
+  {
+    "scs": 15,
+    "kind": 1,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 2,
+      "col": 1,
+      "value": "30",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "15 khz",
+        "HAS_CELL",
+        "30",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 1",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 15 kHz configuration type 1",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 15,
+    "kind": 2,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 2,
+      "col": 2,
+      "value": "75",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "15 khz",
+        "HAS_CELL",
+        "75",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 2",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 15 kHz configuration type 2",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 30,
+    "kind": 1,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 3,
+      "col": 1,
+      "value": "60",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "30 khz",
+        "HAS_CELL",
+        "60",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 1",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 30 kHz configuration type 1",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 30,
+    "kind": 2,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 3,
+      "col": 2,
+      "value": "150",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "30 khz",
+        "HAS_CELL",
+        "150",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 2",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 30 kHz configuration type 2",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 60,
+    "kind": 1,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 4,
+      "col": 1,
+      "value": "120",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "60 khz",
+        "HAS_CELL",
+        "120",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 1",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 60 kHz configuration type 1",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 60,
+    "kind": 2,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 4,
+      "col": 2,
+      "value": "300",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "60 khz",
+        "HAS_CELL",
+        "300",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 2",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 60 kHz configuration type 2",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 120,
+    "kind": 1,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 5,
+      "col": 1,
+      "value": "240",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "120 khz",
+        "HAS_CELL",
+        "240",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 1",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 120 kHz configuration type 1",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  },
+  {
+    "scs": 120,
+    "kind": 2,
+    "hit": {
+      "id": "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5",
+      "row": 5,
+      "col": 2,
+      "value": "600",
+      "path": [
+        "3GPP 38.811 Table 7.3.5.1.1-1",
+        "HAS_ROW",
+        "120 khz",
+        "HAS_CELL",
+        "600",
+        "IN_COLUMN",
+        "Minimum supported coherence bandwidth (assumed no orthogonally required) (kHz) / Configuration type 2",
+        "ed114fee-b8e1-43f2-ac0d-8f96f7890bd5"
+      ]
+    },
+    "query": "3GPP TR 38.811 Table 7.3.5.1.1-1 SCS 120 kHz configuration type 2",
+    "table_hash": "fde9d87ed733116caf23783f78a4d3ee280bc80e283e6418f6b812ced7f33368"
+  }
+]

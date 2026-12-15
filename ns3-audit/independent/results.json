@@ -1,0 +1,148 @@
+{
+ "pins": {
+  "ns3_tag": "ns-3.49",
+  "ns3_commit": "418210e8914e9f6bcb5cddbcc94a2cecb7853b68",
+  "ns3_path": "src/spectrum/model/three-gpp-channel-model.cc",
+  "ns3_sha256": "68e235f90c87feb62dca9b96a944f0fd18c35b6fa1a27514d8671a07112d4de6",
+  "spec_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+  "spec_zip_sha256": "fff99141ab5f93fcfbca8321de8c4eb48b98347d01c5be53baf5c782308f37b3",
+  "spec_member": "38811-f40.doc",
+  "spec_member_sha256": "88fa9b28cc982a93affc40ec207bf17cfc25a83113c64ac2e3681532880620d6"
+ },
+ "cells": 3024,
+ "per_table": {
+  "6.7.2-1a": {
+   "scenario": "Dense Urban LOS",
+   "ns3": "sqrtC_NTN_DenseUrban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-1b": {
+   "scenario": "Dense Urban LOS",
+   "ns3": "sqrtC_NTN_DenseUrban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-2a": {
+   "scenario": "Dense Urban NLOS",
+   "ns3": "sqrtC_NTN_DenseUrban_NLOS",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-2b": {
+   "scenario": "Dense Urban NLOS",
+   "ns3": "sqrtC_NTN_DenseUrban_NLOS",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-3a": {
+   "scenario": "Urban LOS",
+   "ns3": "sqrtC_NTN_Urban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-3b": {
+   "scenario": "Urban LOS",
+   "ns3": "sqrtC_NTN_Urban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-4a": {
+   "scenario": "Urban NLOS",
+   "ns3": "sqrtC_NTN_Urban_NLOS",
+   "match": 41,
+   "mismatch": 94,
+   "spec_NA": 54,
+   "max_absdiff": 0.12
+  },
+  "6.7.2-4b": {
+   "scenario": "Urban NLOS",
+   "ns3": "sqrtC_NTN_Urban_NLOS",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-5a": {
+   "scenario": "Suburban LOS",
+   "ns3": "sqrtC_NTN_Suburban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-5b": {
+   "scenario": "Suburban LOS",
+   "ns3": "sqrtC_NTN_Suburban_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-6a": {
+   "scenario": "Suburban NLOS",
+   "ns3": "sqrtC_NTN_Suburban_NLOS",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-6b": {
+   "scenario": "Suburban NLOS",
+   "ns3": "sqrtC_NTN_Suburban_NLOS",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-7a": {
+   "scenario": "Rural LOS",
+   "ns3": "sqrtC_NTN_Rural_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-7b": {
+   "scenario": "Rural LOS",
+   "ns3": "sqrtC_NTN_Rural_LOS",
+   "match": 189,
+   "mismatch": 0,
+   "spec_NA": 0,
+   "max_absdiff": 0.0
+  },
+  "6.7.2-8a": {
+   "scenario": "Rural NLOS",
+   "ns3": "sqrtC_NTN_Rural_NLOS_S",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 1e-06
+  },
+  "6.7.2-8b": {
+   "scenario": "Rural NLOS",
+   "ns3": "sqrtC_NTN_Rural_NLOS_Ka",
+   "match": 135,
+   "mismatch": 0,
+   "spec_NA": 54,
+   "max_absdiff": 1e-06
+  }
+ },
+ "totals": {
+  "match": 2498,
+  "mismatch": 94,
+  "spec_NA": 432
+ }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "bb40c2d0-1ddd-446b-bcb6-f55e6fc1e64d",
+    "label": "clear",
+    "reason": "The RU 20% block is UMa-AV, Aerial UE Ratio Case 5, with 2.02 Mbps offered per cell."
+  },
+  {
+    "id": "60e54ace-7c86-408b-bfb7-3b7a6188e4a8",
+    "label": "unclear",
+    "reason": "The offered traffic row is blank in both Case 3 columns."
+  },
+  {
+    "id": "0efda178-a388-46c9-af0d-48a00322c416",
+    "label": "clear",
+    "reason": "The RMa-AV LOS row gives ASD 0.2°."
+  },
+  {
+    "id": "f6b68788-b01e-40ac-a132-eb36e9e5c3a2",
+    "label": "clear",
+    "reason": "The evaluation note repeats two exceptions, Annex B.1.1 fast fading for aerial UEs and a 0 dB handover margin."
+  },
+  {
+    "id": "07643547-89ab-4a40-8024-6963045667d3",
+    "label": "clear",
+    "reason": "The requested comparison covers all signed UE speeds at both diameters, with 6.33–6.92 s at 50 km and 126.69–138.38 s at 1000 km."
+  },
+  {
+    "id": "da17a168-2696-4abe-853d-54aefb109b1b",
+    "label": "clear",
+    "reason": "Both per-cluster cASA cells give 15°."
+  },
+  {
+    "id": "1ac01c32-9258-486c-a5a5-31aa4d224847",
+    "label": "clear",
+    "reason": "Both SC10 link directions give 159.1 dB free space path loss."
+  },
+  {
+    "id": "dabfab45-8f19-43ea-a86c-cb03b73a015d",
+    "label": "clear",
+    "reason": "The 50 km and −1200 km/h row gives 6.92 s, compared with 6.61 s when speed is neglected."
+  },
+  {
+    "id": "98f38ae3-b834-4c0f-8b45-2663600b7cf9",
+    "label": "clear",
+    "reason": "The maximum drops from 0.008 ms at 30 kHz to 0.002 ms at 120 kHz."
+  },
+  {
+    "id": "39f33fc5-593c-4042-a27a-3bdd38658d35",
+    "label": "clear",
+    "reason": "The 10° and 80° d3 cells give 390 and 67 km, a difference of 323 km."
+  },
+  {
+    "id": "505cd4b7-4010-4789-bae4-b7bab7ecf3b4",
+    "label": "clear",
+    "reason": "Both Laplacian entries give ZOD 140°."
+  },
+  {
+    "id": "46bfb345-f19e-4065-9b52-840b8f8a8ba1",
+    "label": "ambiguous",
+    "reason": "Case 5 relative to Case 3 gives −67.97% at 20% RU and −81.15% at 50% RU. The question does not choose an RU."
+  },
+  {
+    "id": "492a2a7b-a61e-46d6-91e5-96ae26ee0bb1",
+    "label": "clear",
+    "reason": "The Case 4 beam-set cell gives Set-2."
+  },
+  {
+    "id": "f122d221-c37a-4dea-9a63-2ae59ad703fc",
+    "label": "clear",
+    "reason": "The 30° S-band LOS cell gives 4 dB."
+  },
+  {
+    "id": "8f6f939c-c389-4c92-86fd-3cd294cb89ce",
+    "label": "clear",
+    "reason": "The CSI feedback row specifies Release 15."
+  },
+  {
+    "id": "3be8a263-eda2-44d3-8db6-fb5a9e526808",
+    "label": "clear",
+    "reason": "The transparent-satellite intra-satellite cell gives the listed alternatives of intra-gNB or inter-gNB handover."
+  },
+  {
+    "id": "5d52dee0-f269-4c07-9d76-9630e9ea86ef",
+    "label": "ambiguous",
+    "reason": "Case 1 to Case 5 goes from 0% to −14.92% at 3.12 Mbps and from 0% to −58.27% at 4.76 Mbps. The offered traffic per cell is unspecified."
+  },
+  {
+    "id": "094cdf83-dad0-450e-bcc4-942aec511e8c",
+    "label": "ambiguous",
+    "reason": "Realistic estimation is listed at 3 km/h in the first S-band configuration and at 0 and 1000 km/h in the other configurations. The operating configuration is unspecified."
+  },
+  {
+    "id": "f2b0d79b-1e4b-42a5-9cba-ff0c1127e2c1",
+    "label": "ambiguous",
+    "reason": "Case 5 gives 16.92 Mbps at 3.12 Mbps offered traffic and 8.54 Mbps at 4.76 Mbps. The offered traffic per cell is unspecified."
+  },
+  {
+    "id": "0dc9c9c0-d8a6-438d-ac26-980ea1c41b5f",
+    "label": "clear",
+    "reason": "The evaluation note repeats a single baseline exception, fast fading was modeled."
+  },
+  {
+    "id": "c636ef99-5395-46fc-9f2a-473edcd8bcb4",
+    "label": "unclear",
+    "reason": "Both 60° columns give −2.48 for mean log-scale ZSD, but the angle header does not establish an azimuth selector."
+  },
+  {
+    "id": "4674703c-221b-4482-bc2a-e1782de76427",
+    "label": "clear",
+    "reason": "The terrestrial closed-loop mean throughput gain cell is 39.22%."
+  },
+  {
+    "id": "48a02c56-16da-4e76-b306-5c5b9d5480c1",
+    "label": "clear",
+    "reason": "TDL-D tap 3 shows −21 dB."
+  },
+  {
+    "id": "9fb603fc-4e94-491b-b1f2-a0afbeecedc6",
+    "label": "clear",
+    "reason": "The 63 GHz oxygen loss cell gives 10.5 dB/km."
+  },
+  {
+    "id": "143c3d51-383c-4894-a2db-4932767cb0b2",
+    "label": "clear",
+    "reason": "The RMa LOS mean log-scale DS cell gives −7.49."
+  },
+  {
+    "id": "60b95055-3659-4235-ad3d-4fa25dae32f9",
+    "label": "clear",
+    "reason": "The one-per-24-hours row gives approximately 6,780 UE/km²."
+  },
+  {
+    "id": "43258dd7-707c-4147-9e3a-9baaeed05790",
+    "label": "ambiguous",
+    "reason": "In UMi O2I, cluster and ray correlation distance is 15 m, while LOS/NLOS and indoor/outdoor state correlation distances are 50 m. The correlation-distance row is unspecified."
+  },
+  {
+    "id": "5d77c414-a667-44af-809e-dc8a3110b4a1",
+    "label": "clear",
+    "reason": "The UMa-AV NLOS Desired DS cell is 30 ns."
+  },
+  {
+    "id": "b33a0476-a447-4814-834b-22af30faaace",
+    "label": "ambiguous",
+    "reason": "Case 5 has 6.8 Mbps offered at 19.04% RU and 12 Mbps at 56.09% RU. The question does not choose an RU."
+  },
+  {
+    "id": "ef1dd844-3ab1-495c-a306-71b08205c2d0",
+    "label": "clear",
+    "reason": "SCS configuration 4 gives 2880 kHz RB bandwidth."
+  }
+]

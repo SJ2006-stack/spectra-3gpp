@@ -1,0 +1,2262 @@
+{
+  "index": {
+    "38.811:6.7.2-1aa:# clusters > 10": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.090",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.090",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 11": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.123",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.123",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 12": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.146",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.146",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 14": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.190",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.190",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 15": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.211",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.211",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 16": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.226",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.226",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 19": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.273",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.273",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 2": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.501",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.501",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 20": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.289",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.289",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 3": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.680",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.680",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 4": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.779",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.779",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 5": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.860",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.860",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1aa:# clusters > 8": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.018",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.018",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 10": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.957",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.957",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 11": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.031",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.031",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 12": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.104",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.104",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 15": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.1088",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.1088",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 19": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.184",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.184",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 2": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.430",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.430",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 20": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "1.178",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "1.178",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 3": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.594",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.594",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 4": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.697",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.697",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-1ab:# clusters > 8": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.889",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.889",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.04",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.04",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.15",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.18",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.16",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.15",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.15",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.16",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.14",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.03",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.02",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.26",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.2",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asa > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.55",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.46",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.05",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.08",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.11",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.11",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.12",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.14",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.04",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.02",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.13",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.11",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.17",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.35",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.26",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs asd > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.3",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.22",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.01",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.05",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.06",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.09",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.06",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.09",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.06",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.09",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.05",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.03",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.19",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.15",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.18",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.13",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.39",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.29",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs ds > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.34",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.19",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs k > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.31",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.33",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.33",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.33",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.38",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.39",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.37",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.37",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsa vs sf > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.4",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.36",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.47",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.4",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.43",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.39",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.38",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.34",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.41",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.37",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.34",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.31",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.33",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.28",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.28",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.23",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.3",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.21",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asa > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.42",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.28",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.72",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.52",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.6",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.48",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.75",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.6",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.69",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.56",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.7",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.62",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.71",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.6",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.79",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.65",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.77",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.59",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs asd > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.92",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.64",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.98",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.69",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.97",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.72",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.96",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.68",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.9",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.68",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.89",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.64",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.92",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.65",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.93",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.64",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.89",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.61",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs ds > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.8",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.53",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs k > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "N/A",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "N/A",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.02",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.01",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.01",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.01",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.02",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.08",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs sf > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.12",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 10°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.01",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.03",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 20°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.06",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.04",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 30°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.09",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.07",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 40°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "0.09",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "0.07",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 50°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.02",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.01",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 60°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.14",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.12",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 70°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.16",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.15",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 80°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.35",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.34",
+        "version": "15.4.0"
+      }
+    ],
+    "38.811:6.7.2-4a:cross-correlations > zsd vs zsa > urban nlos > 90°": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+        "value": "-0.36",
+        "version": "15.3.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+        "value": "-0.36",
+        "version": "15.4.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aoa spread = 30° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3531",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3531",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aoa spread = 45° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.5268",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.5268",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aoa spread = 60° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.6981",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6981",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aod spread = 10° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1360",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1360",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aod spread = 15° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.2041",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.2041",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aod spread = 25° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3405",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3405",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired aod spread = 5° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.0680",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.0680",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zoa spread = 10° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1056",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.4802",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zoa spread = 15° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1761",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.7225",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zoa spread = 5° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.0352",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.2397",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zod spread = 1° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.0352",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.0352",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zod spread = 3° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1056",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1056",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-a > desired zod spread = 5° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1761",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1761",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aoa spread = 30° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.5417",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.5417",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aoa spread = 45° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.8081",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.8081",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aoa spread = 60° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.0709",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.0709",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aod spread = 10° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.2475",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.2475",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aod spread = 15° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3710",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3710",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aod spread = 25° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.6168",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6168",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired aod spread = 5° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1238",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1238",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zoa spread = 10° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.5822",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.3018",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zoa spread = 15° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.9705",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.9480",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zoa spread = 5° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1940",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6519",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zod spread = 1° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1940",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1940",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zod spread = 3° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.5822",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.5822",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-b > desired zod spread = 5° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.9705",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.9705",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aoa spread = 30° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.4307",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.4307",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aoa spread = 45° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.6447",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6447",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aoa spread = 60° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.8585",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.8585",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aod spread = 10° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.2568",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.2568",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aod spread = 15° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3864",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3864",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aod spread = 25° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.6513",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6513",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired aod spread = 5° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.1281",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.1281",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zoa spread = 10° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.0929",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.2971",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zoa spread = 15° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.8219",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.9504",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zoa spread = 5° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3643",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6476",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zod spread = 1° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3643",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3643",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zod spread = 3° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.0929",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.0929",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-c > desired zod spread = 5° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.8219",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.8219",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aoa spread = 30° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "9.8888",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "9.8888",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aoa spread = 45° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "N/A",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "N/A",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aoa spread = 60° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "N/A",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "N/A",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aod spread = 10° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.6652",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.6652",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aod spread = 15° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.0594",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.0594",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aod spread = 25° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "5.8637",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "5.8637",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired aod spread = 5° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3231",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3231",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zoa spread = 10° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.3469",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "8.8868",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zoa spread = 15° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.2579",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "14.0344",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zoa spread = 5° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.4477",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "4.3268",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zod spread = 1° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.4477",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.4477",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zod spread = 3° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.3469",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.3469",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-d > desired zod spread = 5° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.2579",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "2.2579",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aoa spread = 30° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.9733",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "2.9733",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aoa spread = 45° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "N/A",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "N/A",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aoa spread = 60° > scale factor (aoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "N/A",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "N/A",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aod spread = 10° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.8009",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.8009",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aod spread = 15° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "1.2330",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "1.2330",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aod spread = 25° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.3627",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "2.3627",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired aod spread = 5° > scale factor (aod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.3950",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.3950",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zoa spread = 10° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.9180",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "14.8378",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zoa spread = 15° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "4.8774",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "27.2849",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zoa spread = 5° > scale factor (zoa)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.9714",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "6.9195",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zod spread = 1° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "0.9714",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "0.9714",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zod spread = 3° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "2.9180",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "2.9180",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:cdl-e > desired zod spread = 5° > scale factor (zod)": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "4.8774",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "4.8774",
+        "version": "19.1.0"
+      }
+    ],
+    "38.901:7.7.5.1-1:note > scale-factor method reference": [
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+        "value": "Annex A.3",
+        "version": "19.0.0"
+      },
+      {
+        "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+        "value": "Annex A.5",
+        "version": "19.1.0"
+      }
+    ]
+  },
+  "namespace": "spectra-editions-f1047cbeea123a62",
+  "sha256": "822f849a7f9cc4c918077331d42108e9c92dc379c052d65849547b38c0d3da8b"
+}

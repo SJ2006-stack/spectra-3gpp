@@ -1,0 +1,22 @@
+{
+  "n": 8,
+  "scores": {
+    "original": {
+      "exact": 1,
+      "verified": 1,
+      "abstained": 3,
+      "inputs": 8903,
+      "outputs": 63
+    },
+    "candidate": {
+      "exact": 1,
+      "verified": 1,
+      "abstained": 3,
+      "inputs": 10135,
+      "outputs": 60
+    }
+  },
+  "paired": {
+    "ties": 8
+  }
+}

@@ -1,0 +1,3 @@
+# Retrieval cache experiment
+
+Replay all 523 questions, in manifest order, on the unchanged local HydraDB graph. Alternate fresh and cached graph policy order within each pair. Also measure structure-aware retrieval. Compare every ordered top-five graph list to its paired list and its frozen trace. Any disagreement fails the parity check. Record nearest-rank median and p95. Target a graph p95 no more than 1.5 times the measured structure-aware p95. This local exploratory diagnostic shares a machine and database with the ongoing reader evaluation, so timings are subject to contention. No ranking changes will enter the running benchmark.

@@ -1,0 +1,233 @@
+{
+  "by_type": {
+    "col choice": {
+      "flag_rate": 0.08,
+      "n": 50,
+      "status": {
+        "ambiguous": 4,
+        "unresolved": 44,
+        "unsupported": 2
+      },
+      "wilson95": [
+        0.0315,
+        0.1884
+      ]
+    },
+    "id": {
+      "flag_rate": 0.0,
+      "n": 50,
+      "status": {
+        "unresolved": 50
+      },
+      "wilson95": [
+        0.0,
+        0.0713
+      ]
+    },
+    "operational": {
+      "flag_rate": 0.0,
+      "n": 50,
+      "status": {
+        "unresolved": 50
+      },
+      "wilson95": [
+        0.0,
+        0.0713
+      ]
+    },
+    "rank": {
+      "flag_rate": 0.0,
+      "n": 50,
+      "status": {
+        "unresolved": 50
+      },
+      "wilson95": [
+        0.0,
+        0.0713
+      ]
+    },
+    "row choice": {
+      "flag_rate": 0.02,
+      "n": 50,
+      "status": {
+        "ambiguous": 1,
+        "unresolved": 49
+      },
+      "wilson95": [
+        0.0035,
+        0.105
+      ]
+    },
+    "unambiguous": {
+      "flag_rate": 0.004219,
+      "n": 474,
+      "status": {
+        "ambiguous": 2,
+        "unresolved": 428,
+        "unsupported": 44
+      },
+      "wilson95": [
+        0.0012,
+        0.0153
+      ]
+    },
+    "unit": {
+      "flag_rate": 0.0,
+      "n": 50,
+      "status": {
+        "unresolved": 49,
+        "unsupported": 1
+      },
+      "wilson95": [
+        0.0,
+        0.0713
+      ]
+    }
+  },
+  "control_coverage": 0.004219,
+  "control_status": {
+    "ambiguous": 2,
+    "unresolved": 428,
+    "unsupported": 44
+  },
+  "controls_by_table": {
+    "t001": {
+      "false_flag_rate": 0.05,
+      "flagged": 1,
+      "n": 20
+    },
+    "t002": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t003": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t004": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t005": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 39
+    },
+    "t006": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t007": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t008": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 25
+    },
+    "t009": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t010": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t011": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t012": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 38
+    },
+    "t013": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 31
+    },
+    "t014": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t015": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t016": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t017": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t018": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 20
+    },
+    "t019": {
+      "false_flag_rate": 0.0,
+      "flagged": 0,
+      "n": 41
+    },
+    "t020": {
+      "false_flag_rate": 0.05,
+      "flagged": 1,
+      "n": 20
+    }
+  },
+  "coverage": 0.009044,
+  "f1": 0.032573,
+  "false_flag_cluster95": [
+    0.0,
+    0.010941
+  ],
+  "false_flag_rate": 0.004219,
+  "false_flag_wilson95": [
+    0.0012,
+    0.0153
+  ],
+  "hashes": {
+    "PROTOCOL.md": "cafd1182c21736e572a646aa279abfd28ba8f5648770df0d70c91c8483cc655a",
+    "ambiguity_selector.py": "9a4d41b6a7462c460bd8cd9534657ef7c128ab7fd6a0b8a030b0a1ff39db2792",
+    "labels.json": "ab15b51204f2f9d5cceed0d9bd62a084d5c1a521dde1dd67cbc700f1cff1b416",
+    "predictions.jsonl": "4961f372a20d30d9d8c0d0dd930a56615c3e0812470d4b1993884379a9bbf82c",
+    "questions.jsonl": "dd823479761905e75c514aba85360945a51853e30ebfe40361b9f09f15dc0444",
+    "tables.json": "49d94762d7765a1831208853cd5dc09654596d426ba2b81d52911de54467e3ff",
+    "transfer.py": "8039bae6ad9142e04561d948f40533074c2d0ff0846eea7b23473664d425c54c"
+  },
+  "n": 774,
+  "positive_coverage": 0.016667,
+  "positive_status": {
+    "ambiguous": 5,
+    "unresolved": 292,
+    "unsupported": 3
+  },
+  "precision": 0.714286,
+  "recall": 0.016667,
+  "recall_cluster95": [
+    0.0,
+    0.036667
+  ],
+  "recall_wilson95": [
+    0.0071,
+    0.0384
+  ],
+  "transfer": false
+}

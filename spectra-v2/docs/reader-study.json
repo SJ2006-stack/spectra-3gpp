@@ -1,0 +1,25 @@
+{
+  "before_attempts": 5,
+  "before_exact_cited": 4,
+  "before_right_source": 4,
+  "combined_attempts": 28,
+  "combined_exact_cited": 10,
+  "combined_right_source": 15,
+  "fallback_only_attempts": 23,
+  "fallback_only_exact_cited": 6,
+  "fallback_only_right_source": 11,
+  "labeled": 365,
+  "literal_after": 199,
+  "literal_before": 194,
+  "literal_gains": 6,
+  "literal_losses": 1,
+  "lost_question_ids": [
+    "c2e7b73d-961b-4a3f-86d0-b85928af3f90"
+  ],
+  "prior_cell_hidden": 0,
+  "retrieved": 274,
+  "table": 365,
+  "windows_attempts": 5,
+  "windows_exact_cited": 4,
+  "windows_right_source": 4
+}

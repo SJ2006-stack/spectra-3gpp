@@ -1,0 +1,375 @@
+{"id": "r0001", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 4?"}
+{"id": "r0002", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 4?"}
+{"id": "r0003", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 80°?"}
+{"id": "r0004", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 90°?"}
+{"id": "r0005", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 70°?"}
+{"id": "r0006", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 15?"}
+{"id": "r0007", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 10?"}
+{"id": "r0008", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 4?"}
+{"id": "r0009", "question": "In 3GPP TR 38.901 version 19.1.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 5°, Scale Factor (ZOA)?"}
+{"id": "r0010", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 14?"}
+{"id": "r0011", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 60°?"}
+{"id": "r0012", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 80°?"}
+{"id": "r0013", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 90°?"}
+{"id": "r0014", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 40°?"}
+{"id": "r0015", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 70°?"}
+{"id": "r0016", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 70°?"}
+{"id": "r0017", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 60°?"}
+{"id": "r0018", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 60°?"}
+{"id": "r0019", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 40°?"}
+{"id": "r0020", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 8?"}
+{"id": "r0021", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 40°?"}
+{"id": "r0022", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 30°?"}
+{"id": "r0023", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 20°?"}
+{"id": "r0024", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 90°?"}
+{"id": "r0025", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 20°?"}
+{"id": "r0026", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 19?"}
+{"id": "r0027", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 30°?"}
+{"id": "r0028", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 70°?"}
+{"id": "r0029", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 10°?"}
+{"id": "r0030", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 50°?"}
+{"id": "r0031", "question": "In 3GPP TR 38.901 Release 19, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 15°, Scale Factor (ZOA)?"}
+{"id": "r0032", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 80°?"}
+{"id": "r0033", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 40°?"}
+{"id": "r0034", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 50°?"}
+{"id": "r0035", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 60°?"}
+{"id": "r0036", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 80°?"}
+{"id": "r0037", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 10?"}
+{"id": "r0038", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 8?"}
+{"id": "r0039", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 60°?"}
+{"id": "r0040", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 90°?"}
+{"id": "r0041", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 70°?"}
+{"id": "r0042", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 11?"}
+{"id": "r0043", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 90°?"}
+{"id": "r0044", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 30°?"}
+{"id": "r0045", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 70°?"}
+{"id": "r0046", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 90°?"}
+{"id": "r0047", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 80°?"}
+{"id": "r0048", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 10°?"}
+{"id": "r0049", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 40°?"}
+{"id": "r0050", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 90°?"}
+{"id": "r0051", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 70°?"}
+{"id": "r0052", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 90°?"}
+{"id": "r0053", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 60°?"}
+{"id": "r0054", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 40°?"}
+{"id": "r0055", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 2?"}
+{"id": "r0056", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 10?"}
+{"id": "r0057", "question": "In 3GPP TR 38.901 version 19.1.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 10°, Scale Factor (ZOA)?"}
+{"id": "r0058", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 20°?"}
+{"id": "r0059", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 90°?"}
+{"id": "r0060", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 50°?"}
+{"id": "r0061", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 30°?"}
+{"id": "r0062", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 20?"}
+{"id": "r0063", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 20°?"}
+{"id": "r0064", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 60°?"}
+{"id": "r0065", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 10°?"}
+{"id": "r0066", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 60°?"}
+{"id": "r0067", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 50°?"}
+{"id": "r0068", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 80°?"}
+{"id": "r0069", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 30°?"}
+{"id": "r0070", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 30°?"}
+{"id": "r0071", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 80°?"}
+{"id": "r0072", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 30°?"}
+{"id": "r0073", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 60°?"}
+{"id": "r0074", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 50°?"}
+{"id": "r0075", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 10?"}
+{"id": "r0076", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 30°?"}
+{"id": "r0077", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 30°?"}
+{"id": "r0078", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 50°?"}
+{"id": "r0079", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 10°?"}
+{"id": "r0080", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 40°?"}
+{"id": "r0081", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 20°?"}
+{"id": "r0082", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 20°?"}
+{"id": "r0083", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 40°?"}
+{"id": "r0084", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 30°?"}
+{"id": "r0085", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 20?"}
+{"id": "r0086", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 30°?"}
+{"id": "r0087", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 10°?"}
+{"id": "r0088", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 40°?"}
+{"id": "r0089", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 12?"}
+{"id": "r0090", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 40°?"}
+{"id": "r0091", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 90°?"}
+{"id": "r0092", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 50°?"}
+{"id": "r0093", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 10°?"}
+{"id": "r0094", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 80°?"}
+{"id": "r0095", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 50°?"}
+{"id": "r0096", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 60°?"}
+{"id": "r0097", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 40°?"}
+{"id": "r0098", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 40°?"}
+{"id": "r0099", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 50°?"}
+{"id": "r0100", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 40°?"}
+{"id": "r0101", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 40°?"}
+{"id": "r0102", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 70°?"}
+{"id": "r0103", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 70°?"}
+{"id": "r0104", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 10°?"}
+{"id": "r0105", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 30°?"}
+{"id": "r0106", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 10°?"}
+{"id": "r0107", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 19?"}
+{"id": "r0108", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 20?"}
+{"id": "r0109", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 50°?"}
+{"id": "r0110", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 30°?"}
+{"id": "r0111", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 19?"}
+{"id": "r0112", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 3?"}
+{"id": "r0113", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 40°?"}
+{"id": "r0114", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 80°?"}
+{"id": "r0115", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 50°?"}
+{"id": "r0116", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 10°?"}
+{"id": "r0117", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 20°?"}
+{"id": "r0118", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 8?"}
+{"id": "r0119", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 80°?"}
+{"id": "r0120", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 40°?"}
+{"id": "r0121", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 80°?"}
+{"id": "r0122", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 90°?"}
+{"id": "r0123", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 40°?"}
+{"id": "r0124", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 50°?"}
+{"id": "r0125", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 20°?"}
+{"id": "r0126", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 30°?"}
+{"id": "r0127", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 12?"}
+{"id": "r0128", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 40°?"}
+{"id": "r0129", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 50°?"}
+{"id": "r0130", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 30°?"}
+{"id": "r0131", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 11?"}
+{"id": "r0132", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 50°?"}
+{"id": "r0133", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 20?"}
+{"id": "r0134", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 8?"}
+{"id": "r0135", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 70°?"}
+{"id": "r0136", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 19?"}
+{"id": "r0137", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 40°?"}
+{"id": "r0138", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 11?"}
+{"id": "r0139", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 60°?"}
+{"id": "r0140", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 10°?"}
+{"id": "r0141", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 15?"}
+{"id": "r0142", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 20°?"}
+{"id": "r0143", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 10?"}
+{"id": "r0144", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 3?"}
+{"id": "r0145", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 50°?"}
+{"id": "r0146", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 90°?"}
+{"id": "r0147", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 70°?"}
+{"id": "r0148", "question": "In 3GPP TR 38.901 version 19.0.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 10°, Scale Factor (ZOA)?"}
+{"id": "r0149", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 80°?"}
+{"id": "r0150", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 2?"}
+{"id": "r0151", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 90°?"}
+{"id": "r0152", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 80°?"}
+{"id": "r0153", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 80°?"}
+{"id": "r0154", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 30°?"}
+{"id": "r0155", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 2?"}
+{"id": "r0156", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 50°?"}
+{"id": "r0157", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 50°?"}
+{"id": "r0158", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 60°?"}
+{"id": "r0159", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 80°?"}
+{"id": "r0160", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 20?"}
+{"id": "r0161", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 90°?"}
+{"id": "r0162", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 30°?"}
+{"id": "r0163", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 12?"}
+{"id": "r0164", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 10°?"}
+{"id": "r0165", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 90°?"}
+{"id": "r0166", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 90°?"}
+{"id": "r0167", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 11?"}
+{"id": "r0168", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 20°?"}
+{"id": "r0169", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 70°?"}
+{"id": "r0170", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 10°?"}
+{"id": "r0171", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 70°?"}
+{"id": "r0172", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 4?"}
+{"id": "r0173", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 50°?"}
+{"id": "r0174", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 16?"}
+{"id": "r0175", "question": "In 3GPP TR 38.901 version 19.0.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 5°, Scale Factor (ZOA)?"}
+{"id": "r0176", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 10°?"}
+{"id": "r0177", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 70°?"}
+{"id": "r0178", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 10°?"}
+{"id": "r0179", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 5?"}
+{"id": "r0180", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 60°?"}
+{"id": "r0181", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 30°?"}
+{"id": "r0182", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 20°?"}
+{"id": "r0183", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 70°?"}
+{"id": "r0184", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 20°?"}
+{"id": "r0185", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 10°?"}
+{"id": "r0186", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 40°?"}
+{"id": "r0187", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 3?"}
+{"id": "r0188", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 80°?"}
+{"id": "r0189", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 30°?"}
+{"id": "r0190", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 5?"}
+{"id": "r0191", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 60°?"}
+{"id": "r0192", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 10°?"}
+{"id": "r0193", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 40°?"}
+{"id": "r0194", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 90°?"}
+{"id": "r0195", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 10°?"}
+{"id": "r0196", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 80°?"}
+{"id": "r0197", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 15?"}
+{"id": "r0198", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 40°?"}
+{"id": "r0199", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 10°?"}
+{"id": "r0200", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 80°?"}
+{"id": "r0201", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 40°?"}
+{"id": "r0202", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 20°?"}
+{"id": "r0203", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 80°?"}
+{"id": "r0204", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 60°?"}
+{"id": "r0205", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 30°?"}
+{"id": "r0206", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 60°?"}
+{"id": "r0207", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 80°?"}
+{"id": "r0208", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 10°?"}
+{"id": "r0209", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 70°?"}
+{"id": "r0210", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 15?"}
+{"id": "r0211", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 10°?"}
+{"id": "r0212", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 20°?"}
+{"id": "r0213", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 20°?"}
+{"id": "r0214", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 11?"}
+{"id": "r0215", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 20?"}
+{"id": "r0216", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 40°?"}
+{"id": "r0217", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 30°?"}
+{"id": "r0218", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 90°?"}
+{"id": "r0219", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 40°?"}
+{"id": "r0220", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 10°?"}
+{"id": "r0221", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 10°?"}
+{"id": "r0222", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 60°?"}
+{"id": "r0223", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 2?"}
+{"id": "r0224", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 60°?"}
+{"id": "r0225", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 19?"}
+{"id": "r0226", "question": "In 3GPP TR 38.901 version 19.1.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 15°, Scale Factor (ZOA)?"}
+{"id": "r0227", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 40°?"}
+{"id": "r0228", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 50°?"}
+{"id": "r0229", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 50°?"}
+{"id": "r0230", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 50°?"}
+{"id": "r0231", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 10°?"}
+{"id": "r0232", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 20°?"}
+{"id": "r0233", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 10°?"}
+{"id": "r0234", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 90°?"}
+{"id": "r0235", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 70°?"}
+{"id": "r0236", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 70°?"}
+{"id": "r0237", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 60°?"}
+{"id": "r0238", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 50°?"}
+{"id": "r0239", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 20°?"}
+{"id": "r0240", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 50°?"}
+{"id": "r0241", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 80°?"}
+{"id": "r0242", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 60°?"}
+{"id": "r0243", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 50°?"}
+{"id": "r0244", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 50°?"}
+{"id": "r0245", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 20°?"}
+{"id": "r0246", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 80°?"}
+{"id": "r0247", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 60°?"}
+{"id": "r0248", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 50°?"}
+{"id": "r0249", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 90°?"}
+{"id": "r0250", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 20°?"}
+{"id": "r0251", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 10°?"}
+{"id": "r0252", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 10°?"}
+{"id": "r0253", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 50°?"}
+{"id": "r0254", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 60°?"}
+{"id": "r0255", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 20°?"}
+{"id": "r0256", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 80°?"}
+{"id": "r0257", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 3?"}
+{"id": "r0258", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 30°?"}
+{"id": "r0259", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 60°?"}
+{"id": "r0260", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 20°?"}
+{"id": "r0261", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 30°?"}
+{"id": "r0262", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 90°?"}
+{"id": "r0263", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 70°?"}
+{"id": "r0264", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 70°?"}
+{"id": "r0265", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 20°?"}
+{"id": "r0266", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 60°?"}
+{"id": "r0267", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 80°?"}
+{"id": "r0268", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 10°?"}
+{"id": "r0269", "question": "In 3GPP TR 38.901 version 19.0.0, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 15°, Scale Factor (ZOA)?"}
+{"id": "r0270", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 70°?"}
+{"id": "r0271", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 70°?"}
+{"id": "r0272", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 30°?"}
+{"id": "r0273", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 2?"}
+{"id": "r0274", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 90°?"}
+{"id": "r0275", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 30°?"}
+{"id": "r0276", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 90°?"}
+{"id": "r0277", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 20°?"}
+{"id": "r0278", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 50°?"}
+{"id": "r0279", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 30°?"}
+{"id": "r0280", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 80°?"}
+{"id": "r0281", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 12?"}
+{"id": "r0282", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 20°?"}
+{"id": "r0283", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 90°?"}
+{"id": "r0284", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 20°?"}
+{"id": "r0285", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 20°?"}
+{"id": "r0286", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 60°?"}
+{"id": "r0287", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 14?"}
+{"id": "r0288", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 80°?"}
+{"id": "r0289", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 70°?"}
+{"id": "r0290", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 90°?"}
+{"id": "r0291", "question": "In 3GPP TR 38.901 Release 19, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 5°, Scale Factor (ZOA)?"}
+{"id": "r0292", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 60°?"}
+{"id": "r0293", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 10°?"}
+{"id": "r0294", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 20°?"}
+{"id": "r0295", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 20°?"}
+{"id": "r0296", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 60°?"}
+{"id": "r0297", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 70°?"}
+{"id": "r0298", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 50°?"}
+{"id": "r0299", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 50°?"}
+{"id": "r0300", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 40°?"}
+{"id": "r0301", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 14?"}
+{"id": "r0302", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 10°?"}
+{"id": "r0303", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 90°?"}
+{"id": "r0304", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 70°?"}
+{"id": "r0305", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 30°?"}
+{"id": "r0306", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs SF, Urban NLOS, 80°?"}
+{"id": "r0307", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 80°?"}
+{"id": "r0308", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 80°?"}
+{"id": "r0309", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 5?"}
+{"id": "r0310", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 80°?"}
+{"id": "r0311", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 20°?"}
+{"id": "r0312", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 30°?"}
+{"id": "r0313", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 40°?"}
+{"id": "r0314", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 80°?"}
+{"id": "r0315", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 10°?"}
+{"id": "r0316", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 60°?"}
+{"id": "r0317", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 30°?"}
+{"id": "r0318", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 40°?"}
+{"id": "r0319", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 20°?"}
+{"id": "r0320", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 8?"}
+{"id": "r0321", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 60°?"}
+{"id": "r0322", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 70°?"}
+{"id": "r0323", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 20°?"}
+{"id": "r0324", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 70°?"}
+{"id": "r0325", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 70°?"}
+{"id": "r0326", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 40°?"}
+{"id": "r0327", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 60°?"}
+{"id": "r0328", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 70°?"}
+{"id": "r0329", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 3?"}
+{"id": "r0330", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 30°?"}
+{"id": "r0331", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 90°?"}
+{"id": "r0332", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 30°?"}
+{"id": "r0333", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 70°?"}
+{"id": "r0334", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 11?"}
+{"id": "r0335", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 90°?"}
+{"id": "r0336", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASA, Urban NLOS, 70°?"}
+{"id": "r0337", "question": "In 3GPP TR 38.901 Release 19, what is the value in Table 7.7.5.1-1 for CDL-A / Desired ZOA Spread = 10°, Scale Factor (ZOA)?"}
+{"id": "r0338", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 10°?"}
+{"id": "r0339", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 80°?"}
+{"id": "r0340", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 10?"}
+{"id": "r0341", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 40°?"}
+{"id": "r0342", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 15?"}
+{"id": "r0343", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 40°?"}
+{"id": "r0344", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 60°?"}
+{"id": "r0345", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 90°?"}
+{"id": "r0346", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 80°?"}
+{"id": "r0347", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs DS, Urban NLOS, 10°?"}
+{"id": "r0348", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 8?"}
+{"id": "r0349", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 4?"}
+{"id": "r0350", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ZSA, Urban NLOS, 20°?"}
+{"id": "r0351", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1ab for # clusters, 12?"}
+{"id": "r0352", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1aa for # clusters, 16?"}
+{"id": "r0353", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 70°?"}
+{"id": "r0354", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 30°?"}
+{"id": "r0355", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-1ab for # clusters, 3?"}
+{"id": "r0356", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 90°?"}
+{"id": "r0357", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 10°?"}
+{"id": "r0358", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 60°?"}
+{"id": "r0359", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 19?"}
+{"id": "r0360", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 90°?"}
+{"id": "r0361", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 20°?"}
+{"id": "r0362", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1ab for # clusters, 2?"}
+{"id": "r0363", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs SF, Urban NLOS, 50°?"}
+{"id": "r0364", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASD, Urban NLOS, 60°?"}
+{"id": "r0365", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 70°?"}
+{"id": "r0366", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs K, Urban NLOS, 90°?"}
+{"id": "r0367", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 16?"}
+{"id": "r0368", "question": "In 3GPP TR 38.811 version 15.3.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 50°?"}
+{"id": "r0369", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs K, Urban NLOS, 40°?"}
+{"id": "r0370", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 15?"}
+{"id": "r0371", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-1aa for # clusters, 12?"}
+{"id": "r0372", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSA vs ASD, Urban NLOS, 30°?"}
+{"id": "r0373", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-1aa for # clusters, 4?"}
+{"id": "r0374", "question": "In 3GPP TR 38.811 version 15.4.0, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs DS, Urban NLOS, 50°?"}
+{"id": "r0375", "question": "In 3GPP TR 38.811 Release 15, what is the value in Table 6.7.2-4a for Cross-Correlations, ZSD vs ASA, Urban NLOS, 90°?"}

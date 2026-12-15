@@ -1,0 +1,5 @@
+6809b48fd7afa5c19f421f76609718fe0675bb269c46b1ab2feff1c7cf69eccf  evidence/release-test/PROTOCOL.md
+2ba7f4ec2e4672570f56fcfa6192a7b351ce6f82f352088dab3cbe903212b5b9  evidence/release-test/build.py
+909dcd109ab86abdcabd17ff425b753453aacd5fa44b23e5ce7b226f7e6a7638  evidence/release-test/items.jsonl
+110c272f0d66031e3dd54cb6b400d5666a23236309429c013fd31ae185c9483e  evidence/release-test/gold.jsonl
+f86e5b91f9d20dd95bd3803264e0ebd62adcca8a9f255196bce9d83e50f396fc  evidence/release-test/SCHEMA.md

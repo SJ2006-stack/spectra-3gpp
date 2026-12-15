@@ -1,0 +1,102 @@
+{
+  "reference": {
+    "vector": {
+      "n": 72,
+      "correct": 0,
+      "destination": 0,
+      "complete": 0,
+      "target_retrieved": 0,
+      "abstain": 72
+    },
+    "hybrid": {
+      "n": 72,
+      "correct": 32,
+      "destination": 32,
+      "complete": 21,
+      "target_retrieved": 32,
+      "abstain": 40
+    },
+    "graph_off": {
+      "n": 72,
+      "correct": 10,
+      "destination": 10,
+      "complete": 10,
+      "target_retrieved": 10,
+      "abstain": 62
+    },
+    "named_only": {
+      "n": 72,
+      "correct": 0,
+      "destination": 0,
+      "complete": 0,
+      "target_retrieved": 0,
+      "abstain": 72
+    },
+    "join": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    },
+    "graph": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    }
+  },
+  "direct": {
+    "vector": {
+      "n": 72,
+      "correct": 0,
+      "destination": 0,
+      "complete": 0,
+      "target_retrieved": 0,
+      "abstain": 72
+    },
+    "hybrid": {
+      "n": 72,
+      "correct": 31,
+      "destination": 31,
+      "complete": 31,
+      "target_retrieved": 31,
+      "abstain": 41
+    },
+    "graph_off": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    },
+    "named_only": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    },
+    "join": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    },
+    "graph": {
+      "n": 72,
+      "correct": 72,
+      "destination": 72,
+      "complete": 72,
+      "target_retrieved": 72,
+      "abstain": 0
+    }
+  }
+}

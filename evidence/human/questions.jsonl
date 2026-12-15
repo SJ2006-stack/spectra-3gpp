@@ -1,0 +1,774 @@
+{"id":"q0001","question":"Which are the lowest 4 fares among those who didn't survive?","table":"t007"}
+{"id":"q0002","question":"List the titles of books with fewer than 200 pages.","table":"t019"}
+{"id":"q0003","question":"Who is the patient with a BMI of 24.20?","table":"t013"}
+{"id":"q0004","question":"Name the 4 oldest roller coasters in the dataset.","table":"t017"}
+{"id":"q0005","question":"Who paid less than 15 euros for their ticket?","table":"t007"}
+{"id":"q0006","question":"Among the 3 highest area values, what is the maximum Y value?","table":"t005"}
+{"id":"q0007","question":"How long is the book that is in stock?","table":"t019"}
+{"id":"q0008","question":"Is any patient more than 50?","table":"t013"}
+{"id":"q0009","question":"Which date recorded a maximum temperature of 51 degrees?","table":"t006"}
+{"id":"q0010","question":"Which category is associated with the smallest single product price in the database?","table":"t012"}
+{"id":"q0011","question":"Which record is associated with the Taft Broadcasting manufacturer?","table":"t017"}
+{"id":"q0012","question":"Whose hair is longer than 20cm?","table":"t014"}
+{"id":"q0013","question":"What is the occupation of the customer with ID 200000?","table":"t003"}
+{"id":"q0014","question":"What is the weight of the patient who is 150cm tall?","table":"t013"}
+{"id":"q0015","question":"How many different police districts are there in the dataset?","table":"t001"}
+{"id":"q0016","question":"At what date whas the fastest tornado recorded?","table":"t004"}
+{"id":"q0017","question":"Is there any billionaire worth less than 1000 millions of swiss francs?","table":"t008"}
+{"id":"q0018","question":"According to this database, how many editions has 'The Intelligent Investor' gone through?","table":"t019"}
+{"id":"q0019","question":"What is the time of the transaction made in Hell's Kitchen?","table":"t012"}
+{"id":"q0020","question":"List the clothes ID ordered by popularity in the overseas market","table":"t002"}
+{"id":"q0021","question":"Who was the book with most reviewed book written by?","table":"t019"}
+{"id":"q0022","question":"What is the common name of the least healthy food in the dataset","table":"t016"}
+{"id":"q0023","question":"What category does Scone belong to?","table":"t012"}
+{"id":"q0024","question":"What are the 3 prices of the most expensive properties?","table":"t020"}
+{"id":"q0025","question":"Which are the top 4 most common property types?","table":"t010"}
+{"id":"q0026","question":"Which are the first three letters of day of the week which has worst performance in terms of revenue?","table":"t012"}
+{"id":"q0027","question":"What is the review of the clothing which is the most sustainable?","table":"t002"}
+{"id":"q0028","question":"In the four transactions with the most quantities, what is the highest unitary price?","table":"t012"}
+{"id":"q0029","question":"What is the resting BP of the three lowest cholesterol levels recorded?","table":"t011"}
+{"id":"q0030","question":"List the top 2 final worth values of billionaires in the 'Automotive' category.","table":"t008"}
+{"id":"q0031","question":"Which are the top 6 clubs in terms of the average potential score of their players?","table":"t015"}
+{"id":"q0032","question":"What's the country of origin of the oldest billionaire?","table":"t008"}
+{"id":"q0033","question":"Did anyone pay tolls over 20 dollars in a single trip?","table":"t018"}
+{"id":"q0034","question":"What is the standard deviation found among the BMIs?","table":"t013"}
+{"id":"q0035","question":"Was there any fire unaffected by wind?","table":"t005"}
+{"id":"q0036","question":"Name the rollercoaster with the highest social media score","table":"t017"}
+{"id":"q0037","question":"What are the dates of the top 3 lowest minimum temperatures recorded?","table":"t006"}
+{"id":"q0038","question":"What is the least common chest pain type among male patients?","table":"t011"}
+{"id":"q0039","question":"Does the dataset contain any woman who has never been pregnant?","table":"t013"}
+{"id":"q0040","question":"List the unique pregnancy numbers of women older than 30 years. If there are none answer with an empty list.","table":"t013"}
+{"id":"q0041","question":"Assuming fires are always in different terrain, what is the total added area affected by fires in the dataset?","table":"t005"}
+{"id":"q0042","question":"Which host verification method is the least used?","table":"t010"}
+{"id":"q0043","question":"What is the nationality of the participant who is 30 years old?","table":"t014"}
+{"id":"q0044","question":"What are the 4 most common duration of pitch?","table":"t003"}
+{"id":"q0045","question":"Which are the top 3 clubs in terms of the total value (in €) of their players?","table":"t015"}
+{"id":"q0046","question":"Who paid more than 15 euros for their ticket?","table":"t007"}
+{"id":"q0047","question":"What is the vendorid of the negative store and forward flag?","table":"t018"}
+{"id":"q0048","question":"What is the group of the food named 'Kiwi'?","table":"t016"}
+{"id":"q0049","question":"How many transactions occurred in the sixth month of the year?","table":"t012"}
+{"id":"q0050","question":"What is the marital status of the customer with ID 200003?","table":"t003"}
+{"id":"q0051","question":"Who is the patient with the highest heart rate?","table":"t011"}
+{"id":"q0052","question":"Among the 3 lowest area values, what is the minimum X value?","table":"t005"}
+{"id":"q0053","question":"What is the row with the highest precipitation recorded?","table":"t006"}
+{"id":"q0054","question":"What is the date of the tornado that caused no injured?","table":"t004"}
+{"id":"q0055","question":"What is the highest recorded precipitation in inches?","table":"t006"}
+{"id":"q0056","question":"What are the bottom 2 listings by location score?","table":"t010"}
+{"id":"q0057","question":"What is the product with the highest number of transactions?","table":"t012"}
+{"id":"q0058","question":"Is the average age of the respondents above 30?","table":"t014"}
+{"id":"q0059","question":"State the 3 lowest unique complaint keys.","table":"t009"}
+{"id":"q0060","question":"What is the category with the least user interactions?","table":"t019"}
+{"id":"q0061","question":"What are the bottom three customerIDs by city tier?","table":"t003"}
+{"id":"q0062","question":"What is the name of the single rollercoaster in the dataset is still in production?","table":"t017"}
+{"id":"q0063","question":"Are all incidents reported on Mondays resolved?","table":"t001"}
+{"id":"q0064","question":"In the four transactions with the most quantities, what is the most common product category?","table":"t012"}
+{"id":"q0065","question":"What is the row with the lowest tmax recorded?","table":"t006"}
+{"id":"q0066","question":"What type of room is the most expensive property?","table":"t020"}
+{"id":"q0067","question":"What is the best method for verification a host can use in this dataset?","table":"t010"}
+{"id":"q0068","question":"Which agency is least frequently handling complaints?","table":"t009"}
+{"id":"q0069","question":"List the number of copies left for the first five books.","table":"t019"}
+{"id":"q0070","question":"Name the 6 years with the most number of unique incident categories.","table":"t001"}
+{"id":"q0071","question":"Does the oldest billionaire have a philanthropy score of 5?","table":"t008"}
+{"id":"q0072","question":"What is the category with the most user interactions?","table":"t019"}
+{"id":"q0073","question":"What is the most recent ID present in the dataset?","table":"t020"}
+{"id":"q0074","question":"What are the top 3 speeds (in mph) of roller coasters in the dataset?","table":"t017"}
+{"id":"q0075","question":"What are the 2 most common clothing IDs in the reviews? If you find a tie answer in row order.","table":"t002"}
+{"id":"q0076","question":"On which date did the first recorded trip occur?","table":"t018"}
+{"id":"q0077","question":"Is there a date which recorded a temperature over 70 degrees Fahrenheit?","table":"t006"}
+{"id":"q0078","question":"What's the total worth of billionaires in the 'Automotive' category?","table":"t008"}
+{"id":"q0079","question":"How many unique occupations are there in the dataset?","table":"t003"}
+{"id":"q0080","question":"What are the 2 full names of the 2 months the first 2 rows of the database took place in?","table":"t005"}
+{"id":"q0081","question":"What is the most prestiguous edition we have? ","table":"t019"}
+{"id":"q0082","question":"What is the property type of the listing with the most reviews?","table":"t020"}
+{"id":"q0083","question":"What's the total number of incidents reported online?","table":"t001"}
+{"id":"q0084","question":"List the 2 most common host verification methods.","table":"t010"}
+{"id":"q0085","question":"What are the top 4 path lengths of tornadoes in the dataset?","table":"t004"}
+{"id":"q0086","question":"Which day of the week has the highest number of incidents?","table":"t001"}
+{"id":"q0087","question":"Are all months of the year present in the dataset?","table":"t005"}
+{"id":"q0088","question":"What are the 2 most common values for recommendation indicator?","table":"t002"}
+{"id":"q0089","question":"What are the lengths of the top 5 most common sub group names?","table":"t016"}
+{"id":"q0090","question":"List the unique full month names when fires were recorded in ascending order.","table":"t005"}
+{"id":"q0091","question":"What is the most common preferred foot amongst players?","table":"t015"}
+{"id":"q0092","question":"Is the city with the most billionaires in the United States?","table":"t008"}
+{"id":"q0093","question":"Provide the unique day names associated with the highest 5 'DMC' values.","table":"t005"}
+{"id":"q0094","question":"Who are the three shortest players?","table":"t015"}
+{"id":"q0095","question":"Do any incidents reported in Police District 'Central' fall in Supervisor District 5?","table":"t001"}
+{"id":"q0096","question":"What is the mean percentage of relative humidity? Answer with a number","table":"t005"}
+{"id":"q0097","question":"What is the westernmost value for Y?","table":"t005"}
+{"id":"q0098","question":"What are the 2 prices of the least expensive properties?","table":"t020"}
+{"id":"q0099","question":"Considering the tolls disclosed are in dollars, how much do they add up to in euros?","table":"t018"}
+{"id":"q0100","question":"What's the most frequent eye color?","table":"t014"}
+{"id":"q0101","question":"How many players have the position 'ST'?","table":"t015"}
+{"id":"q0102","question":"What is the ride with the earliest date?","table":"t018"}
+{"id":"q0103","question":"Is there a date which recorded a temperature lower than 70 degrees Fahrenheit?","table":"t006"}
+{"id":"q0104","question":"Which are the 4 most reviewed categories in Department Name?","table":"t002"}
+{"id":"q0105","question":"Which was the coldest day by median temperature recorded?","table":"t006"}
+{"id":"q0106","question":"What is the height of the tallest patient in cm?","table":"t011"}
+{"id":"q0107","question":"What is the maximum height amongst the two heaviest women?","table":"t013"}
+{"id":"q0108","question":"What are the 2 deepest snow depth recorded in inches?","table":"t006"}
+{"id":"q0109","question":"What is the lowest officer score in USD?","table":"t001"}
+{"id":"q0110","question":"Which are the top 2 most frequent pickup locations?","table":"t018"}
+{"id":"q0111","question":"Are there any books that are longer than 500 pages? Answer True or False","table":"t019"}
+{"id":"q0112","question":"What is the DMC of the transaction executed in February?","table":"t005"}
+{"id":"q0113","question":"List the top 3 most common areas of knowledge.","table":"t014"}
+{"id":"q0114","question":"What are the top 4 age ranges ('30-50', '18-30', '0-18', '50+') with the highest number of survivors?","table":"t007"}
+{"id":"q0115","question":"What is the speed of the slowest wind in our records?","table":"t005"}
+{"id":"q0116","question":"How many roller coasters were introduced in the year 2000?","table":"t017"}
+{"id":"q0117","question":"Is the age of the reviewers above 50 years on average?","table":"t002"}
+{"id":"q0118","question":"List the editions of books in the 'Business, Investment and Economics' category.","table":"t019"}
+{"id":"q0119","question":"What is the Police District with the most incidents?","table":"t001"}
+{"id":"q0120","question":"Give the 6 most common resolutions for incidents.","table":"t001"}
+{"id":"q0121","question":"What is the most important category in our store?","table":"t019"}
+{"id":"q0122","question":"What's the source of wealth for the youngest billionaire?","table":"t008"}
+{"id":"q0123","question":"Is there a rental property listed by a superhost that is instantly bookable?","table":"t020"}
+{"id":"q0124","question":"What is the maximum number of injuries caused by a single tornado?","table":"t004"}
+{"id":"q0125","question":"What are the 4 least common occupations?","table":"t003"}
+{"id":"q0126","question":"What is the easternmost value for X?","table":"t005"}
+{"id":"q0127","question":"What are the dates of the top 4 highest maximum temperatures recorded?","table":"t006"}
+{"id":"q0128","question":"What is the average gross annual salary?","table":"t014"}
+{"id":"q0129","question":"Which weekday has the least complaints?","table":"t009"}
+{"id":"q0130","question":"Converted to euro, how much money did the best performing rollercoaster make?","table":"t017"}
+{"id":"q0131","question":"How many books are written by multiple authors? (explicitly mentioned translators and editors count as authors)","table":"t019"}
+{"id":"q0132","question":"What are the 4 highest resting blood pressures?","table":"t011"}
+{"id":"q0133","question":"List the 4 cities where the four youngest billionaires live.","table":"t008"}
+{"id":"q0134","question":"Which 2 hours see the least complaints?","table":"t009"}
+{"id":"q0135","question":"There were no days when the maximum temperature was below freezing point.","table":"t006"}
+{"id":"q0136","question":"Are there any listings without a specified room type?","table":"t010"}
+{"id":"q0137","question":"How many complaints have been made in Queens?","table":"t009"}
+{"id":"q0138","question":"Who are the three passengers with the highest passenger class?","table":"t007"}
+{"id":"q0139","question":"Does any book have a rating better than 35? Answer True or False","table":"t019"}
+{"id":"q0140","question":"Is the average value of wind speed recorded faster than 3?","table":"t005"}
+{"id":"q0141","question":"What is the ID of the second most sustainable piece of clothing?","table":"t002"}
+{"id":"q0142","question":"Identify the top 4 payment types used by frequency","table":"t018"}
+{"id":"q0143","question":"Is 'Angelica' listed as a food name in the dataset?","table":"t016"}
+{"id":"q0144","question":"What are the top 4 values (in €) of players in the dataset?","table":"t015"}
+{"id":"q0145","question":"Is any patient less than 20?","table":"t013"}
+{"id":"q0146","question":"What are the 4 highest maximum temperatures recorded?","table":"t006"}
+{"id":"q0147","question":"Is there a rollercoaster that made less than 10k USD in a single year?","table":"t017"}
+{"id":"q0148","question":"Which food belongs to the Venison subgroup?","table":"t016"}
+{"id":"q0149","question":"List the lowest 4 single-product price values","table":"t012"}
+{"id":"q0150","question":"How many complaints were raised at midnight?","table":"t009"}
+{"id":"q0151","question":"What are the 3 most common product_type names?","table":"t012"}
+{"id":"q0152","question":"There were no days when the precipitation was greater than 5 inches.","table":"t006"}
+{"id":"q0153","question":"What are the IDs of the three incidents with the highest supervisor district?","table":"t001"}
+{"id":"q0154","question":"How many unique marital statuses are there in the dataset?","table":"t003"}
+{"id":"q0155","question":"Which cholesterol value is related to the patient with the highest number?","table":"t011"}
+{"id":"q0156","question":"Which food has the Root vegetables subgroup?","table":"t016"}
+{"id":"q0157","question":"List the authors of books with more than 10 reviews.","table":"t019"}
+{"id":"q0158","question":"What is the earliest filed report?","table":"t009"}
+{"id":"q0159","question":"What are the number of appearances of the 2 least common groups?","table":"t016"}
+{"id":"q0160","question":"What is the food name of the item with scientific name 'Tilia argentea'?","table":"t016"}
+{"id":"q0161","question":"What is the lowest officer score in dollars?","table":"t001"}
+{"id":"q0162","question":"Which row can be associated with the longest number of partners?","table":"t014"}
+{"id":"q0163","question":"What is the category of the billionaire worth 2000?","table":"t008"}
+{"id":"q0164","question":"Did Mr Harari write a book on history? Answer True or False","table":"t019"}
+{"id":"q0165","question":"List the ratings of the last five books in the dataset","table":"t019"}
+{"id":"q0166","question":"What are the top 2 genders by average fare paid?","table":"t007"}
+{"id":"q0167","question":"Which manufacturer has built the fastest roller coaster?","table":"t017"}
+{"id":"q0168","question":"Is there a rental property with exactly 5 bedrooms?","table":"t020"}
+{"id":"q0169","question":"All tornadoes in the dataset occurred in the 21st century.","table":"t004"}
+{"id":"q0170","question":"Which division is most commonly mentioned in the reviews?","table":"t002"}
+{"id":"q0171","question":"Are all women in the dataset predicted to be free of diabetes? (to have diabetes is associated with the positive label of the model)","table":"t013"}
+{"id":"q0172","question":" What are the 2 (non-unique) product types associated with the highest 2 revenues of a single given purchase? Answer with a list with 2 elements.","table":"t012"}
+{"id":"q0173","question":"What is the age of the woman with the lowest body mass index?","table":"t013"}
+{"id":"q0174","question":"Do all reviews come from the same department?","table":"t002"}
+{"id":"q0175","question":"Are there more single individuals than married ones in the dataset?","table":"t014"}
+{"id":"q0176","question":"How many days was the apartment with ID 53961488 available in the last months?","table":"t020"}
+{"id":"q0177","question":"Which book is considered the best by our clients?","table":"t019"}
+{"id":"q0178","question":"Do we still have enough stock of all books? Answer True or False","table":"t019"}
+{"id":"q0179","question":"Do we have a separate category for drinking chocolate in our stores?","table":"t012"}
+{"id":"q0180","question":"Are all reviews_per_month values greater than 5?","table":"t010"}
+{"id":"q0181","question":"What is the lowest minimum temperature recorded?","table":"t006"}
+{"id":"q0182","question":"How many unique food groups are there in the dataset?","table":"t016"}
+{"id":"q0183","question":"What is the single listing with a perfect location score?","table":"t010"}
+{"id":"q0184","question":"What are the locations of the top 5 roller coasters with the highest G-force?","table":"t017"}
+{"id":"q0185","question":"Are there any entries where the temperature is below freezing level in Celsius?","table":"t005"}
+{"id":"q0186","question":"How many unique nationalities are present in the dataset?","table":"t014"}
+{"id":"q0187","question":"What is the ride with the latest time?","table":"t018"}
+{"id":"q0188","question":"What was the date for the most destructive tornado?","table":"t004"}
+{"id":"q0189","question":"Are all products recommended?","table":"t002"}
+{"id":"q0190","question":"Report the 4 highest toll amounts paid.","table":"t018"}
+{"id":"q0191","question":"What are the unique product_category names in transactions with transaction_qty > 5? If there are none answer with an empty list","table":"t012"}
+{"id":"q0192","question":"List the categories of books with ratings above 20.","table":"t019"}
+{"id":"q0193","question":"What are the pickup times for the four highest payment types?","table":"t018"}
+{"id":"q0194","question":"What is the status of the roller coaster with the highest G-force?","table":"t017"}
+{"id":"q0195","question":"Which are the 2 most reviewed categories in Division Name?","table":"t002"}
+{"id":"q0196","question":"What is the average age of the reviewers?","table":"t002"}
+{"id":"q0197","question":"Is there any food worth more than 20000 kcal?","table":"t016"}
+{"id":"q0198","question":"What is the pickup date for the second lowest aggregated taxi score?","table":"t018"}
+{"id":"q0199","question":"What is the cholesterol level recorded for the patient aged 64?","table":"t011"}
+{"id":"q0200","question":"What is the date of the tornado that didn't cause any fatalities?","table":"t004"}
+{"id":"q0201","question":"Does the dataset have fewer than 200k rows?","table":"t012"}
+{"id":"q0202","question":"List the unique height values (converted to cm) found among of women with a BMI<18.5.","table":"t013"}
+{"id":"q0203","question":"What is the sub group of the food with scientific name 'Tilia argentea'?","table":"t016"}
+{"id":"q0204","question":"Assuming all books are similar in reading difficulty, which category does the book that would take longest to read belong to?","table":"t019"}
+{"id":"q0205","question":"If we had 30 copies of the arabic reader this morning, how many have we sold?","table":"t019"}
+{"id":"q0206","question":"What is the location of the first purchase row-wise?","table":"t012"}
+{"id":"q0207","question":"How many days was the apartment with ID 23431443 available in the last months?","table":"t020"}
+{"id":"q0208","question":"How much stock (in number of books) of Ben Graham's work is there in this store?","table":"t019"}
+{"id":"q0209","question":"Does the dataset contain a price lower than 10EUR?","table":"t019"}
+{"id":"q0210","question":"List the top 4 ranks of female billionaires.","table":"t008"}
+{"id":"q0211","question":"Could you list the unique weekday names our transactions are recorded in?","table":"t012"}
+{"id":"q0212","question":"Did all the trips use a payment type of either 1 or 2?","table":"t018"}
+{"id":"q0213","question":"Name the player with the highest brand earnings","table":"t015"}
+{"id":"q0214","question":"What is the pickup date for the lowest aggregated taxi score?","table":"t018"}
+{"id":"q0215","question":"What record of the table has the highest brand_earnings_2 reported","table":"t015"}
+{"id":"q0216","question":"What are the monthly income of the person with the lowest trip score?","table":"t003"}
+{"id":"q0217","question":"What are the top three customerIDs by city tier?","table":"t003"}
+{"id":"q0218","question":"What are the 5 highest counts of listings by a single host for entire homes?","table":"t010"}
+{"id":"q0219","question":"List the three most common incident categories on Fridays.","table":"t001"}
+{"id":"q0220","question":"What is the name of the billionaire with the lowest social score?","table":"t008"}
+{"id":"q0221","question":"Which number of pregnancies is most common?","table":"t013"}
+{"id":"q0222","question":"List the youngest 3 ages of billionaires who have a philanthropy score of 5.","table":"t008"}
+{"id":"q0223","question":"What is the designation of the highest trip score?","table":"t003"}
+{"id":"q0224","question":"How many unique states are represented in the dataset?","table":"t004"}
+{"id":"q0225","question":"What is the total number of women in the dataset?","table":"t013"}
+{"id":"q0226","question":"What is the size of the biggest apartment in sqft?","table":"t020"}
+{"id":"q0227","question":"What is the report type filled in May?","table":"t009"}
+{"id":"q0228","question":"What are the 3 hottest temperatures recorded?","table":"t005"}
+{"id":"q0229","question":"What are the bottom 5 potential scores in the dataset?","table":"t015"}
+{"id":"q0230","question":"List the 6 highest complaint numbers from the dataset.","table":"t009"}
+{"id":"q0231","question":"What is the ID of the least dangerous incident reported?","table":"t001"}
+{"id":"q0232","question":"What is the candidate that would me most satisfied being offered a trip to Brussels?","table":"t003"}
+{"id":"q0233","question":"Does everyone have normal resting electrocardiographic results?","table":"t011"}
+{"id":"q0234","question":"What is the height of the participant with the lowest dating score?","table":"t014"}
+{"id":"q0235","question":"Name the 33 year old player","table":"t015"}
+{"id":"q0236","question":"What is the average unitary price in our transactions?","table":"t012"}
+{"id":"q0237","question":"What are the 4 recorded humidity percentages of the 4 driest records?","table":"t005"}
+{"id":"q0238","question":"What is the time of submission for the two youngest participants?","table":"t014"}
+{"id":"q0239","question":"Which payment type is the most common in the dataset?","table":"t018"}
+{"id":"q0240","question":"If I can read 200 pages a day and I want to pick a book that I can read in half a day, what is the number of books that I can choose from?","table":"t019"}
+{"id":"q0241","question":"Is there a customer with designation 'VP'?","table":"t003"}
+{"id":"q0242","question":"How many rental properties are there in the dataset?","table":"t020"}
+{"id":"q0243","question":"Does any patient weight less than 100 pounds?","table":"t013"}
+{"id":"q0244","question":"What is the single listing with the least number of bedrooms?","table":"t010"}
+{"id":"q0245","question":"Name the eight billionaires with the lowest worth","table":"t008"}
+{"id":"q0246","question":"What are the 6 lowest cholesterol levels in the dataset?","table":"t011"}
+{"id":"q0247","question":"How long is the book that costs 450?","table":"t019"}
+{"id":"q0248","question":"What is the height of the tallest patient in inches?","table":"t011"}
+{"id":"q0249","question":"What is the product with the lowest unitary price?","table":"t012"}
+{"id":"q0250","question":"What is the row with the highest tmax recorded?","table":"t006"}
+{"id":"q0251","question":"Name the tallest player","table":"t015"}
+{"id":"q0252","question":"What category does Brewed Chai tea belong to?","table":"t012"}
+{"id":"q0253","question":"What is the maximum amount of products that were sold in a single given transaction?","table":"t012"}
+{"id":"q0254","question":"List the categories of the first five books.","table":"t019"}
+{"id":"q0255","question":"What is the designation of the customer with ID 200002?","table":"t003"}
+{"id":"q0256","question":"What is the maximum number of reviews a property has received?","table":"t020"}
+{"id":"q0257","question":"Is there a food item with 'Fruits' as its group?","table":"t016"}
+{"id":"q0258","question":"What is the common name of the healthiest food for celiac allergies","table":"t016"}
+{"id":"q0259","question":"Name the rollercoaster with the lowest social media score","table":"t017"}
+{"id":"q0260","question":"List the bottom 3 hair lengths in terms of frequency.","table":"t014"}
+{"id":"q0261","question":"On average, how much fare did the passengers pay?","table":"t007"}
+{"id":"q0262","question":"What is the total number of book pages in our database?","table":"t019"}
+{"id":"q0263","question":"What are the names of the top 3 fastest roller coasters?","table":"t017"}
+{"id":"q0264","question":"Did anyone pay tolls over 2 dollars in a single trip?","table":"t018"}
+{"id":"q0265","question":"Is there any trip with more than 6 passengers?","table":"t018"}
+{"id":"q0266","question":"Provide a list with the unique reported pregnancy numbers of women weighing more (>) than 70000g. If there are none answer with an empty list.","table":"t013"}
+{"id":"q0267","question":"List the unique full names of the days where wind speed has been faster than 5mph.","table":"t005"}
+{"id":"q0268","question":"Are there any players who are taller than 6 feet and have an agility score above 90?","table":"t015"}
+{"id":"q0269","question":"What is the maximum age of patients in the dataset?","table":"t011"}
+{"id":"q0270","question":"What is the reviews per month ratio listed with the highest price?","table":"t010"}
+{"id":"q0271","question":"What is the ID of the most dangerous incident reported?","table":"t001"}
+{"id":"q0272","question":"Which cholesterol value is related to the patient with the lowest patient id?","table":"t011"}
+{"id":"q0273","question":"What are the top 2 most common groups? If there are two that have the same number of appearances give preference alphabetically.","table":"t016"}
+{"id":"q0274","question":"Which row has the most average net worth?","table":"t008"}
+{"id":"q0275","question":"Which are the top 5 states with the highest average tornado magnitude?","table":"t004"}
+{"id":"q0276","question":"A customer asked for a book titled 'The greatest book to ever exist', do we have it in stock? Answer True or False","table":"t019"}
+{"id":"q0277","question":"What are the 5 least common food groups?","table":"t016"}
+{"id":"q0278","question":"How many unique passenger classes are present in the dataset?","table":"t007"}
+{"id":"q0279","question":"Does every roller coaster have a G-force value?","table":"t017"}
+{"id":"q0280","question":"Which row paid the lowest fare?","table":"t007"}
+{"id":"q0281","question":"What is the acceptance rate of the host of the property that can accommodate the most number of guests?","table":"t020"}
+{"id":"q0282","question":"What is the worse neighbourhood present in the dataset?","table":"t010"}
+{"id":"q0283","question":"Name the top 5 civil statuses represented in the dataset.","table":"t014"}
+{"id":"q0284","question":"Is there anyone making over 20000 dollars a week?","table":"t003"}
+{"id":"q0285","question":"List the 5 (can be repeated) highest wind speeds recorded.","table":"t005"}
+{"id":"q0286","question":"What is the oldest ID in this dataset?","table":"t020"}
+{"id":"q0287","question":"Is the person with the highest net worth self-made?","table":"t008"}
+{"id":"q0288","question":"What are the 3 most common occupations?","table":"t003"}
+{"id":"q0289","question":"Who are the two shortest players?","table":"t015"}
+{"id":"q0290","question":"What is the scientific name of the food named 'Colorado pinyon'?","table":"t016"}
+{"id":"q0291","question":"What are the abbreviated month names where transactions have been present?","table":"t012"}
+{"id":"q0292","question":"What is the most common drop-off location?","table":"t018"}
+{"id":"q0293","question":"What is the name of the food that is 831170 calories?","table":"t016"}
+{"id":"q0294","question":"What is the latest dated complaint in the dataset?","table":"t009"}
+{"id":"q0295","question":"Does any patient weight more than 100 pounds?","table":"t013"}
+{"id":"q0296","question":"Is there any billionaire worth less than 1100 millions of euros?","table":"t008"}
+{"id":"q0297","question":"What are the six dates with the highest precipitation recorded?","table":"t006"}
+{"id":"q0298","question":"Name the shortest four food names","table":"t016"}
+{"id":"q0299","question":"List the highest 6 final worth values of billionaires in the 'Technology' category.","table":"t008"}
+{"id":"q0300","question":"Which passenger class has the highest number of survivors?","table":"t007"}
+{"id":"q0301","question":"Which neighbourhood has the most listings?","table":"t010"}
+{"id":"q0302","question":"Who is the passenger in the fourth class?","table":"t007"}
+{"id":"q0303","question":"Identify the 5 largest total amounts paid for trips.","table":"t018"}
+{"id":"q0304","question":"What is the label id of the month with the largest area burned?","table":"t005"}
+{"id":"q0305","question":"What is the resting BP of the five lowest cholesterol levels recorded?","table":"t011"}
+{"id":"q0306","question":"Which state has experienced the most tornadoes?","table":"t004"}
+{"id":"q0307","question":"What are the 4 least common hair colors?","table":"t014"}
+{"id":"q0308","question":"Is there any food worth less than 20000 kcal?","table":"t016"}
+{"id":"q0309","question":"What's the most common gender among the survivors?","table":"t007"}
+{"id":"q0310","question":"Which 3 incident years have the lowest number of online filed reports? If two have the same number choose the latest year","table":"t001"}
+{"id":"q0311","question":"What is the longest length of a tornado path in the dataset?","table":"t004"}
+{"id":"q0312","question":"What is the name of the billionaire worth 1100?","table":"t008"}
+{"id":"q0313","question":"On which date was the highest maximum temperature recorded?","table":"t006"}
+{"id":"q0314","question":"What is the ID of the incident that received the lowest officer score?","table":"t001"}
+{"id":"q0315","question":"Is there a roller coaster in the dataset that operates at a speed more than 100 mph?","table":"t017"}
+{"id":"q0316","question":"How many fires affected a negligible (zero) amount of terrain?","table":"t005"}
+{"id":"q0317","question":"What is the size of the biggest apartment in square meters?","table":"t020"}
+{"id":"q0318","question":"Do the majority of respondents have a height greater than 170 cm?","table":"t014"}
+{"id":"q0319","question":"Is there any measuring that recorded 0% humidity ?","table":"t005"}
+{"id":"q0320","question":"What is the fire of the windiest day recorded?","table":"t005"}
+{"id":"q0321","question":"What is the civil status of the five oldest participants?","table":"t014"}
+{"id":"q0322","question":"List highest 3 different revenues a given transaction has yielded?","table":"t012"}
+{"id":"q0323","question":"Name the three IDs of the review that received the most positive feedback","table":"t002"}
+{"id":"q0324","question":"Are there players who have a greater overall score than their potential score?","table":"t015"}
+{"id":"q0325","question":"List the 2 countries with the least number of billionaires. If there are more than two with the same number take the first two alphabetically.","table":"t008"}
+{"id":"q0326","question":"Who is the passenger with a credit score of 981043?","table":"t007"}
+{"id":"q0327","question":"List the years with the top 4 highest incident counts.","table":"t001"}
+{"id":"q0328","question":"If the year starts in January, what is the numeric id of the worst month in terms of number of fires?","table":"t005"}
+{"id":"q0329","question":"List the unique numerical weekly values present in this dataset","table":"t012"}
+{"id":"q0330","question":"How many women weight less than 60 kg?","table":"t013"}
+{"id":"q0331","question":"What is the average overall score of players from France?","table":"t015"}
+{"id":"q0332","question":"What type of the roller coaster is the oldest in the dataset?","table":"t017"}
+{"id":"q0333","question":"Is every passenger's name unique?","table":"t007"}
+{"id":"q0334","question":"Provide the size of the top 3 greatest areas a fire affected.","table":"t005"}
+{"id":"q0335","question":"Is there any record where the area affected is greater than 50ha?","table":"t005"}
+{"id":"q0336","question":"What is the product with the highest unitary price?","table":"t012"}
+{"id":"q0337","question":" Is 99 an existing id for a store?","table":"t012"}
+{"id":"q0338","question":"What are the names of the five people with the least final worth?","table":"t008"}
+{"id":"q0339","question":"How many unique sub groups are there in the dataset?","table":"t016"}
+{"id":"q0340","question":"What percentage of days was the apartment with ID 53961488 available in the last months?","table":"t020"}
+{"id":"q0341","question":"What is the product pitched to the customer with ID 200001?","table":"t003"}
+{"id":"q0342","question":"What was the most effective pitch duration?","table":"t003"}
+{"id":"q0343","question":"What is the longest book of the five with the least copies left?","table":"t019"}
+{"id":"q0344","question":"How much is the poorest billionaire worth if converted to euro?","table":"t008"}
+{"id":"q0345","question":"Name the six oldest rollercoasters by year of introduction","table":"t017"}
+{"id":"q0346","question":"Are there any trips with a total distance greater than 30 miles?","table":"t018"}
+{"id":"q0347","question":"Who has facial hair longer than 1m?","table":"t014"}
+{"id":"q0348","question":"What is the most frequent BMI value in the dataset?","table":"t013"}
+{"id":"q0349","question":"How much is the lowest special_database_price in dollars?","table":"t010"}
+{"id":"q0350","question":"Do all hosts verify their identity?","table":"t010"}
+{"id":"q0351","question":"Are there more than 10 unique months in the dataset?","table":"t005"}
+{"id":"q0352","question":"What is the closest sourced product?","table":"t012"}
+{"id":"q0353","question":"Are all of the horizontal axis coordinates plotted to the right of the third column?","table":"t005"}
+{"id":"q0354","question":"How many unique food items are there in the dataset?","table":"t016"}
+{"id":"q0355","question":"Which ones are the two hosts with the shortest response time?","table":"t020"}
+{"id":"q0356","question":"Which are the top 2 states with the most tornado-related injuries? If in a tie then select alphabetically. ","table":"t004"}
+{"id":"q0357","question":"What is the most common room type in the listings?","table":"t010"}
+{"id":"q0358","question":"What is the date of the tornado tornado that happened in june?","table":"t004"}
+{"id":"q0359","question":"Name the single food belonging to the animal foods group","table":"t016"}
+{"id":"q0360","question":"What are the ages of the 4 youngest customers?","table":"t003"}
+{"id":"q0361","question":"Which class of clothing is most commonly reviewed?","table":"t002"}
+{"id":"q0362","question":"What is the average G-force across all roller coasters in the dataset?","table":"t017"}
+{"id":"q0363","question":"How many listings don't have a valid price?","table":"t010"}
+{"id":"q0364","question":"Are there patients without heart disease?","table":"t011"}
+{"id":"q0365","question":"List the top 2 most common sources of wealth for billionaires.","table":"t008"}
+{"id":"q0366","question":"On what date did the longest tornado (by path length) occur?","table":"t004"}
+{"id":"q0367","question":"Which hour has the lowest number of transactions? Answer with a number from 0 to 23.","table":"t012"}
+{"id":"q0368","question":"What are the 5 most common sub groups?","table":"t016"}
+{"id":"q0369","question":"List the 5 smallest values in the 'DC' column.","table":"t005"}
+{"id":"q0370","question":"Is the Mayor's office of special enforcement one of the agencies handling complaints?","table":"t009"}
+{"id":"q0371","question":"Is the most frequent hair color black?","table":"t014"}
+{"id":"q0372","question":"Who is the passenger with one spouse aboard?","table":"t007"}
+{"id":"q0373","question":"list the top 3 longest trip distances","table":"t018"}
+{"id":"q0374","question":"What property type has the most listings?","table":"t010"}
+{"id":"q0375","question":"Which are the 2 lowest values of host response rates above 0% ?","table":"t020"}
+{"id":"q0376","question":"Was the oldest generated ID in the dataset generated after march 2012?","table":"t020"}
+{"id":"q0377","question":"What is the highest brand_earnings_2 reported by any player after converting it to USD?","table":"t015"}
+{"id":"q0378","question":"How many unique types of incident categories are there in the dataset?","table":"t001"}
+{"id":"q0379","question":"What are the 2 numbers of reviews received by the 2 most reviewed properties?","table":"t020"}
+{"id":"q0380","question":"What is the minimum weight along the five oldest patients?","table":"t013"}
+{"id":"q0381","question":"How many properties have received the worst possible (0-5) review score for communication?","table":"t010"}
+{"id":"q0382","question":"There are no tornadoes that resulted in more than 100 fatalities.","table":"t004"}
+{"id":"q0383","question":"Who is the interviewee with a dating score of 981043?","table":"t014"}
+{"id":"q0384","question":"Is there any woman younger than 18 years?","table":"t013"}
+{"id":"q0385","question":"What are the four dates with the highest temperature recorded?","table":"t006"}
+{"id":"q0386","question":"What are the 2 years with the highest incident counts.","table":"t001"}
+{"id":"q0387","question":"Provide me with a list containing all the lengths of the books about computer science.","table":"t019"}
+{"id":"q0388","question":"What is the highest code value?","table":"t005"}
+{"id":"q0389","question":"Which 2 roller coasters have the highest number of inversions?","table":"t017"}
+{"id":"q0390","question":"How many pages does Sapiens have?","table":"t019"}
+{"id":"q0391","question":"Is there any food worth more than 30000 jul?","table":"t016"}
+{"id":"q0392","question":"What is the review with a positive feedback count of 11?","table":"t002"}
+{"id":"q0393","question":"What is the range (max-min) of the different heights in meters? Answer with a single number","table":"t013"}
+{"id":"q0394","question":"Is there a non-self-made billionaire in the top 5 ranks?","table":"t008"}
+{"id":"q0395","question":"Is 5 the ID of the store with the most transactions?","table":"t012"}
+{"id":"q0396","question":"What is the average incident count per year?","table":"t001"}
+{"id":"q0397","question":"Is there a date which recorded a precipitation lower than 20mm per square meter?","table":"t006"}
+{"id":"q0398","question":"What is the review for the prettiest dress?","table":"t002"}
+{"id":"q0399","question":"List the 4 categories with the fewest billionaires.","table":"t008"}
+{"id":"q0400","question":"No tornado has a length greater than 100 miles.","table":"t004"}
+{"id":"q0401","question":"What are the three most common group name lengths?","table":"t016"}
+{"id":"q0402","question":"What is the average cholesterol level in the dataset?","table":"t011"}
+{"id":"q0403","question":"How many billionaires are there from the 'Technology' category?","table":"t008"}
+{"id":"q0404","question":"How many books are cheaper than 2USD?","table":"t019"}
+{"id":"q0405","question":"Is any temperature recorded more than 20ºF?","table":"t005"}
+{"id":"q0406","question":"What are the 2 least common pitched products?","table":"t003"}
+{"id":"q0407","question":"What is the average tip amount given by passengers?","table":"t018"}
+{"id":"q0408","question":"What are the 5 oldest Ages of reviewers?","table":"t002"}
+{"id":"q0409","question":"Is 'Unmarried' listed as a marital status in the dataset?","table":"t003"}
+{"id":"q0410","question":"Could you list the 3 fare ranges present in the dataset with the least survivors: (0-50, 50-100, 100-150, 150+)?","table":"t007"}
+{"id":"q0411","question":"What is the most important age in the dataset for our study?","table":"t013"}
+{"id":"q0412","question":"What is the most value of the status marking hereditary diabetes risk in the dataset?","table":"t013"}
+{"id":"q0413","question":"What is the name of the food with 792877 calories","table":"t016"}
+{"id":"q0414","question":"What are the three most common incident descriptions?","table":"t001"}
+{"id":"q0415","question":"At what date whas the slowest tornado recorded?","table":"t004"}
+{"id":"q0416","question":"Are all women in the dataset younger than 40 years?","table":"t013"}
+{"id":"q0417","question":"Is there any book published by Harper Collins for India?","table":"t019"}
+{"id":"q0418","question":"Name the single host (by ID) with an acceptance rate lower than 80%","table":"t020"}
+{"id":"q0419","question":"What are the oldest 3 ages among the survivors?","table":"t007"}
+{"id":"q0420","question":"Do any complaints have 'Dog' as a descriptor?","table":"t009"}
+{"id":"q0421","question":"List the 5 categories of the last five books in the dataset.","table":"t019"}
+{"id":"q0422","question":"Did we ever sell 20 items in the same transaction?","table":"t012"}
+{"id":"q0423","question":"What is the maximum fare amount charged for a trip?","table":"t018"}
+{"id":"q0424","question":"What is the name of the single rollercoaster has been removed from its park?","table":"t017"}
+{"id":"q0425","question":"What was the apartment most available in the last three months?","table":"t020"}
+{"id":"q0426","question":"What is the most common ST slope among patients with heart disease?","table":"t011"}
+{"id":"q0427","question":"What is the reviews per month listed with the lowest special price?","table":"t010"}
+{"id":"q0428","question":"How much does the heaviest person in the dataset weight?","table":"t013"}
+{"id":"q0429","question":"What is the longest piece of cloth used (in cm)?","table":"t002"}
+{"id":"q0430","question":"What is the location of the roller coaster with the highest number of inversions?","table":"t017"}
+{"id":"q0431","question":"What is the name of the most dangerous rollercoaster?","table":"t017"}
+{"id":"q0432","question":"What is the candidate with the most ideal trip score for a mid-sized offer?","table":"t003"}
+{"id":"q0433","question":"Is there any report longer than 500 characters?","table":"t009"}
+{"id":"q0434","question":"What is the designation of the lowest trip score?","table":"t003"}
+{"id":"q0435","question":"Where was the worst tornado recorded?","table":"t004"}
+{"id":"q0436","question":"What is the name of the billionaire with the highest social score?","table":"t008"}
+{"id":"q0437","question":"Which 4 agencies handle the most complaints?","table":"t009"}
+{"id":"q0438","question":"Which vendor has the most trips recorded?","table":"t018"}
+{"id":"q0439","question":"What is the name of the windiest day on average?","table":"t005"}
+{"id":"q0440","question":"Who are the three passengers with the highest credit score?","table":"t007"}
+{"id":"q0441","question":"Name the 3 happiness values for the 3 unhappiest people in the happiness scale.","table":"t014"}
+{"id":"q0442","question":"On which date was the deepest snow depth recorded?","table":"t006"}
+{"id":"q0443","question":"What is the age of the patient with a MaxHR of 122?","table":"t011"}
+{"id":"q0444","question":"Name the single food belonging to the nuts group","table":"t016"}
+{"id":"q0445","question":"What is the pickup date for the highest aggregated taxi score?","table":"t018"}
+{"id":"q0446","question":"Is any temperature recorded less than 20ºC?","table":"t005"}
+{"id":"q0447","question":"Is there any report longer than 500?","table":"t009"}
+{"id":"q0448","question":"What is the poorest class of passengers?","table":"t007"}
+{"id":"q0449","question":"What is the incident with the lowest longitude?","table":"t001"}
+{"id":"q0450","question":"Which row has the highest net worth? ","table":"t008"}
+{"id":"q0451","question":"What is the most common resolution for incidents reported online?","table":"t001"}
+{"id":"q0452","question":"What is the most common level of studies achieved?","table":"t014"}
+{"id":"q0453","question":"How many billionaires have a philanthropy score above 3?","table":"t008"}
+{"id":"q0454","question":"How many active stores do we own according to this dataset?","table":"t012"}
+{"id":"q0455","question":"Which category does the richest billionaire belong to?","table":"t008"}
+{"id":"q0456","question":"List the 6 lowest review scores for communication.","table":"t010"}
+{"id":"q0457","question":"What is the civil status of the two youngest participants?","table":"t014"}
+{"id":"q0458","question":"Are there any complaints made in Brooklyn?","table":"t009"}
+{"id":"q0459","question":"What is the least common resting electrocardiographic result?","table":"t011"}
+{"id":"q0460","question":"What is the second richest class of passengers?","table":"t007"}
+{"id":"q0461","question":"What is the Clothing ID of the reviewer that is 30 years old?","table":"t002"}
+{"id":"q0462","question":" What is the name of the animal involved in the production of the most expensive coffee-related product that we offer? Answer with a value present in a cell of the database.","table":"t012"}
+{"id":"q0463","question":"What is the record that reflects the tallest roller coaster?","table":"t017"}
+{"id":"q0464","question":"Who are the seven passengers with the lowest passenger class?","table":"t007"}
+{"id":"q0465","question":"Are there any players who joined their current club before they were 18 years old?","table":"t015"}
+{"id":"q0466","question":"What is the product type of the transactions with yielded the most money in revenue? Answer with a category.","table":"t012"}
+{"id":"q0467","question":"What's the rank of the wealthiest non-self-made billionaire?","table":"t008"}
+{"id":"q0468","question":"Name the two fastest rollercoasters","table":"t017"}
+{"id":"q0469","question":"What is the review with the highest positive feedback count?","table":"t002"}
+{"id":"q0470","question":"What are the 2 most common ST slopes among patients with heart disease?","table":"t011"}
+{"id":"q0471","question":"Name the single occupation associated with a pitch duration of 17","table":"t003"}
+{"id":"q0472","question":"What are the dates of the top 2 deepest snow depth recorded?","table":"t006"}
+{"id":"q0473","question":"What is the total number of roller coasters designed by 'Edwin Madeupname' in the dataset?","table":"t017"}
+{"id":"q0474","question":"What is the maximum number of bedrooms a property has in this dataset?","table":"t010"}
+{"id":"q0475","question":"How many unique clothing items are there in the dataset?","table":"t002"}
+{"id":"q0476","question":"At what date whas the second fastest tornado recorded?","table":"t004"}
+{"id":"q0477","question":"Who is the passenger with no siblings or spouses aboard? ","table":"t007"}
+{"id":"q0478","question":"How many unique descriptors are present in the dataset?","table":"t009"}
+{"id":"q0479","question":"What is the most common position of players in the dataset?","table":"t015"}
+{"id":"q0480","question":"What are the top 2 most common pitched products?","table":"t003"}
+{"id":"q0481","question":"What is the longest piece of cloth used (in m)?","table":"t002"}
+{"id":"q0482","question":"What is the range (max - min) of 'DC' values?","table":"t005"}
+{"id":"q0483","question":" Is there a transaction where more than 10 products were sold?","table":"t012"}
+{"id":"q0484","question":"What was the lengthiest tornado (in km)?","table":"t004"}
+{"id":"q0485","question":"Mention the 2 most common weekdays for complaints.","table":"t009"}
+{"id":"q0486","question":"Who is the most attractive participant judging by eye color?","table":"t014"}
+{"id":"q0487","question":"What is the most common nationality in the dataset?","table":"t015"}
+{"id":"q0488","question":"List the unique month names corresponding to the driest 4 percentages of RH.","table":"t005"}
+{"id":"q0489","question":"Who is the shortest patient?","table":"t013"}
+{"id":"q0490","question":"List the unique ages of the youngest five women who have a diabetes risk associated with their family. If there are less than five answer with all the unique ages that match the criteria.","table":"t013"}
+{"id":"q0491","question":"What is the location of our most popular store?","table":"t012"}
+{"id":"q0492","question":"Are there food items with 'Nuts' as their sub group?","table":"t016"}
+{"id":"q0493","question":"What are the 5 lowest minimum temperatures recorded?","table":"t006"}
+{"id":"q0494","question":"Are all roller coasters in the dataset designed by 'Werner Stengel' removed?","table":"t017"}
+{"id":"q0495","question":"How many unique clubs are there in the dataset?","table":"t015"}
+{"id":"q0496","question":"What is the total number of transactions carried on a Sunday?","table":"t012"}
+{"id":"q0497","question":"Who is the customer aged 52?","table":"t003"}
+{"id":"q0498","question":"Which are the 2 most preferred room types?","table":"t010"}
+{"id":"q0499","question":"Name the player with the lowest brand earnings","table":"t015"}
+{"id":"q0500","question":"What are the dates for the three tornadoes with the most injuries?","table":"t004"}
+{"id":"q0501","question":"Are there any rental properties that can accommodate more than 10 guests?","table":"t020"}
+{"id":"q0502","question":"Where was the least destructive tornado recorded?","table":"t004"}
+{"id":"q0503","question":"Assuming monetary amounts are disclosed in dollars, what is the maximum amount paid in euros?","table":"t018"}
+{"id":"q0504","question":"What is the incident with the lowest latitude?","table":"t001"}
+{"id":"q0505","question":"How many teen pregnancies are there in this dataset?","table":"t013"}
+{"id":"q0506","question":"Which month number corresponds to the highest average 'ISI' value?","table":"t005"}
+{"id":"q0507","question":"Which club has the most players in the dataset?","table":"t015"}
+{"id":"q0508","question":"What's the maximum age of the passengers?","table":"t007"}
+{"id":"q0509","question":"Do we have any book on sale? Answer True or False","table":"t019"}
+{"id":"q0510","question":"Which are the top 2 most reviewed categories in Class Name?","table":"t002"}
+{"id":"q0511","question":"What is the average rating of all books?","table":"t019"}
+{"id":"q0512","question":"What is the highest price per night for a rental property?","table":"t020"}
+{"id":"q0513","question":"What is the height of the patient with 23.10BMI?","table":"t013"}
+{"id":"q0514","question":"Is there a rollercoaster that made more than 10k USD in a single year?","table":"t017"}
+{"id":"q0515","question":"What are the IDs of the five incidents with the highest supervisor district?","table":"t001"}
+{"id":"q0516","question":"Is any product revenue more than 9 EUR?","table":"t012"}
+{"id":"q0517","question":"What is the report filed the latest?","table":"t009"}
+{"id":"q0518","question":"Is there any report longer than 500 words?","table":"t009"}
+{"id":"q0519","question":"Are there more than 20 unique clothing items in the dataset?","table":"t002"}
+{"id":"q0520","question":"What are the dates of the top 5 highest recorded precipitation events?","table":"t006"}
+{"id":"q0521","question":"Which tornado caused the most fatalities?","table":"t004"}
+{"id":"q0522","question":"Name the single host (by ID) with an acceptance rate over 50%","table":"t020"}
+{"id":"q0523","question":"What is the lowest BMI amongst the 4 oldest patients?","table":"t013"}
+{"id":"q0524","question":"Provide the 3 names of the days when fires were most frequently recorded. ","table":"t005"}
+{"id":"q0525","question":"What are the seven complaint types filed earliest by hour?","table":"t009"}
+{"id":"q0526","question":"Which are the top 5 nationalities in terms of the average overall score of their players?","table":"t015"}
+{"id":"q0527","question":"What are the number of appearances of the 3 most common groups?","table":"t016"}
+{"id":"q0528","question":"What is the earliest dated report the dataset contains?","table":"t009"}
+{"id":"q0529","question":"What is the longest book of the two with the least copies left?","table":"t019"}
+{"id":"q0530","question":"What is the incident with the highest longitude?","table":"t001"}
+{"id":"q0531","question":"What is the number of the incident which happened on a Sunday?","table":"t001"}
+{"id":"q0532","question":"What are the top 3 overall scores in the dataset?","table":"t015"}
+{"id":"q0533","question":"What record of the table has the second lowest brand_earnings_2 reported","table":"t015"}
+{"id":"q0534","question":"What is the maximum number of bedrooms in a property?","table":"t020"}
+{"id":"q0535","question":"How many customers are there in the dataset?","table":"t003"}
+{"id":"q0536","question":"Name the positive feedback count of the 30 year old reviewer","table":"t002"}
+{"id":"q0537","question":"Were there any complaints raised in April?","table":"t009"}
+{"id":"q0538","question":"What are the top 4 maximum gross annual salaries?","table":"t014"}
+{"id":"q0539","question":"What is the standard deviation of the 'ISI' column?","table":"t005"}
+{"id":"q0540","question":"What are the 4 most common number of bedrooms in properties?","table":"t010"}
+{"id":"q0541","question":"Are there customers with 'King' as their pitched product?","table":"t003"}
+{"id":"q0542","question":"How tall is the shortest person in the dataset? Answer with the number of meters.","table":"t013"}
+{"id":"q0543","question":"What is the host response time for the property with the highest number of bedrooms?","table":"t020"}
+{"id":"q0544","question":"How many unique neighbourhoods are there in the dataset?","table":"t010"}
+{"id":"q0545","question":"What is the fire of the hottest day recorded?","table":"t005"}
+{"id":"q0546","question":"What is the most important category in our store?","table":"t019"}
+{"id":"q0547","question":"What is the date for the maximum wind speed recorded?","table":"t006"}
+{"id":"q0548","question":"How many unique values are there in the vertical axis column?","table":"t005"}
+{"id":"q0549","question":"How many suns were there in the title of Hosseinis' novel? Answer with a number","table":"t019"}
+{"id":"q0550","question":"Is there any woman in the dataset with a BMI greater than 30?","table":"t013"}
+{"id":"q0551","question":"What is the median age of women in the dataset?","table":"t013"}
+{"id":"q0552","question":"Does every woman in the dataset have an associated height strictly greater than 1.40 meters?","table":"t013"}
+{"id":"q0553","question":"What's the total number of unique agencies handling complaints?","table":"t009"}
+{"id":"q0554","question":"Which category does the Quran belong to?","table":"t019"}
+{"id":"q0555","question":"Answer with the numeric ID of the day of the week the hottest temperature was recorded","table":"t005"}
+{"id":"q0556","question":"List the top 3 countries with the most billionaires.","table":"t008"}
+{"id":"q0557","question":"Which are the bottom 4 nationalities in terms of the average agility of their players?","table":"t015"}
+{"id":"q0558","question":"Which row is associated with the highest height?","table":"t014"}
+{"id":"q0559","question":"Name the single occupation associated with the shortest pitch duration","table":"t003"}
+{"id":"q0560","question":"What is the highest maximum temperature recorded?","table":"t006"}
+{"id":"q0561","question":"What are the 4 highest ratings given by reviewers?","table":"t002"}
+{"id":"q0562","question":"How much is the richest billionaire worth if converted to euro?","table":"t008"}
+{"id":"q0563","question":"Did any children below the age of 18 survive?","table":"t007"}
+{"id":"q0564","question":"List the 3 largest amount of products bought in one transaction? If there are less than 3 list as many as there are.","table":"t012"}
+{"id":"q0565","question":"What is the most common incident category?","table":"t001"}
+{"id":"q0566","question":"Name the 4 most common rate codes used.","table":"t018"}
+{"id":"q0567","question":"What are the 2 least common scraping sources?","table":"t020"}
+{"id":"q0568","question":"What is the single listing with the most number of bedrooms?","table":"t010"}
+{"id":"q0569","question":"What are the 4 most common chest pain types among male patients?","table":"t011"}
+{"id":"q0570","question":"How much is the highest valued player present in the dataset (in USD)?","table":"t015"}
+{"id":"q0571","question":"list the 2 most frequent store and forward flags.","table":"t018"}
+{"id":"q0572","question":"What are the top 6 number of fatalities caused by tornadoes in the dataset?","table":"t004"}
+{"id":"q0573","question":"What is the book with the least reviews?","table":"t019"}
+{"id":"q0574","question":"How much revenue did our best single transaction bring?","table":"t012"}
+{"id":"q0575","question":"Among those who survived, which fare range was the most common: (0-50, 50-100, 100-150, 150+)?","table":"t007"}
+{"id":"q0576","question":"Which are the bottom 2 states in terms of the average tornado path length?","table":"t004"}
+{"id":"q0577","question":"Could you list the youngest 3 ages among the survivors?","table":"t007"}
+{"id":"q0578","question":"What is the date for the lowest max wind speed recorded?","table":"t006"}
+{"id":"q0579","question":"What is the reviews per month listed with the second highest price?","table":"t010"}
+{"id":"q0580","question":"List the ratings of the top four books with the most reviews?","table":"t019"}
+{"id":"q0581","question":"Who is the patient with the lowest heart rate?","table":"t011"}
+{"id":"q0582","question":"List the different ages (in years) of teenagers found in the dataset.","table":"t013"}
+{"id":"q0583","question":"What is the standard deviation of maximum heart rate among the patients?","table":"t011"}
+{"id":"q0584","question":"What is the tip amount for the negative store and forward flag?","table":"t018"}
+{"id":"q0585","question":"List the page lengths (in numeric form) of the first five books?","table":"t019"}
+{"id":"q0586","question":"What is the richest class of passengers?","table":"t007"}
+{"id":"q0587","question":"List the id number of the patient with the lowest heart rate","table":"t011"}
+{"id":"q0588","question":"Were there any female passengers in the 3rd class who survived?","table":"t007"}
+{"id":"q0589","question":"Is there at least one woman with heredity marked positively?","table":"t013"}
+{"id":"q0590","question":"Who has facial hair longer than 30cm?","table":"t014"}
+{"id":"q0591","question":"Name the single host (by ID) that responded within a few hours","table":"t020"}
+{"id":"q0592","question":"What is the safest rollercoaster for children?","table":"t017"}
+{"id":"q0593","question":"Which day was the minimum 'DMC' value recorded? Answer with the day's name","table":"t005"}
+{"id":"q0594","question":"What is the second to latest filed report?","table":"t009"}
+{"id":"q0595","question":"Name the 4 most frequently occurring police districts.","table":"t001"}
+{"id":"q0596","question":"What is the average BMI across all women?","table":"t013"}
+{"id":"q0597","question":"Which are the top 4 fares paid by survivors?","table":"t007"}
+{"id":"q0598","question":"What's the gender of the billionaire with the highest philanthropy score?","table":"t008"}
+{"id":"q0599","question":"Report the 6 highest fare amounts charged.","table":"t018"}
+{"id":"q0600","question":"Provide the unique values in the vertical axis of the associated graph from bottom to top.","table":"t005"}
+{"id":"q0601","question":"Were there any passengers who paid a fare of more than $500?","table":"t007"}
+{"id":"q0602","question":"Is there any report shorter than 10000?","table":"t009"}
+{"id":"q0603","question":"List the page counts of the first five books in the dataset?","table":"t019"}
+{"id":"q0604","question":"What are the three dates with the lowest precipitation recorded?","table":"t006"}
+{"id":"q0605","question":"Does the youngest billionaire identify as male?","table":"t008"}
+{"id":"q0606","question":"What is the earliest survey id present in the dataset","table":"t011"}
+{"id":"q0607","question":"Which are the 2 lowest values of host response rates?","table":"t020"}
+{"id":"q0608","question":"What is the lowest brand_earnings_2 ever reported after converting it to EUR?","table":"t015"}
+{"id":"q0609","question":"List the page counts of books in the 'History and Tradition' category?","table":"t019"}
+{"id":"q0610","question":"What are the first three letters of the month that has the highest average products per transaction?","table":"t012"}
+{"id":"q0611","question":"What is the stock of the book that is closest to running out copies but hasn't yet?.","table":"t019"}
+{"id":"q0612","question":"Does any patient have a resting blood pressure above 200?","table":"t011"}
+{"id":"q0613","question":"Is there anyone less than 1k euro a week?","table":"t003"}
+{"id":"q0614","question":"What is the lowest code value?","table":"t005"}
+{"id":"q0615","question":"Are there any books with fewer than 100 pages?","table":"t019"}
+{"id":"q0616","question":"Are there any incidents that occurred at the same latitude and longitude more than once?","table":"t001"}
+{"id":"q0617","question":"List the 3 heights of the 3 tallest women in the dataset (in cm).","table":"t013"}
+{"id":"q0618","question":"List the different store ids","table":"t012"}
+{"id":"q0619","question":"What are the top 3 number of injuries caused by tornadoes in the dataset?","table":"t004"}
+{"id":"q0620","question":"What are the names of the bottom 2 people by final worth?","table":"t008"}
+{"id":"q0621","question":"What are the top 4 hours with the most complaints?","table":"t009"}
+{"id":"q0622","question":"Which was the hottest day by median temperature recorded?","table":"t006"}
+{"id":"q0623","question":"What's the highest number of positive feedback received for a review?","table":"t002"}
+{"id":"q0624","question":"There were no days when the snow depth was more than 10 inches.","table":"t006"}
+{"id":"q0625","question":"Is any unitary price higher than 3 USD?","table":"t012"}
+{"id":"q0626","question":"Who is the most attractive participant judging by height?","table":"t014"}
+{"id":"q0627","question":"Which row paid the highest fare?","table":"t007"}
+{"id":"q0628","question":"What is the highest wage present in the dataset (in USD)?","table":"t015"}
+{"id":"q0629","question":"Name the five newest rollercoasters by year of introduction","table":"t017"}
+{"id":"q0630","question":"What are the ages of the 3 oldest customers?","table":"t003"}
+{"id":"q0631","question":"List the authors of books that are not on sale today.","table":"t019"}
+{"id":"q0632","question":"What is the review with the highest special_database_price?","table":"t010"}
+{"id":"q0633","question":"Which row has the lowest net worth?","table":"t008"}
+{"id":"q0634","question":"What are the top 5 magnitudes of tornadoes in the dataset?","table":"t004"}
+{"id":"q0635","question":"What are the 5 highest ages present in the dataset?","table":"t014"}
+{"id":"q0636","question":"What was the apartment most available in the last month?","table":"t020"}
+{"id":"q0637","question":"Which body complexity has the least number of respondents?","table":"t014"}
+{"id":"q0638","question":"What is the categorization of the first product row-wise?","table":"t012"}
+{"id":"q0639","question":"What is the most common rating given by reviewers?","table":"t002"}
+{"id":"q0640","question":"Are there any players whose preferred foot is left and are from a nationality that starts with 'B'?","table":"t015"}
+{"id":"q0641","question":"What are the heights (in ft) of the top 4 tallest roller coasters?","table":"t017"}
+{"id":"q0642","question":"Which month sees the highest number of complaints?","table":"t009"}
+{"id":"q0643","question":"What are the top 2 highest monthly incomes of the customers?","table":"t003"}
+{"id":"q0644","question":"What is the ID of the incident that received the highest officer score?","table":"t001"}
+{"id":"q0645","question":"In the four transactions with the least quantities, what is the highest unitary price?","table":"t012"}
+{"id":"q0646","question":"What is the DMC of the transaction executed in July?","table":"t005"}
+{"id":"q0647","question":"Who is the passenger wit the lowest credit score?","table":"t007"}
+{"id":"q0648","question":"What's the median age of the respondents?","table":"t014"}
+{"id":"q0649","question":"Is there a customer with 'Large Business' as their occupation?","table":"t003"}
+{"id":"q0650","question":"What is the number of the incident which happened on a Wednesday?","table":"t001"}
+{"id":"q0651","question":"Which borough has the most complaints?","table":"t009"}
+{"id":"q0652","question":"What is the review with the lowest special_database_price?","table":"t010"}
+{"id":"q0653","question":"What record of the table has the lowest brand_earnings_2 reported","table":"t015"}
+{"id":"q0654","question":"On which date was the lowest minimum temperature recorded?","table":"t006"}
+{"id":"q0655","question":"How many respondents wear glasses all the time?","table":"t014"}
+{"id":"q0656","question":"List the top 5 most frequent complaint types.","table":"t009"}
+{"id":"q0657","question":"What is the cholesterol level recorded for the patient aged 67?","table":"t011"}
+{"id":"q0658","question":"What are the 5 numbers of guests accommodated by the properties that can accommodate the most guests?","table":"t020"}
+{"id":"q0659","question":"What are the 3 highest recorded precipitation events in inches?","table":"t006"}
+{"id":"q0660","question":"Who is the tallest patient?","table":"t013"}
+{"id":"q0661","question":"Which food belongs to the Alcoholic beverages subgroup?","table":"t016"}
+{"id":"q0662","question":"Name the longest three food names","table":"t016"}
+{"id":"q0663","question":"What is the dropoff location id of the negative store and forward flag?","table":"t018"}
+{"id":"q0664","question":"Are our stores open on Sunday?","table":"t012"}
+{"id":"q0665","question":"Is there any billionaire worth more than 7800 millions of euros?","table":"t008"}
+{"id":"q0666","question":"Provide the name of the days when the 3 highest temperatures were recorded. ","table":"t005"}
+{"id":"q0667","question":"Are all properties in the dataset located in the same neighbourhood?","table":"t010"}
+{"id":"q0668","question":"What is the best cholesterol value recorded?","table":"t011"}
+{"id":"q0669","question":"What are the dates for the two deadliest tornadoes?","table":"t004"}
+{"id":"q0670","question":"What are the 3 highest maximum heart rates among the patients?","table":"t011"}
+{"id":"q0671","question":"How many unique pickup locations are in the dataset?","table":"t018"}
+{"id":"q0672","question":"What are the top 2 wages (in €) of players in the dataset?","table":"t015"}
+{"id":"q0673","question":"On what date did the most destructive tornado (by injuries) occur?","table":"t004"}
+{"id":"q0674","question":"What is the most common chest pain type among patients?","table":"t011"}
+{"id":"q0675","question":"What is the ID of the least sustainable piece of clothing?","table":"t002"}
+{"id":"q0676","question":"What is the book with the most reviews?","table":"t019"}
+{"id":"q0677","question":"List the different prediction outcomes for diabetes found in the dataset.","table":"t013"}
+{"id":"q0678","question":"Which row is associated with the shortest person?","table":"t014"}
+{"id":"q0679","question":"All recorded temperatures are above freezing point.","table":"t006"}
+{"id":"q0680","question":"Is there a woman with a weight of exactly 50000 grams?","table":"t013"}
+{"id":"q0681","question":"What is the total number of books that we are selling below their usual price?","table":"t019"}
+{"id":"q0682","question":"What is the title of the billionaire with the lowest rank?","table":"t008"}
+{"id":"q0683","question":"Name the shortest three food names","table":"t016"}
+{"id":"q0684","question":"Were there any trips that cost more than $100 in total?","table":"t018"}
+{"id":"q0685","question":"How many books could be said to fall in the islamic category?","table":"t019"}
+{"id":"q0686","question":"What is the highest magnitude of tornado recorded in the dataset?","table":"t004"}
+{"id":"q0687","question":"What is the second oldest survey id?","table":"t011"}
+{"id":"q0688","question":"What is the most eco-friendly product in the transactions?","table":"t012"}
+{"id":"q0689","question":"How many passengers boarded without any siblings or spouses?","table":"t007"}
+{"id":"q0690","question":"What is the minimum resting blood pressure among the patients?","table":"t011"}
+{"id":"q0691","question":"What is the name of the month that recorded the driest day when a fire took place?","table":"t005"}
+{"id":"q0692","question":"How many unique designations are there in the dataset?","table":"t003"}
+{"id":"q0693","question":"List the top 3 neighbourhoods with the most listings.","table":"t010"}
+{"id":"q0694","question":"What are the five complaint types filed earliest by hour?","table":"t009"}
+{"id":"q0695","question":"Name the three IDs of the review that received the least positive feedback","table":"t002"}
+{"id":"q0696","question":"What is the publisher of the nineteenth edition of Let Us C?","table":"t019"}
+{"id":"q0697","question":"What is the nationality of the participant who is 25 years old?","table":"t014"}
+{"id":"q0698","question":"On which date was the highest precipitation recorded?","table":"t006"}
+{"id":"q0699","question":"What is the age of the youngest billionaire?","table":"t008"}
+{"id":"q0700","question":"What are the 4 most common Positive Feedback Counts of reviewers?","table":"t002"}
+{"id":"q0701","question":"What is the best neighbourhood present in the dataset?","table":"t010"}
+{"id":"q0702","question":"What is the southernmost value for X?","table":"t005"}
+{"id":"q0703","question":"Assuming monetary amounts are disclosed in dollars, what is the minimum amount converted to euros?","table":"t018"}
+{"id":"q0704","question":"What category does Drip Coffee belong to?","table":"t012"}
+{"id":"q0705","question":"Which sexual orientation has the highest representation?","table":"t014"}
+{"id":"q0706","question":"List the minimum 3 'DMC' values in ascending order.","table":"t005"}
+{"id":"q0707","question":"What is the lowest officer score in euros?","table":"t001"}
+{"id":"q0708","question":"What are the top 2 listings by number of bedrooms?","table":"t010"}
+{"id":"q0709","question":"Is there any single product with a price greater than 100?","table":"t012"}
+{"id":"q0710","question":"If I wanted to buy the shortest book, how long would be the book that I'd pick?","table":"t019"}
+{"id":"q0711","question":"What is the hottest temperature recorded?","table":"t005"}
+{"id":"q0712","question":"Which tornado caused the second highest number of fatalities?","table":"t004"}
+{"id":"q0713","question":"What is the total revenue provided by all the transactions in the dataset?","table":"t012"}
+{"id":"q0714","question":"Was the highest reported incident in the year 2023 filed online?","table":"t001"}
+{"id":"q0715","question":"There are no tornadoes that resulted in more than 500 injuries.","table":"t004"}
+{"id":"q0716","question":"How much is the highest special_database_price in dollars?","table":"t010"}
+{"id":"q0717","question":"List the top 5 ranks of billionaires who are not self-made.","table":"t008"}
+{"id":"q0718","question":"What is the record that reflects the shortest roller coaster?","table":"t017"}
+{"id":"q0719","question":"How old is the person who has gone through 1 pregnancy?","table":"t013"}
+{"id":"q0720","question":"Is the maximum value of 'DMC' less than 200?","table":"t005"}
+{"id":"q0721","question":"Name the single occupation associated with the longest pitch duration","table":"t003"}
+{"id":"q0722","question":"How many books have been reviewed more than 10 times?","table":"t019"}
+{"id":"q0723","question":"What is the height of the shortest person amongst the five oldest patients?","table":"t013"}
+{"id":"q0724","question":"Is there a rental property that has received a perfect review score?","table":"t020"}
+{"id":"q0725","question":"What is the highest value (in €) of a player in the dataset?","table":"t015"}
+{"id":"q0726","question":"Who are the three most valued players?","table":"t015"}
+{"id":"q0727","question":"How many trips took place in the airport area?","table":"t018"}
+{"id":"q0728","question":"In which month do most tornadoes occur?","table":"t004"}
+{"id":"q0729","question":"How many food items are there in the dataset?","table":"t016"}
+{"id":"q0730","question":"What is the ID for the most popular piece of clothing among our readers?","table":"t002"}
+{"id":"q0731","question":" Do all rows of this dataset have a different product id?","table":"t012"}
+{"id":"q0732","question":"Name the 2 least frequent descriptors for complaints by inverse alphabetical order.","table":"t009"}
+{"id":"q0733","question":"What is the deepest recorded snow depth in inches?","table":"t006"}
+{"id":"q0734","question":"What are the different locations where our business is present?","table":"t012"}
+{"id":"q0735","question":"Is any wind recorded faster than 20mph?","table":"t005"}
+{"id":"q0736","question":"Which ones are the two hosts with the longest response time?","table":"t020"}
+{"id":"q0737","question":"Is there a food item with scientific name 'Tilia argentea'?","table":"t016"}
+{"id":"q0738","question":"How many unique different products do we sell?","table":"t012"}
+{"id":"q0739","question":"What are the five report types filed latest by hour?","table":"t009"}
+{"id":"q0740","question":"Which 4 resting electrocardiographic results are least common?","table":"t011"}
+{"id":"q0741","question":"What is the report type filled by NYPD?","table":"t009"}
+{"id":"q0742","question":"Is there any price over 100TK?","table":"t019"}
+{"id":"q0743","question":"What's the most common age range among passengers: (0-18, 18-30, 30-50, 50+)?","table":"t007"}
+{"id":"q0744","question":"Which are the top 4 states with the most tornado-related fatalities? If you find a tie select alphabetically.","table":"t004"}
+{"id":"q0745","question":"What are the IDs of the four incidents with the lowest supervisor district?","table":"t001"}
+{"id":"q0746","question":"What are the 4 highest values of host acceptance rates?","table":"t020"}
+{"id":"q0747","question":"Which department has the most reviews?","table":"t002"}
+{"id":"q0748","question":"What are the top 3 highest review scores for location?","table":"t010"}
+{"id":"q0749","question":"What are the top 3 most common food groups?","table":"t016"}
+{"id":"q0750","question":"What are the ages of the 5 oldest patients in the dataset?","table":"t011"}
+{"id":"q0751","question":"What is the name of the month with the smallest average 'DC' value?","table":"t005"}
+{"id":"q0752","question":"What was the shortest tornado (in miles)?","table":"t004"}
+{"id":"q0753","question":"Name the introduction years of the 6 oldest roller coasters in the dataset.","table":"t017"}
+{"id":"q0754","question":" List the IDs of our 2 most popular stores in terms of number of purchases","table":"t012"}
+{"id":"q0755","question":"What is the healthiest BMI present in the dataset?","table":"t013"}
+{"id":"q0756","question":"What are the pickup times for the two highest payment types?","table":"t018"}
+{"id":"q0757","question":"How much does the book with the least copies (but still in stock) cost?","table":"t019"}
+{"id":"q0758","question":"What is the maximum speed (in mph) for roller coasters in the dataset?","table":"t017"}
+{"id":"q0759","question":"List the players with a recorded brand earnings of over 883891 in USD","table":"t015"}
+{"id":"q0760","question":"What is the code value of the hottest fire recorded?","table":"t005"}
+{"id":"q0761","question":"List the G-force values of the 2 roller coasters with the highest G-force.","table":"t017"}
+{"id":"q0762","question":"Is there any report less than 50000 characters?","table":"t009"}
+{"id":"q0763","question":"Who is the youngest customer?","table":"t003"}
+{"id":"q0764","question":"What is the Clothing ID of the reviewer that is 33 years old?","table":"t002"}
+{"id":"q0765","question":"List the weights of women with a height of exactly 1m and 45cm.","table":"t013"}
+{"id":"q0766","question":"Did the oldest roller coaster in the dataset still operate?","table":"t017"}
+{"id":"q0767","question":"Name the top 3 passenger classes by survival rate.","table":"t007"}
+{"id":"q0768","question":"List the different labels assigned to heredity statuses.","table":"t013"}
+{"id":"q0769","question":"What are the top 3 most common chest pain types?","table":"t011"}
+{"id":"q0770","question":"Do all patients experience exercise-induced angina?","table":"t011"}
+{"id":"q0771","question":"What is the time of the transaction made in Lower Manhattan?","table":"t012"}
+{"id":"q0772","question":"What is the most frequently reviewed clothing item? If you find a tie answer with row order.","table":"t002"}
+{"id":"q0773","question":"Which date recorded a maximum temperature of 81 degrees?","table":"t006"}
+{"id":"q0774","question":"List the bottom 6 skin tone values based on frequency.","table":"t014"}

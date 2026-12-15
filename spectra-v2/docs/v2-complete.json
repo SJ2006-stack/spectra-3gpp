@@ -1,0 +1,171 @@
+{
+  "questions": 523,
+  "model": "gemini-3.5-flash-lite",
+  "fingerprint": "860aadcc53d91876930abec5a7ee06975b36754a35bf5b801eccee08f8676f9f",
+  "accuracy": {
+    "labeled": 519,
+    "arms": {
+      "vector": {
+        "exact": 103,
+        "verified": 92
+      },
+      "hybrid": {
+        "exact": 141,
+        "verified": 127
+      },
+      "graph_off": {
+        "exact": 184,
+        "verified": 171
+      },
+      "graph": {
+        "exact": 185,
+        "verified": 172
+      }
+    }
+  },
+  "reference_types": {
+    "table": {
+      "labeled": 519,
+      "arms": {
+        "vector": {
+          "exact": 103,
+          "verified": 92
+        },
+        "hybrid": {
+          "exact": 141,
+          "verified": 127
+        },
+        "graph_off": {
+          "exact": 184,
+          "verified": 171
+        },
+        "graph": {
+          "exact": 185,
+          "verified": 172
+        }
+      }
+    },
+    "prose": {
+      "labeled": 0,
+      "arms": {
+        "vector": {
+          "exact": 0,
+          "verified": 0
+        },
+        "hybrid": {
+          "exact": 0,
+          "verified": 0
+        },
+        "graph_off": {
+          "exact": 0,
+          "verified": 0
+        },
+        "graph": {
+          "exact": 0,
+          "verified": 0
+        }
+      }
+    }
+  },
+  "paired": {
+    "groups": 249,
+    "resamples": 5000,
+    "seed": 2026,
+    "comparisons": {
+      "graph_off": {
+        "exact": {
+          "delta": 0.0019267822736030828,
+          "ci95": [
+            -0.01890359168241966,
+            0.0223463687150838
+          ],
+          "wins": 15,
+          "losses": 14,
+          "ties": 490
+        },
+        "verified": {
+          "delta": 0.0019267822736030828,
+          "ci95": [
+            -0.018036072144288578,
+            0.021153846153846155
+          ],
+          "wins": 14,
+          "losses": 13,
+          "ties": 492
+        }
+      },
+      "vector": {
+        "exact": {
+          "delta": 0.1579961464354528,
+          "ci95": [
+            0.11530398322851153,
+            0.20152091254752852
+          ],
+          "wins": 96,
+          "losses": 14,
+          "ties": 409
+        },
+        "verified": {
+          "delta": 0.15414258188824662,
+          "ci95": [
+            0.11173184357541899,
+            0.19636363636363635
+          ],
+          "wins": 91,
+          "losses": 11,
+          "ties": 417
+        }
+      }
+    }
+  },
+  "timing_and_cost": {
+    "vector": {
+      "retrieval_ms": {
+        "p50": 1.96,
+        "p95": 7.18
+      },
+      "remainder_ms": {
+        "p50": 2107.5,
+        "p95": 5856.7
+      },
+      "total_usd": 0.200574,
+      "mean_usd": 0.00038351
+    },
+    "hybrid": {
+      "retrieval_ms": {
+        "p50": 12.19,
+        "p95": 36.36
+      },
+      "remainder_ms": {
+        "p50": 2009.16,
+        "p95": 5855.05
+      },
+      "total_usd": 0.2018176,
+      "mean_usd": 0.00038588
+    },
+    "graph_off": {
+      "retrieval_ms": {
+        "p50": 18.13,
+        "p95": 52.05
+      },
+      "remainder_ms": {
+        "p50": 2180.09,
+        "p95": 5918.14
+      },
+      "total_usd": 0.2085268,
+      "mean_usd": 0.00039871
+    },
+    "graph": {
+      "retrieval_ms": {
+        "p50": 795.76,
+        "p95": 7167.82
+      },
+      "remainder_ms": {
+        "p50": 2065.97,
+        "p95": 5789.31
+      },
+      "total_usd": 0.2112679,
+      "mean_usd": 0.00040395
+    }
+  }
+}

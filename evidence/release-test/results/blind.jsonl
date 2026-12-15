@@ -1,0 +1,375 @@
+{"id": "r0001", "status": "single", "candidates": [{"value": "0.697", "version": null}]}
+{"id": "r0002", "status": "single", "candidates": [{"value": "0.697", "version": null}]}
+{"id": "r0003", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0004", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.36", "version": null}]}
+{"id": "r0005", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0006", "status": "single", "candidates": [{"value": "1.211", "version": null}]}
+{"id": "r0007", "status": "single", "candidates": [{"value": "1.090", "version": null}]}
+{"id": "r0008", "status": "single", "candidates": [{"value": "0.697", "version": null}]}
+{"id": "r0009", "status": "ambiguous", "candidates": [{"value": "0.0352", "version": null}, {"value": "0.2397", "version": null}]}
+{"id": "r0010", "status": "single", "candidates": [{"value": "1.190", "version": null}]}
+{"id": "r0011", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0012", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.34", "version": null}]}
+{"id": "r0013", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0014", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0015", "status": "ambiguous", "candidates": [{"value": "-0.18", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0016", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0017", "status": "ambiguous", "candidates": [{"value": "-0.19", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0018", "status": "ambiguous", "candidates": [{"value": "0.33", "version": null}, {"value": "0.28", "version": null}]}
+{"id": "r0019", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0020", "status": "single", "candidates": [{"value": "1.018", "version": null}]}
+{"id": "r0021", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0022", "status": "ambiguous", "candidates": [{"value": "0.75", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0023", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0024", "status": "ambiguous", "candidates": [{"value": "0.8", "version": null}, {"value": "0.53", "version": null}]}
+{"id": "r0025", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0026", "status": "single", "candidates": [{"value": "1.184", "version": null}]}
+{"id": "r0027", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0028", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0029", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0030", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0031", "status": "ambiguous", "candidates": [{"value": "0.1761", "version": null}, {"value": "0.7225", "version": null}]}
+{"id": "r0032", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.26", "version": null}]}
+{"id": "r0033", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0034", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0035", "status": "ambiguous", "candidates": [{"value": "0.71", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0036", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.34", "version": null}]}
+{"id": "r0037", "status": "single", "candidates": [{"value": "0.957", "version": null}]}
+{"id": "r0038", "status": "single", "candidates": [{"value": "0.889", "version": null}]}
+{"id": "r0039", "status": "ambiguous", "candidates": [{"value": "-0.13", "version": null}, {"value": "-0.11", "version": null}]}
+{"id": "r0040", "status": "single", "candidates": [{"value": "-0.36", "version": null}]}
+{"id": "r0041", "status": "ambiguous", "candidates": [{"value": "-0.16", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0042", "status": "single", "candidates": [{"value": "1.123", "version": null}]}
+{"id": "r0043", "status": "ambiguous", "candidates": [{"value": "-0.55", "version": null}, {"value": "-0.46", "version": null}]}
+{"id": "r0044", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0045", "status": "ambiguous", "candidates": [{"value": "-0.17", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0046", "status": "ambiguous", "candidates": [{"value": "-0.3", "version": null}, {"value": "-0.22", "version": null}]}
+{"id": "r0047", "status": "ambiguous", "candidates": [{"value": "0.77", "version": null}, {"value": "0.59", "version": null}]}
+{"id": "r0048", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0049", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0050", "status": "ambiguous", "candidates": [{"value": "0.42", "version": null}, {"value": "0.28", "version": null}]}
+{"id": "r0051", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0052", "status": "ambiguous", "candidates": [{"value": "-0.34", "version": null}, {"value": "-0.19", "version": null}]}
+{"id": "r0053", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0054", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0055", "status": "single", "candidates": [{"value": "0.430", "version": null}]}
+{"id": "r0056", "status": "single", "candidates": [{"value": "0.957", "version": null}]}
+{"id": "r0057", "status": "ambiguous", "candidates": [{"value": "0.1056", "version": null}, {"value": "0.4802", "version": null}]}
+{"id": "r0058", "status": "ambiguous", "candidates": [{"value": "0.43", "version": null}, {"value": "0.39", "version": null}]}
+{"id": "r0059", "status": "ambiguous", "candidates": [{"value": "-0.55", "version": null}, {"value": "-0.46", "version": null}]}
+{"id": "r0060", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0061", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0062", "status": "single", "candidates": [{"value": "1.178", "version": null}]}
+{"id": "r0063", "status": "ambiguous", "candidates": [{"value": "0.97", "version": null}, {"value": "0.72", "version": null}]}
+{"id": "r0064", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.39", "version": null}]}
+{"id": "r0065", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0066", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.39", "version": null}]}
+{"id": "r0067", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0068", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.61", "version": null}]}
+{"id": "r0069", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0070", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0071", "status": "ambiguous", "candidates": [{"value": "0.77", "version": null}, {"value": "0.59", "version": null}]}
+{"id": "r0072", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0073", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0074", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0075", "status": "single", "candidates": [{"value": "1.090", "version": null}]}
+{"id": "r0076", "status": "ambiguous", "candidates": [{"value": "0.38", "version": null}, {"value": "0.34", "version": null}]}
+{"id": "r0077", "status": "ambiguous", "candidates": [{"value": "0.38", "version": null}, {"value": "0.34", "version": null}]}
+{"id": "r0078", "status": "ambiguous", "candidates": [{"value": "-0.05", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0079", "status": "ambiguous", "candidates": [{"value": "0.72", "version": null}, {"value": "0.52", "version": null}]}
+{"id": "r0080", "status": "ambiguous", "candidates": [{"value": "0.41", "version": null}, {"value": "0.37", "version": null}]}
+{"id": "r0081", "status": "ambiguous", "candidates": [{"value": "0.6", "version": null}, {"value": "0.48", "version": null}]}
+{"id": "r0082", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0083", "status": "ambiguous", "candidates": [{"value": "0.12", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0084", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0085", "status": "single", "candidates": [{"value": "1.178", "version": null}]}
+{"id": "r0086", "status": "ambiguous", "candidates": [{"value": "0.18", "version": null}, {"value": "0.16", "version": null}]}
+{"id": "r0087", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.31", "version": null}]}
+{"id": "r0088", "status": "ambiguous", "candidates": [{"value": "0.9", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0089", "status": "single", "candidates": [{"value": "1.146", "version": null}]}
+{"id": "r0090", "status": "ambiguous", "candidates": [{"value": "0.69", "version": null}, {"value": "0.56", "version": null}]}
+{"id": "r0091", "status": "single", "candidates": [{"value": "-0.36", "version": null}]}
+{"id": "r0092", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0093", "status": "ambiguous", "candidates": [{"value": "0.47", "version": null}, {"value": "0.4", "version": null}]}
+{"id": "r0094", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0095", "status": "ambiguous", "candidates": [{"value": "-0.02", "version": null}, {"value": "-0.01", "version": null}]}
+{"id": "r0096", "status": "ambiguous", "candidates": [{"value": "0.33", "version": null}, {"value": "0.28", "version": null}]}
+{"id": "r0097", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0098", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0099", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0100", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0101", "status": "ambiguous", "candidates": [{"value": "0.9", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0102", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0103", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0104", "status": "ambiguous", "candidates": [{"value": "0.72", "version": null}, {"value": "0.52", "version": null}]}
+{"id": "r0105", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0106", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0107", "status": "single", "candidates": [{"value": "1.273", "version": null}]}
+{"id": "r0108", "status": "single", "candidates": [{"value": "1.178", "version": null}]}
+{"id": "r0109", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0110", "status": "ambiguous", "candidates": [{"value": "0.96", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0111", "status": "single", "candidates": [{"value": "1.184", "version": null}]}
+{"id": "r0112", "status": "single", "candidates": [{"value": "0.594", "version": null}]}
+{"id": "r0113", "status": "ambiguous", "candidates": [{"value": "0.69", "version": null}, {"value": "0.56", "version": null}]}
+{"id": "r0114", "status": "ambiguous", "candidates": [{"value": "-0.26", "version": null}, {"value": "-0.2", "version": null}]}
+{"id": "r0115", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0116", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0117", "status": "ambiguous", "candidates": [{"value": "0.6", "version": null}, {"value": "0.48", "version": null}]}
+{"id": "r0118", "status": "single", "candidates": [{"value": "0.889", "version": null}]}
+{"id": "r0119", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.08", "version": null}]}
+{"id": "r0120", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0121", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.61", "version": null}]}
+{"id": "r0122", "status": "ambiguous", "candidates": [{"value": "0.8", "version": null}, {"value": "0.53", "version": null}]}
+{"id": "r0123", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0124", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.38", "version": null}]}
+{"id": "r0125", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0126", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0127", "status": "single", "candidates": [{"value": "1.104", "version": null}]}
+{"id": "r0128", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0129", "status": "ambiguous", "candidates": [{"value": "-0.04", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0130", "status": "ambiguous", "candidates": [{"value": "0.38", "version": null}, {"value": "0.34", "version": null}]}
+{"id": "r0131", "status": "single", "candidates": [{"value": "1.123", "version": null}]}
+{"id": "r0132", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.38", "version": null}]}
+{"id": "r0133", "status": "single", "candidates": [{"value": "1.289", "version": null}]}
+{"id": "r0134", "status": "single", "candidates": [{"value": "1.018", "version": null}]}
+{"id": "r0135", "status": "ambiguous", "candidates": [{"value": "0.28", "version": null}, {"value": "0.23", "version": null}]}
+{"id": "r0136", "status": "single", "candidates": [{"value": "1.273", "version": null}]}
+{"id": "r0137", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0138", "status": "single", "candidates": [{"value": "1.031", "version": null}]}
+{"id": "r0139", "status": "ambiguous", "candidates": [{"value": "0.33", "version": null}, {"value": "0.28", "version": null}]}
+{"id": "r0140", "status": "ambiguous", "candidates": [{"value": "0.72", "version": null}, {"value": "0.52", "version": null}]}
+{"id": "r0141", "status": "single", "candidates": [{"value": "1.1088", "version": null}]}
+{"id": "r0142", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0143", "status": "single", "candidates": [{"value": "1.090", "version": null}]}
+{"id": "r0144", "status": "single", "candidates": [{"value": "0.680", "version": null}]}
+{"id": "r0145", "status": "ambiguous", "candidates": [{"value": "0.7", "version": null}, {"value": "0.62", "version": null}]}
+{"id": "r0146", "status": "ambiguous", "candidates": [{"value": "-0.3", "version": null}, {"value": "-0.22", "version": null}]}
+{"id": "r0147", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0148", "status": "ambiguous", "candidates": [{"value": "0.1056", "version": null}, {"value": "0.4802", "version": null}]}
+{"id": "r0149", "status": "ambiguous", "candidates": [{"value": "-0.39", "version": null}, {"value": "-0.29", "version": null}]}
+{"id": "r0150", "status": "single", "candidates": [{"value": "0.501", "version": null}]}
+{"id": "r0151", "status": "ambiguous", "candidates": [{"value": "-0.34", "version": null}, {"value": "-0.19", "version": null}]}
+{"id": "r0152", "status": "ambiguous", "candidates": [{"value": "-0.26", "version": null}, {"value": "-0.2", "version": null}]}
+{"id": "r0153", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.26", "version": null}]}
+{"id": "r0154", "status": "ambiguous", "candidates": [{"value": "0.75", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0155", "status": "single", "candidates": [{"value": "0.501", "version": null}]}
+{"id": "r0156", "status": "ambiguous", "candidates": [{"value": "-0.02", "version": null}, {"value": "-0.01", "version": null}]}
+{"id": "r0157", "status": "ambiguous", "candidates": [{"value": "-0.04", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0158", "status": "ambiguous", "candidates": [{"value": "0.71", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0159", "status": "ambiguous", "candidates": [{"value": "0.77", "version": null}, {"value": "0.59", "version": null}]}
+{"id": "r0160", "status": "single", "candidates": [{"value": "1.289", "version": null}]}
+{"id": "r0161", "status": "ambiguous", "candidates": [{"value": "-0.55", "version": null}, {"value": "-0.46", "version": null}]}
+{"id": "r0162", "status": "ambiguous", "candidates": [{"value": "0.96", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0163", "status": "single", "candidates": [{"value": "1.146", "version": null}]}
+{"id": "r0164", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0165", "status": "ambiguous", "candidates": [{"value": "0.42", "version": null}, {"value": "0.28", "version": null}]}
+{"id": "r0166", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0167", "status": "single", "candidates": [{"value": "1.123", "version": null}]}
+{"id": "r0168", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0169", "status": "ambiguous", "candidates": [{"value": "-0.18", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0170", "status": "single", "candidates": [{"value": "0.04", "version": null}]}
+{"id": "r0171", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0172", "status": "single", "candidates": [{"value": "0.779", "version": null}]}
+{"id": "r0173", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0174", "status": "single", "candidates": [{"value": "1.226", "version": null}]}
+{"id": "r0175", "status": "ambiguous", "candidates": [{"value": "0.0352", "version": null}, {"value": "0.2397", "version": null}]}
+{"id": "r0176", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0177", "status": "ambiguous", "candidates": [{"value": "-0.03", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0178", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0179", "status": "single", "candidates": [{"value": "0.860", "version": null}]}
+{"id": "r0180", "status": "ambiguous", "candidates": [{"value": "-0.14", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0181", "status": "ambiguous", "candidates": [{"value": "0.18", "version": null}, {"value": "0.16", "version": null}]}
+{"id": "r0182", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.04", "version": null}]}
+{"id": "r0183", "status": "ambiguous", "candidates": [{"value": "-0.17", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0184", "status": "ambiguous", "candidates": [{"value": "0.08", "version": null}, {"value": "0.11", "version": null}]}
+{"id": "r0185", "status": "single", "candidates": [{"value": "0.04", "version": null}]}
+{"id": "r0186", "status": "ambiguous", "candidates": [{"value": "0.12", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0187", "status": "single", "candidates": [{"value": "0.680", "version": null}]}
+{"id": "r0188", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0189", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0190", "status": "single", "candidates": [{"value": "0.860", "version": null}]}
+{"id": "r0191", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0192", "status": "ambiguous", "candidates": [{"value": "0.98", "version": null}, {"value": "0.69", "version": null}]}
+{"id": "r0193", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0194", "status": "single", "candidates": [{"value": "-0.36", "version": null}]}
+{"id": "r0195", "status": "ambiguous", "candidates": [{"value": "0.98", "version": null}, {"value": "0.69", "version": null}]}
+{"id": "r0196", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0197", "status": "single", "candidates": [{"value": "1.1088", "version": null}]}
+{"id": "r0198", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0199", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0200", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0201", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0202", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0203", "status": "ambiguous", "candidates": [{"value": "-0.39", "version": null}, {"value": "-0.29", "version": null}]}
+{"id": "r0204", "status": "ambiguous", "candidates": [{"value": "-0.19", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0205", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0206", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0207", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.08", "version": null}]}
+{"id": "r0208", "status": "ambiguous", "candidates": [{"value": "0.47", "version": null}, {"value": "0.4", "version": null}]}
+{"id": "r0209", "status": "ambiguous", "candidates": [{"value": "0.93", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0210", "status": "single", "candidates": [{"value": "1.1088", "version": null}]}
+{"id": "r0211", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0212", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0213", "status": "ambiguous", "candidates": [{"value": "0.43", "version": null}, {"value": "0.39", "version": null}]}
+{"id": "r0214", "status": "single", "candidates": [{"value": "1.031", "version": null}]}
+{"id": "r0215", "status": "single", "candidates": [{"value": "1.289", "version": null}]}
+{"id": "r0216", "status": "ambiguous", "candidates": [{"value": "0.41", "version": null}, {"value": "0.37", "version": null}]}
+{"id": "r0217", "status": "ambiguous", "candidates": [{"value": "0.11", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0218", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0219", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0220", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0221", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0222", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0223", "status": "single", "candidates": [{"value": "0.430", "version": null}]}
+{"id": "r0224", "status": "ambiguous", "candidates": [{"value": "-0.14", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0225", "status": "single", "candidates": [{"value": "1.184", "version": null}]}
+{"id": "r0226", "status": "ambiguous", "candidates": [{"value": "0.1761", "version": null}, {"value": "0.7225", "version": null}]}
+{"id": "r0227", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0228", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0229", "status": "ambiguous", "candidates": [{"value": "-0.05", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0230", "status": "ambiguous", "candidates": [{"value": "0.34", "version": null}, {"value": "0.31", "version": null}]}
+{"id": "r0231", "status": "single", "candidates": [{"value": "0.04", "version": null}]}
+{"id": "r0232", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0233", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0234", "status": "ambiguous", "candidates": [{"value": "-0.34", "version": null}, {"value": "-0.19", "version": null}]}
+{"id": "r0235", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0236", "status": "ambiguous", "candidates": [{"value": "0.79", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0237", "status": "ambiguous", "candidates": [{"value": "0.16", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0238", "status": "ambiguous", "candidates": [{"value": "0.7", "version": null}, {"value": "0.62", "version": null}]}
+{"id": "r0239", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.04", "version": null}]}
+{"id": "r0240", "status": "ambiguous", "candidates": [{"value": "-0.02", "version": null}, {"value": "-0.01", "version": null}]}
+{"id": "r0241", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0242", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0243", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0244", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0245", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0246", "status": "ambiguous", "candidates": [{"value": "0.3", "version": null}, {"value": "0.21", "version": null}]}
+{"id": "r0247", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0248", "status": "ambiguous", "candidates": [{"value": "0.34", "version": null}, {"value": "0.31", "version": null}]}
+{"id": "r0249", "status": "ambiguous", "candidates": [{"value": "-0.3", "version": null}, {"value": "-0.22", "version": null}]}
+{"id": "r0250", "status": "single", "candidates": [{"value": "0", "version": null}]}
+{"id": "r0251", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.31", "version": null}]}
+{"id": "r0252", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0253", "status": "ambiguous", "candidates": [{"value": "0.7", "version": null}, {"value": "0.62", "version": null}]}
+{"id": "r0254", "status": "ambiguous", "candidates": [{"value": "-0.19", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0255", "status": "ambiguous", "candidates": [{"value": "0.97", "version": null}, {"value": "0.72", "version": null}]}
+{"id": "r0256", "status": "ambiguous", "candidates": [{"value": "0.3", "version": null}, {"value": "0.21", "version": null}]}
+{"id": "r0257", "status": "single", "candidates": [{"value": "0.680", "version": null}]}
+{"id": "r0258", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0259", "status": "ambiguous", "candidates": [{"value": "0.16", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0260", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0261", "status": "ambiguous", "candidates": [{"value": "0.11", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0262", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0263", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0264", "status": "ambiguous", "candidates": [{"value": "0.28", "version": null}, {"value": "0.23", "version": null}]}
+{"id": "r0265", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0266", "status": "ambiguous", "candidates": [{"value": "0.16", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0267", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0268", "status": "ambiguous", "candidates": [{"value": "0.98", "version": null}, {"value": "0.69", "version": null}]}
+{"id": "r0269", "status": "ambiguous", "candidates": [{"value": "0.1761", "version": null}, {"value": "0.7225", "version": null}]}
+{"id": "r0270", "status": "ambiguous", "candidates": [{"value": "0.28", "version": null}, {"value": "0.23", "version": null}]}
+{"id": "r0271", "status": "ambiguous", "candidates": [{"value": "-0.03", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0272", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.09", "version": null}]}
+{"id": "r0273", "status": "single", "candidates": [{"value": "0.501", "version": null}]}
+{"id": "r0274", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0275", "status": "ambiguous", "candidates": [{"value": "0.75", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0276", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0277", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0278", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0279", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.01", "version": null}]}
+{"id": "r0280", "status": "ambiguous", "candidates": [{"value": "-0.26", "version": null}, {"value": "-0.2", "version": null}]}
+{"id": "r0281", "status": "single", "candidates": [{"value": "1.104", "version": null}]}
+{"id": "r0282", "status": "ambiguous", "candidates": [{"value": "0.97", "version": null}, {"value": "0.72", "version": null}]}
+{"id": "r0283", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0284", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0285", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0286", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0287", "status": "single", "candidates": [{"value": "1.190", "version": null}]}
+{"id": "r0288", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.61", "version": null}]}
+{"id": "r0289", "status": "ambiguous", "candidates": [{"value": "-0.17", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0290", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0291", "status": "ambiguous", "candidates": [{"value": "0.0352", "version": null}, {"value": "0.2397", "version": null}]}
+{"id": "r0292", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0293", "status": "ambiguous", "candidates": [{"value": "0.47", "version": null}, {"value": "0.4", "version": null}]}
+{"id": "r0294", "status": "ambiguous", "candidates": [{"value": "0.6", "version": null}, {"value": "0.48", "version": null}]}
+{"id": "r0295", "status": "ambiguous", "candidates": [{"value": "0.15", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0296", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0297", "status": "ambiguous", "candidates": [{"value": "-0.16", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0298", "status": "ambiguous", "candidates": [{"value": "-0.05", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0299", "status": "ambiguous", "candidates": [{"value": "-0.04", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0300", "status": "ambiguous", "candidates": [{"value": "0.41", "version": null}, {"value": "0.37", "version": null}]}
+{"id": "r0301", "status": "single", "candidates": [{"value": "1.190", "version": null}]}
+{"id": "r0302", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "-0.03", "version": null}]}
+{"id": "r0303", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0304", "status": "ambiguous", "candidates": [{"value": "0.93", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0305", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0306", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "-0.08", "version": null}]}
+{"id": "r0307", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0308", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.26", "version": null}]}
+{"id": "r0309", "status": "single", "candidates": [{"value": "0.860", "version": null}]}
+{"id": "r0310", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0311", "status": "ambiguous", "candidates": [{"value": "0.08", "version": null}, {"value": "0.11", "version": null}]}
+{"id": "r0312", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0313", "status": "ambiguous", "candidates": [{"value": "0.12", "version": null}, {"value": "0.14", "version": null}]}
+{"id": "r0314", "status": "ambiguous", "candidates": [{"value": "0.3", "version": null}, {"value": "0.21", "version": null}]}
+{"id": "r0315", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0316", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.39", "version": null}]}
+{"id": "r0317", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0318", "status": "ambiguous", "candidates": [{"value": "0.9", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0319", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0320", "status": "single", "candidates": [{"value": "1.018", "version": null}]}
+{"id": "r0321", "status": "ambiguous", "candidates": [{"value": "-0.14", "version": null}, {"value": "-0.12", "version": null}]}
+{"id": "r0322", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.37", "version": null}]}
+{"id": "r0323", "status": "ambiguous", "candidates": [{"value": "0.43", "version": null}, {"value": "0.39", "version": null}]}
+{"id": "r0324", "status": "ambiguous", "candidates": [{"value": "-0.18", "version": null}, {"value": "-0.13", "version": null}]}
+{"id": "r0325", "status": "ambiguous", "candidates": [{"value": "0.79", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0326", "status": "ambiguous", "candidates": [{"value": "0.69", "version": null}, {"value": "0.56", "version": null}]}
+{"id": "r0327", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0328", "status": "ambiguous", "candidates": [{"value": "0.79", "version": null}, {"value": "0.65", "version": null}]}
+{"id": "r0329", "status": "single", "candidates": [{"value": "0.594", "version": null}]}
+{"id": "r0330", "status": "ambiguous", "candidates": [{"value": "0.09", "version": null}, {"value": "0.07", "version": null}]}
+{"id": "r0331", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.36", "version": null}]}
+{"id": "r0332", "status": "ambiguous", "candidates": [{"value": "0.18", "version": null}, {"value": "0.16", "version": null}]}
+{"id": "r0333", "status": "ambiguous", "candidates": [{"value": "-0.16", "version": null}, {"value": "-0.15", "version": null}]}
+{"id": "r0334", "status": "single", "candidates": [{"value": "1.031", "version": null}]}
+{"id": "r0335", "status": "ambiguous", "candidates": [{"value": "0.8", "version": null}, {"value": "0.53", "version": null}]}
+{"id": "r0336", "status": "ambiguous", "candidates": [{"value": "-0.03", "version": null}, {"value": "-0.02", "version": null}]}
+{"id": "r0337", "status": "ambiguous", "candidates": [{"value": "0.1056", "version": null}, {"value": "0.4802", "version": null}]}
+{"id": "r0338", "status": "ambiguous", "candidates": [{"value": "0", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0339", "status": "ambiguous", "candidates": [{"value": "-0.39", "version": null}, {"value": "-0.29", "version": null}]}
+{"id": "r0340", "status": "single", "candidates": [{"value": "0.957", "version": null}]}
+{"id": "r0341", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0342", "status": "single", "candidates": [{"value": "1.211", "version": null}]}
+{"id": "r0343", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.33", "version": null}]}
+{"id": "r0344", "status": "ambiguous", "candidates": [{"value": "-0.13", "version": null}, {"value": "-0.11", "version": null}]}
+{"id": "r0345", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0346", "status": "ambiguous", "candidates": [{"value": "-0.35", "version": null}, {"value": "-0.34", "version": null}]}
+{"id": "r0347", "status": "ambiguous", "candidates": [{"value": "-0.01", "version": null}, {"value": "0.05", "version": null}]}
+{"id": "r0348", "status": "single", "candidates": [{"value": "0.889", "version": null}]}
+{"id": "r0349", "status": "single", "candidates": [{"value": "0.779", "version": null}]}
+{"id": "r0350", "status": "ambiguous", "candidates": [{"value": "0.06", "version": null}, {"value": "0.04", "version": null}]}
+{"id": "r0351", "status": "single", "candidates": [{"value": "1.104", "version": null}]}
+{"id": "r0352", "status": "single", "candidates": [{"value": "1.226", "version": null}]}
+{"id": "r0353", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0354", "status": "ambiguous", "candidates": [{"value": "0.96", "version": null}, {"value": "0.68", "version": null}]}
+{"id": "r0355", "status": "single", "candidates": [{"value": "0.594", "version": null}]}
+{"id": "r0356", "status": "ambiguous", "candidates": [{"value": "0.92", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0357", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.31", "version": null}]}
+{"id": "r0358", "status": "ambiguous", "candidates": [{"value": "-0.13", "version": null}, {"value": "-0.11", "version": null}]}
+{"id": "r0359", "status": "single", "candidates": [{"value": "1.273", "version": null}]}
+{"id": "r0360", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.36", "version": null}]}
+{"id": "r0361", "status": "ambiguous", "candidates": [{"value": "0.08", "version": null}, {"value": "0.11", "version": null}]}
+{"id": "r0362", "status": "single", "candidates": [{"value": "0.430", "version": null}]}
+{"id": "r0363", "status": "ambiguous", "candidates": [{"value": "-0.4", "version": null}, {"value": "-0.38", "version": null}]}
+{"id": "r0364", "status": "ambiguous", "candidates": [{"value": "0.71", "version": null}, {"value": "0.6", "version": null}]}
+{"id": "r0365", "status": "ambiguous", "candidates": [{"value": "0.93", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0366", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0367", "status": "single", "candidates": [{"value": "1.226", "version": null}]}
+{"id": "r0368", "status": "ambiguous", "candidates": [{"value": "0.34", "version": null}, {"value": "0.31", "version": null}]}
+{"id": "r0369", "status": "single", "candidates": [{"value": "N/A", "version": null}]}
+{"id": "r0370", "status": "single", "candidates": [{"value": "1.211", "version": null}]}
+{"id": "r0371", "status": "single", "candidates": [{"value": "1.146", "version": null}]}
+{"id": "r0372", "status": "ambiguous", "candidates": [{"value": "0.11", "version": null}, {"value": "0.13", "version": null}]}
+{"id": "r0373", "status": "single", "candidates": [{"value": "0.779", "version": null}]}
+{"id": "r0374", "status": "ambiguous", "candidates": [{"value": "0.89", "version": null}, {"value": "0.64", "version": null}]}
+{"id": "r0375", "status": "ambiguous", "candidates": [{"value": "0.42", "version": null}, {"value": "0.28", "version": null}]}

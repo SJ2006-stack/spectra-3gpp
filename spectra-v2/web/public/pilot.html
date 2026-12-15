@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Satellite RAN pilot · Spectra</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#17263c;font:16px/1.55 system-ui,sans-serif}
+main,nav{width:min(1060px,92%);margin:auto}nav,header,article{display:flex;justify-content:space-between;align-items:center;gap:24px}
+nav{padding:20px 0;border-bottom:1px solid #ccd7e5}nav strong,small{font:700 13px monospace;letter-spacing:.12em}
+a,small{color:#1454db}header{padding:44px 0}h1{font-size:clamp(34px,5vw,56px);line-height:1.07;letter-spacing:-.05em;margin:15px 0}
+p{color:#52637b;margin:8px 0;max-width:65ch}h2{margin:0;font-size:22px;letter-spacing:-.03em}
+section,article{background:white;border:1px solid #dce4ed;border-radius:16px;padding:28px}
+section{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:22px 0}
+label,button,aside p{font-size:14px}input{display:block;width:100%;font:600 18px system-ui;padding:10px;border:1px solid #afbed1;border-radius:7px;margin-top:5px;color:inherit}
+button{background:white;color:#1454db;border:0;cursor:pointer;text-decoration:underline;padding:0}
+aside{background:#132237;border-radius:12px;color:white;padding:26px}aside p,aside small{color:#c3d2ed}
+output{display:block;color:#71e5cf;font-size:38px;font-weight:650;letter-spacing:-.04em}
+article{margin:18px 0 50px;align-items:start}article div{flex:1}b{color:#00726a}
+@media(max-width:760px){section{grid-template-columns:1fr}article{display:grid}section,article,aside{padding:18px}header{padding:28px 0}form{grid-template-columns:1fr}}
+</style></head>
+<body><main>
+<nav><strong>SPECTRA</strong><a href="/">← Evidence workbench</a></nav>
+<header><div><small>CHANNEL MODEL REVIEW / PROPOSED TWO-WEEK PILOT</small>
+<h1>Can your team reproduce last year’s simulation?</h1>
+<p>Before a simulator upgrade, check which 3GPP values your reference configuration uses and which ones changed between editions.</p>
+<p><a href="./sample-audit.csv" download>Download 80 documented changes (CSV)</a> &nbsp; · &nbsp; <a href="./editions.html">Inspect 375 version checks</a></p></div></header>
+<section><div><small>ONE INPUT / TWO EDITIONS</small><h2>Release 19 alone leaves two possible scale factors</h2>
+<p>TR 38.901 · Table 7.7.5.1-1 · CDL-A · 5° desired zenith angle of arrival spread</p>
+<p>Version 19.0.0 gives <b>0.0352</b>. Version 19.1.0 gives <b>0.2397</b>. A team reproducing a prior result needs the original version before deciding what to change.</p>
+<p><a href="https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_109/Docs/RP-252622.zip">Read change request 0028 (ZIP)</a></p></div>
+<aside><small>START WITH ONE PUBLIC INPUT</small><h2>20-minute scope review</h2>
+<p>Bring a public configuration, a simulator build and the two report versions under consideration. We trace one assumption with the reviewer and agree which checks are feasible.</p>
+<a style="color:#9eead9" href="./scope.txt" download>Download the review brief ↓</a></aside></section>
+<article><div><h2>Who it’s for</h2><p>A channel-model owner preparing an upgrade or a reproducibility review. A validation lead signs off on the evidence.</p></div>
+<div><h2>$1,500 proposed pilot</h2><p>Two weeks, one public reference configuration, one version pair and up to 30 agreed checks. Confirm coverage before committing.</p></div>
+<div><h2>What you receive</h2><p>A row-by-row comparison with source versions, table coordinates, verified change requests and unresolved assumptions. No change is applied automatically.</p></div></article>
+<h2>Why keep the old edition?</h2><p>When a simulator changes defaults, a team may still need to reproduce a published result. <a href="https://nvlabs.github.io/sionna/phy/api/channel/wireless/3gpp.html">NVIDIA Sionna documents this choice</a> for TR 38.901. Its edition pair is outside our sample. <a href="./editions.html">Inspect all 375 sample checks</a>.</p>
+<h2>How we would measure value</h2><p>Two engineers alternate between the existing workflow and assisted checks. Count time through sign-off, rework, errors and manual fallback. Our target is 25% less review time with no additional errors and no wrong-version approvals. This is an untested proposal.</p>
+<p>The sample covers published corrections in two 3GPP reports. It makes no claim about defects in a customer’s implementation. No customer results or purchase commitments have been recorded.</p>
+<details style="margin:22px 0 40px"><summary style="cursor:pointer;color:#1454db">Explore an illustrative recurring-cost scenario</summary>
+<p>At five minutes saved per check and $100 per hour, 30 checks recover $250 of staff time. Before buying, estimate whether avoided reruns or review work could justify the remaining $1,250.</p>
+<section><div><h2>Estimate the return</h2>
+<p>Replace the illustrative inputs with measured totals from all 30 pairs. Include manual fallback. Use only completed trials.</p>
+<form id="inputs">
+<label>PDF minutes · 30 tasks<input type="number" required min="0" step="any" value="360"></label>
+<label>Assisted minutes · 30 tasks<input type="number" required min="0" step="any" value="210"></label>
+<label>Team checks per month<input type="number" required min="0" value="180"></label>
+<label>Loaded cost · USD/hour<input type="number" required min="0" step="any" value="100"></label>
+<label>Monthly team fee · USD<input type="number" required min=".01" step="any" value="750"></label>
+<label>One-time pilot · USD<input type="number" required min="0" step="any" value="1500"></label>
+</form><button id="reset">Restore example</button></div>
+<aside aria-live="polite"><small>FIRST YEAR / ESTIMATE</small>
+<output id="net"></output><p id="roi"></p>
+<hr style="border:0;border-top:1px solid #40516b;margin:22px 0">
+<p id="details"></p><p id="threshold"></p>
+<p>Time difference per check × monthly volume × hourly cost, converted to hours. ROI divides annual capacity value less fees by total fees including the pilot. Assumes 12 months of reuse and excludes rollout costs. Recovered hours may yield no cash savings.</p></aside></section>
+<h2 style="margin-top:24px">Proposed pricing for modem validation</h2>
+</details></main><script>
+const form=document.querySelector('form')
+const money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2})
+function calculate(){
+ const [pdf,assisted,volume,rate,fee,pilot]=Array.from(form.elements,input=>input.valueAsNumber)
+ const hours=(pdf-assisted)*volume/1800
+ const cost=12*fee+pilot
+ const net=12*hours*rate-cost
+ const perCheck=(pdf-assisted)*rate/1800
+ const fields=['net','roi','details','threshold'].map(id=>document.getElementById(id))
+ const values=form.checkValidity()&&Number.isFinite(net)?
+ [money(net), (100*net/cost).toFixed(1)+'% ROI on '+money(cost)+' in fees',
+ hours.toFixed(1)+' hours saved per month · '+money(hours*rate)+' in monthly capacity',
+ perCheck>0?'First-year break-even at '+Math.ceil(cost/(12*perCheck))+' checks per month.':'No break-even at these inputs.']:
+ ['—','Enter valid amounts in all fields.','','']
+ fields.forEach((field,i)=>field.textContent=values[i])
+}
+form.oninput=calculate
+form.onsubmit=e=>e.preventDefault()
+document.querySelector('button').onclick=()=>{form.reset();calculate()}
+calculate()
+</script></body></html>

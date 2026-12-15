@@ -1,0 +1,471 @@
+{
+  "changes": [
+    {
+      "pair": "ZSD vs SF",
+      "angle": "10\u00b0",
+      "old": "0",
+      "new": "-0.02"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "30\u00b0",
+      "old": "0",
+      "new": "0.01"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "50\u00b0",
+      "old": "0",
+      "new": "0.01"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "60\u00b0",
+      "old": "0",
+      "new": "0.01"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "70\u00b0",
+      "old": "0",
+      "new": "-0.02"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "80\u00b0",
+      "old": "0",
+      "new": "-0.08"
+    },
+    {
+      "pair": "ZSD vs SF",
+      "angle": "90\u00b0",
+      "old": "0",
+      "new": "-0.12"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "10\u00b0",
+      "old": "-0.4",
+      "new": "-0.31"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "20\u00b0",
+      "old": "-0.4",
+      "new": "-0.33"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "30\u00b0",
+      "old": "-0.4",
+      "new": "-0.33"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "40\u00b0",
+      "old": "-0.4",
+      "new": "-0.33"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "50\u00b0",
+      "old": "-0.4",
+      "new": "-0.38"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "60\u00b0",
+      "old": "-0.4",
+      "new": "-0.39"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "70\u00b0",
+      "old": "-0.4",
+      "new": "-0.37"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "80\u00b0",
+      "old": "-0.4",
+      "new": "-0.37"
+    },
+    {
+      "pair": "ZSA vs SF",
+      "angle": "90\u00b0",
+      "old": "-0.4",
+      "new": "-0.36"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "10\u00b0",
+      "old": "0.98",
+      "new": "0.69"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "20\u00b0",
+      "old": "0.97",
+      "new": "0.72"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "30\u00b0",
+      "old": "0.96",
+      "new": "0.68"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "40\u00b0",
+      "old": "0.9",
+      "new": "0.68"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "50\u00b0",
+      "old": "0.89",
+      "new": "0.64"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "60\u00b0",
+      "old": "0.92",
+      "new": "0.65"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "70\u00b0",
+      "old": "0.93",
+      "new": "0.64"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "80\u00b0",
+      "old": "0.89",
+      "new": "0.61"
+    },
+    {
+      "pair": "ZSD vs DS",
+      "angle": "90\u00b0",
+      "old": "0.8",
+      "new": "0.53"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "10\u00b0",
+      "old": "-0.01",
+      "new": "0.05"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "20\u00b0",
+      "old": "0.06",
+      "new": "0.09"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "30\u00b0",
+      "old": "0.06",
+      "new": "0.09"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "40\u00b0",
+      "old": "0.06",
+      "new": "0.09"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "50\u00b0",
+      "old": "-0.05",
+      "new": "-0.03"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "60\u00b0",
+      "old": "-0.19",
+      "new": "-0.15"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "70\u00b0",
+      "old": "-0.18",
+      "new": "-0.13"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "80\u00b0",
+      "old": "-0.39",
+      "new": "-0.29"
+    },
+    {
+      "pair": "ZSA vs DS",
+      "angle": "90\u00b0",
+      "old": "-0.34",
+      "new": "-0.19"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "10\u00b0",
+      "old": "0.72",
+      "new": "0.52"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "20\u00b0",
+      "old": "0.6",
+      "new": "0.48"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "30\u00b0",
+      "old": "0.75",
+      "new": "0.6"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "40\u00b0",
+      "old": "0.69",
+      "new": "0.56"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "50\u00b0",
+      "old": "0.7",
+      "new": "0.62"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "60\u00b0",
+      "old": "0.71",
+      "new": "0.6"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "70\u00b0",
+      "old": "0.79",
+      "new": "0.65"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "80\u00b0",
+      "old": "0.77",
+      "new": "0.59"
+    },
+    {
+      "pair": "ZSD vs ASD",
+      "angle": "90\u00b0",
+      "old": "0.92",
+      "new": "0.64"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "10\u00b0",
+      "old": "0",
+      "new": "0.05"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "20\u00b0",
+      "old": "0.08",
+      "new": "0.11"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "30\u00b0",
+      "old": "0.11",
+      "new": "0.13"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "40\u00b0",
+      "old": "0.12",
+      "new": "0.14"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "50\u00b0",
+      "old": "-0.04",
+      "new": "-0.02"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "60\u00b0",
+      "old": "-0.13",
+      "new": "-0.11"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "70\u00b0",
+      "old": "-0.17",
+      "new": "-0.13"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "80\u00b0",
+      "old": "-0.35",
+      "new": "-0.26"
+    },
+    {
+      "pair": "ZSA vs ASD",
+      "angle": "90\u00b0",
+      "old": "-0.3",
+      "new": "-0.22"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "10\u00b0",
+      "old": "0.47",
+      "new": "0.4"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "20\u00b0",
+      "old": "0.43",
+      "new": "0.39"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "30\u00b0",
+      "old": "0.38",
+      "new": "0.34"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "40\u00b0",
+      "old": "0.41",
+      "new": "0.37"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "50\u00b0",
+      "old": "0.34",
+      "new": "0.31"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "60\u00b0",
+      "old": "0.33",
+      "new": "0.28"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "70\u00b0",
+      "old": "0.28",
+      "new": "0.23"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "80\u00b0",
+      "old": "0.3",
+      "new": "0.21"
+    },
+    {
+      "pair": "ZSD vs ASA",
+      "angle": "90\u00b0",
+      "old": "0.42",
+      "new": "0.28"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "20\u00b0",
+      "old": "0.15",
+      "new": "0.13"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "30\u00b0",
+      "old": "0.18",
+      "new": "0.16"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "40\u00b0",
+      "old": "0.15",
+      "new": "0.13"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "50\u00b0",
+      "old": "0.15",
+      "new": "0.13"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "60\u00b0",
+      "old": "0.16",
+      "new": "0.14"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "70\u00b0",
+      "old": "-0.03",
+      "new": "-0.02"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "80\u00b0",
+      "old": "-0.26",
+      "new": "-0.2"
+    },
+    {
+      "pair": "ZSA vs ASA",
+      "angle": "90\u00b0",
+      "old": "-0.55",
+      "new": "-0.46"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "10\u00b0",
+      "old": "-0.01",
+      "new": "-0.03"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "20\u00b0",
+      "old": "0.06",
+      "new": "0.04"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "30\u00b0",
+      "old": "0.09",
+      "new": "0.07"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "40\u00b0",
+      "old": "0.09",
+      "new": "0.07"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "50\u00b0",
+      "old": "-0.02",
+      "new": "-0.01"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "60\u00b0",
+      "old": "-0.14",
+      "new": "-0.12"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "70\u00b0",
+      "old": "-0.16",
+      "new": "-0.15"
+    },
+    {
+      "pair": "ZSD vs ZSA",
+      "angle": "80\u00b0",
+      "old": "-0.35",
+      "new": "-0.34"
+    }
+  ],
+  "source": [
+    "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+    "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip"
+  ],
+  "request": "https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_89e/Docs/RP-201957.zip"
+}

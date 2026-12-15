@@ -1,0 +1,82 @@
+{
+  "commit": "77814d152171c4f9d36f1cbccb696c38ae2061df",
+  "baseline": {
+    "6.7.2-4a": {
+      "correlations": {
+        "na": 54,
+        "MISMATCH": 94,
+        "match": 41
+      },
+      "parameters": {
+        "MISMATCH": 119,
+        "match": 61
+      }
+    },
+    "6.7.2-6a": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "MISMATCH": 117,
+        "match": 63
+      }
+    },
+    "6.7.2-4b": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    },
+    "6.7.2-6b": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    }
+  },
+  "proposed": {
+    "6.7.2-4a": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    },
+    "6.7.2-6a": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    },
+    "6.7.2-4b": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    },
+    "6.7.2-6b": {
+      "correlations": {
+        "na": 54,
+        "match": 135
+      },
+      "parameters": {
+        "match": 180
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "18.0.0": {
+    "url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/18.00.00_60/tr_138901v180000p.pdf",
+    "sha256": "983c5c4028f64fc41012ce4c8d20db91184e3cb80962f07d3b56615c9de7daaa",
+    "date": "2024-05",
+    "archive": {
+      "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-i00.zip",
+      "date": "2024-03",
+      "sha256": "834a47fdb3d41699d3b27c822a6ab468ce242a320bce1adc7717971875355498"
+    }
+  },
+  "19.1.0": {
+    "url": "https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/19.01.00_60/tr_138901v190100p.pdf",
+    "sha256": "9de0323bb18c0efafbb30e9f3e96292534e3b6c23cc6913e68c1bf05ce9b5c72",
+    "date": "2025-10",
+    "archive": {
+      "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j10.zip",
+      "date": "2025-09",
+      "sha256": "73f43ee18ec8bd126e51d900e65d5d7357dcd6a2656074ba05a21f381c9e7ac4"
+    }
+  },
+  "19.0.0": {
+    "archive": {
+      "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.901/38901-j00.zip",
+      "date": "2025-06",
+      "sha256": "a4b9d22348b41d1c50bd19bf23591f7ec52b0768c055a75bcc66dbc5214459a0"
+    }
+  }
+}

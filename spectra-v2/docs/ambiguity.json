@@ -1,0 +1,86 @@
+{
+  "train": {
+    "n": 30,
+    "agree": 28,
+    "kappa": 0.8404,
+    "a": {
+      "clear": 22,
+      "unclear": 2,
+      "ambiguous": 6
+    },
+    "b": {
+      "clear": 22,
+      "unclear": 2,
+      "ambiguous": 6
+    },
+    "unanimous": {
+      "clear": 21,
+      "unclear": 1,
+      "ambiguous": 6
+    }
+  },
+  "test": {
+    "n": 30,
+    "agree": 29,
+    "kappa": 0.8936,
+    "a": {
+      "unclear": 1,
+      "ambiguous": 4,
+      "clear": 25
+    },
+    "b": {
+      "unclear": 2,
+      "ambiguous": 4,
+      "clear": 24
+    },
+    "unanimous": {
+      "unclear": 1,
+      "ambiguous": 4,
+      "clear": 24
+    },
+    "v1": {
+      "clear": {
+        "vector": {
+          "abstain": 10,
+          "ok": 14,
+          "answered_mismatch": 9
+        },
+        "hybrid": {
+          "abstain": 8,
+          "ok": 16,
+          "answered_mismatch": 10
+        },
+        "graph_off": {
+          "ok": 20,
+          "abstain": 4,
+          "answered_mismatch": 11
+        },
+        "graph": {
+          "ok": 20,
+          "abstain": 4,
+          "answered_mismatch": 12
+        }
+      },
+      "ambiguous": {
+        "vector": {
+          "abstain": 2,
+          "ok": 2,
+          "answered_mismatch": 2
+        },
+        "hybrid": {
+          "ok": 3,
+          "abstain": 1,
+          "answered_mismatch": 3
+        },
+        "graph_off": {
+          "ok": 4,
+          "answered_mismatch": 4
+        },
+        "graph": {
+          "ok": 4,
+          "answered_mismatch": 4
+        }
+      }
+    }
+  }
+}

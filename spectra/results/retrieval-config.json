@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "prompt": "be2bf071f54f02b6a2366d0ec2d025498a2203dd45a36ff18da314662d9e6f70",
+  "options": {
+    "temperature": 0,
+    "maxOutputTokens": 85,
+    "seed": 42
+  },
+  "files": {
+    "fusion.py": "c253f8b3740017dcbd40d81d0ccaef3f29c9d775e635ff37e1bd01843bd04566",
+    "reader_prompt.py": "1b9c87000cee9077c1acd634474246678bf4fd182c4b431f6171d34f7d7db587",
+    "packing.py": "03bf1f434b18db6c45c60fa26cc5ea9885aee5aaf72cbbf005b44e40f8d7cdc0",
+    "gemini.py": "04e06498935f8043d05d6fa4edcb0e4f9466fd3c613267309d3fcf668c3bcb7d",
+    "engine.py": "e357b60d877d5aa561063b50d1aacb5171b32f7e60e4848a02744cf4d132e05b",
+    "corpus.py": "26f8928947cba1f14509f652e53954bab89e4a1774213f90008a537225f6b8f0",
+    "graph_engine.py": "ba1b1a5874e01e88003b0ee4c6c5dc206fffa821c7427159fe64f006deb8d3b9",
+    "retrieval.py": "a58da84bea0b006e6294168dbc664ad7ee41b0299daa504817bc77b743791b55",
+    "data/manifest.json": "b476024460f6fcc9a064b9934061653cc44ca9b3128cf70c2e1cbb573ec68fa7"
+  }
+}

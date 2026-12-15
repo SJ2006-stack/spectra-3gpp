@@ -1,0 +1,18 @@
+{
+  "split": "test",
+  "n": 519,
+  "source_differences": [],
+  "decision_differences": [],
+  "paths": 461,
+  "checksums": {
+    "ambiguity_flat.py": "5c829edad6990b64511ba6c8b77083d13794a57c33f2a70fffd9f04caf39a4d8",
+    "ambiguity_graph.py": "52761ccb62f5654a9032fafcc7fe6099a1b825eaab4a2d21cbb4f424c15aa503",
+    "ambiguity_selector.py": "9a4d41b6a7462c460bd8cd9534657ef7c128ab7fd6a0b8a030b0a1ff39db2792",
+    "ambiguity_run.py": "829331c06980fad56b5f7966b10a5a73a14f8140060bedf502f8b6338fbe2c3e",
+    "STEP3.md": "be974da260d4c3eb169c8237737f6434263f31caf93770b3be8fd986ac88813d",
+    "score_step3.py": "8468c6f68a79273477a95ed5f6a11c62fea081d00b0e1317f65b2023630316e3",
+    "flat.jsonl": "3a292d29d7164a27df105585cc689d3b959f4f7d9f0a12466a1138e5badb7d0b",
+    "paths.jsonl": "db10e0888208d3775aaec54eaaf5e392f3dbb3fa5e29eee75e0245a4b122677a",
+    "graph.jsonl": "3a292d29d7164a27df105585cc689d3b959f4f7d9f0a12466a1138e5badb7d0b"
+  }
+}

@@ -1,0 +1,1008 @@
+{
+  "cases": [
+    {
+      "id": "3adc1497-d6f6-4546-8d89-d71695b757a9",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 677.252,
+      "stages_ms": {
+        "seed_rank": 8.325,
+        "rerank": 7.408,
+        "lookup_cells": 570.302,
+        "expand": 661.241,
+        "fusion": 0.027
+      },
+      "db_wall_ms": 653.079,
+      "roundtrips": 9,
+      "queries": [
+        {
+          "kind": "seed_edges",
+          "ms": 48.032,
+          "rows": 15,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 42.106,
+          "rows": 61,
+          "input_count": 12
+        },
+        {
+          "kind": "contains_table",
+          "ms": 11.255,
+          "rows": 5,
+          "input_count": 5
+        },
+        {
+          "kind": "has_row",
+          "ms": 28.274,
+          "rows": 60,
+          "input_count": 5
+        },
+        {
+          "kind": "has_cell",
+          "ms": 221.969,
+          "rows": 345,
+          "input_count": 60
+        },
+        {
+          "kind": "in_column",
+          "ms": 72.459,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 95.098,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 81.42,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 52.466,
+          "rows": 57,
+          "input_count": 57
+        }
+      ]
+    },
+    {
+      "id": "2d04e094-c55d-4062-a16e-270e498821bf",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 272.913,
+      "stages_ms": {
+        "seed_rank": 6.128,
+        "rerank": 0.03,
+        "lookup_cells": 194.419,
+        "expand": 266.5,
+        "fusion": 0.028
+      },
+      "db_wall_ms": 262.939,
+      "roundtrips": 6,
+      "queries": [
+        {
+          "kind": "seed_edges",
+          "ms": 14.863,
+          "rows": 18,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 56.421,
+          "rows": 90,
+          "input_count": 15
+        },
+        {
+          "kind": "contains_table",
+          "ms": 3.603,
+          "rows": 2,
+          "input_count": 2
+        },
+        {
+          "kind": "has_row",
+          "ms": 11.589,
+          "rows": 23,
+          "input_count": 2
+        },
+        {
+          "kind": "has_cell",
+          "ms": 96.304,
+          "rows": 96,
+          "input_count": 23
+        },
+        {
+          "kind": "in_column",
+          "ms": 80.161,
+          "rows": 96,
+          "input_count": 96
+        }
+      ]
+    },
+    {
+      "id": "11448c3c-b928-49d6-a452-0733c56a51bc",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 3135.231,
+      "stages_ms": {
+        "seed_rank": 16.354,
+        "rerank": 47.451,
+        "lookup_cells": 2759.089,
+        "expand": 3070.89,
+        "fusion": 0.06
+      },
+      "db_wall_ms": 3028.35,
+      "roundtrips": 26,
+      "queries": [
+        {
+          "kind": "seed_edges",
+          "ms": 86.026,
+          "rows": 43,
+          "input_count": 5
+        },
+        {
+          "kind": "named_anchor",
+          "ms": 87.349,
+          "rows": 35,
+          "input_count": 2
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 221.434,
+          "rows": 324,
+          "input_count": 54
+        },
+        {
+          "kind": "contains_table",
+          "ms": 16.558,
+          "rows": 3,
+          "input_count": 3
+        },
+        {
+          "kind": "has_row",
+          "ms": 221.563,
+          "rows": 160,
+          "input_count": 3
+        },
+        {
+          "kind": "has_cell",
+          "ms": 451.447,
+          "rows": 1056,
+          "input_count": 96
+        },
+        {
+          "kind": "has_cell",
+          "ms": 240.077,
+          "rows": 704,
+          "input_count": 64
+        },
+        {
+          "kind": "in_column",
+          "ms": 64.669,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 83.986,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 73.414,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 87.015,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 99.509,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 90.297,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 134.914,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 66.641,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 82.604,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 67.242,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 83.29,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 126.774,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 88.356,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 115.404,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 200.206,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 128.679,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 83.719,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 88.373,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 24.831,
+          "rows": 32,
+          "input_count": 32
+        }
+      ]
+    },
+    {
+      "id": "481d8d4b-d2e7-46b4-93b1-373603529496",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 345.699,
+      "stages_ms": {
+        "seed_rank": 15.77,
+        "rerank": 0.809,
+        "lookup_cells": 222.87,
+        "expand": 328.479,
+        "fusion": 0.035
+      },
+      "db_wall_ms": 324.559,
+      "roundtrips": 8,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 6.407,
+          "rows": 2,
+          "input_count": 2
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 19.21,
+          "rows": 24,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 84.986,
+          "rows": 113,
+          "input_count": 10
+        },
+        {
+          "kind": "contains_table",
+          "ms": 4.64,
+          "rows": 3,
+          "input_count": 3
+        },
+        {
+          "kind": "has_row",
+          "ms": 12.336,
+          "rows": 20,
+          "input_count": 3
+        },
+        {
+          "kind": "has_cell",
+          "ms": 62.7,
+          "rows": 130,
+          "input_count": 20
+        },
+        {
+          "kind": "in_column",
+          "ms": 87.106,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 53.03,
+          "rows": 34,
+          "input_count": 34
+        }
+      ]
+    },
+    {
+      "id": "d2132eb4-dff2-4265-b15b-75c08cd5f6b6",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 271.221,
+      "stages_ms": {
+        "seed_rank": 10.695,
+        "rerank": 7.667,
+        "lookup_cells": 71.788,
+        "expand": 252.351,
+        "fusion": 0.036
+      },
+      "db_wall_ms": 249.708,
+      "roundtrips": 8,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 6.428,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 30.426,
+          "rows": 22,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 147.984,
+          "rows": 186,
+          "input_count": 19
+        },
+        {
+          "kind": "named_anchor_typed",
+          "ms": 3.077,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "contains_table",
+          "ms": 2.132,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "has_row",
+          "ms": 3.326,
+          "rows": 4,
+          "input_count": 1
+        },
+        {
+          "kind": "has_cell",
+          "ms": 25.926,
+          "rows": 40,
+          "input_count": 4
+        },
+        {
+          "kind": "in_column",
+          "ms": 36.191,
+          "rows": 40,
+          "input_count": 40
+        }
+      ]
+    },
+    {
+      "id": "66ed7c40-ba72-41e9-b800-9960c610efa8",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 512.032,
+      "stages_ms": {
+        "seed_rank": 5.131,
+        "rerank": 0.03,
+        "lookup_cells": 239.219,
+        "expand": 506.562,
+        "fusion": 0.037
+      },
+      "db_wall_ms": 502.698,
+      "roundtrips": 8,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 4.44,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 24.058,
+          "rows": 41,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 241.692,
+          "rows": 328,
+          "input_count": 38
+        },
+        {
+          "kind": "contains_table",
+          "ms": 5.582,
+          "rows": 4,
+          "input_count": 4
+        },
+        {
+          "kind": "has_row",
+          "ms": 28.344,
+          "rows": 53,
+          "input_count": 4
+        },
+        {
+          "kind": "has_cell",
+          "ms": 75.217,
+          "rows": 147,
+          "input_count": 53
+        },
+        {
+          "kind": "in_column",
+          "ms": 83.124,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 44.25,
+          "rows": 51,
+          "input_count": 51
+        }
+      ]
+    },
+    {
+      "id": "1bc674f4-1837-41ac-9de8-27e20768129f",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 417.961,
+      "stages_ms": {
+        "seed_rank": 6.627,
+        "rerank": 9.476,
+        "lookup_cells": 143.271,
+        "expand": 401.518,
+        "fusion": 0.042
+      },
+      "db_wall_ms": 398.574,
+      "roundtrips": 8,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 6.018,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 24.913,
+          "rows": 30,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 232.028,
+          "rows": 202,
+          "input_count": 30
+        },
+        {
+          "kind": "named_anchor_typed",
+          "ms": 5.004,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "contains_table",
+          "ms": 4.526,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "has_row",
+          "ms": 7.967,
+          "rows": 14,
+          "input_count": 1
+        },
+        {
+          "kind": "has_cell",
+          "ms": 54.535,
+          "rows": 70,
+          "input_count": 14
+        },
+        {
+          "kind": "in_column",
+          "ms": 69.195,
+          "rows": 70,
+          "input_count": 70
+        }
+      ]
+    },
+    {
+      "id": "1ba418e3-3b78-417a-aba2-0e07f6fff37c",
+      "sample": "train",
+      "recorded_ms": null,
+      "total_ms": 1555.88,
+      "stages_ms": {
+        "seed_rank": 8.624,
+        "rerank": 10.856,
+        "lookup_cells": 1408.54,
+        "expand": 1535.924,
+        "fusion": 0.062
+      },
+      "db_wall_ms": 1522.4,
+      "roundtrips": 16,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 7.069,
+          "rows": 8,
+          "input_count": 3
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 35.634,
+          "rows": 43,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 90.067,
+          "rows": 237,
+          "input_count": 47
+        },
+        {
+          "kind": "named_anchor_typed",
+          "ms": 2.682,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "contains_table",
+          "ms": 1.742,
+          "rows": 1,
+          "input_count": 1
+        },
+        {
+          "kind": "has_row",
+          "ms": 72.166,
+          "rows": 62,
+          "input_count": 1
+        },
+        {
+          "kind": "has_cell",
+          "ms": 258.932,
+          "rows": 776,
+          "input_count": 62
+        },
+        {
+          "kind": "in_column",
+          "ms": 71.931,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 112.778,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 109.648,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 90.413,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 138.615,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 107.773,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 262.266,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 152.871,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 14.397,
+          "rows": 8,
+          "input_count": 8
+        }
+      ]
+    },
+    {
+      "id": "853e0dcd-b37e-4a42-9ffa-856264d9abf1",
+      "sample": "recorded_slow",
+      "recorded_ms": 75460.98395799345,
+      "total_ms": 13472.597,
+      "stages_ms": {
+        "seed_rank": 16.064,
+        "rerank": 0.077,
+        "lookup_cells": 13114.893,
+        "expand": 13455.655,
+        "fusion": 0.062
+      },
+      "db_wall_ms": 13408.672,
+      "roundtrips": 20,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 8.167,
+          "rows": 5,
+          "input_count": 1
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 41.133,
+          "rows": 29,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 297.492,
+          "rows": 324,
+          "input_count": 27
+        },
+        {
+          "kind": "contains_table",
+          "ms": 40.86,
+          "rows": 9,
+          "input_count": 7
+        },
+        {
+          "kind": "has_row",
+          "ms": 112.124,
+          "rows": 199,
+          "input_count": 7
+        },
+        {
+          "kind": "has_cell",
+          "ms": 1112.93,
+          "rows": 542,
+          "input_count": 96
+        },
+        {
+          "kind": "has_cell",
+          "ms": 2623.095,
+          "rows": 538,
+          "input_count": 96
+        },
+        {
+          "kind": "has_cell",
+          "ms": 61.946,
+          "rows": 31,
+          "input_count": 7
+        },
+        {
+          "kind": "in_column",
+          "ms": 897.639,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 209.259,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1028.612,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 491.027,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 250.759,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1171.079,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 294.211,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1297.281,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 376.867,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 230.287,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1948.909,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 922.685,
+          "rows": 55,
+          "input_count": 55
+        }
+      ]
+    },
+    {
+      "id": "f0c550a5-66d6-4505-953a-d1bc96116619",
+      "sample": "recorded_slow",
+      "recorded_ms": 52772.362542003975,
+      "total_ms": 24952.136,
+      "stages_ms": {
+        "seed_rank": 15.796,
+        "rerank": 3.778,
+        "lookup_cells": 22411.203,
+        "expand": 24931.647,
+        "fusion": 0.055
+      },
+      "db_wall_ms": 24869.627,
+      "roundtrips": 19,
+      "queries": [
+        {
+          "kind": "named_anchor",
+          "ms": 9.376,
+          "rows": 1,
+          "input_count": 2
+        },
+        {
+          "kind": "seed_edges",
+          "ms": 83.716,
+          "rows": 35,
+          "input_count": 5
+        },
+        {
+          "kind": "incoming_edges",
+          "ms": 2433.202,
+          "rows": 270,
+          "input_count": 19
+        },
+        {
+          "kind": "contains_table",
+          "ms": 388.402,
+          "rows": 6,
+          "input_count": 4
+        },
+        {
+          "kind": "has_row",
+          "ms": 2889.165,
+          "rows": 176,
+          "input_count": 4
+        },
+        {
+          "kind": "has_cell",
+          "ms": 3584.807,
+          "rows": 599,
+          "input_count": 96
+        },
+        {
+          "kind": "has_cell",
+          "ms": 3926.619,
+          "rows": 520,
+          "input_count": 80
+        },
+        {
+          "kind": "in_column",
+          "ms": 1817.284,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1755.206,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1704.494,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 233.122,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1476.839,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 195.298,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 1578.429,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 140.397,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 223.745,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 2007.513,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 257.182,
+          "rows": 96,
+          "input_count": 96
+        },
+        {
+          "kind": "in_column",
+          "ms": 173.315,
+          "rows": 63,
+          "input_count": 63
+        }
+      ]
+    }
+  ],
+  "query_kinds": {
+    "contains_table": {
+      "calls": 10,
+      "errors": 0,
+      "rows": 35,
+      "p50_ms": 4.64,
+      "p95_ms": 388.4,
+      "sum_ms": 479.3
+    },
+    "has_cell": {
+      "calls": 14,
+      "errors": 0,
+      "rows": 5594,
+      "p50_ms": 221.97,
+      "p95_ms": 3926.62,
+      "sum_ms": 12796.5
+    },
+    "has_row": {
+      "calls": 10,
+      "errors": 0,
+      "rows": 771,
+      "p50_ms": 28.27,
+      "p95_ms": 2889.16,
+      "sum_ms": 3386.85
+    },
+    "in_column": {
+      "calls": 63,
+      "errors": 0,
+      "rows": 5594,
+      "p50_ms": 115.4,
+      "p95_ms": 1755.21,
+      "sum_ms": 24286.55
+    },
+    "incoming_edges": {
+      "calls": 10,
+      "errors": 0,
+      "rows": 2135,
+      "p50_ms": 147.98,
+      "p95_ms": 2433.2,
+      "sum_ms": 3847.41
+    },
+    "named_anchor": {
+      "calls": 8,
+      "errors": 0,
+      "rows": 54,
+      "p50_ms": 6.43,
+      "p95_ms": 87.35,
+      "sum_ms": 135.25
+    },
+    "named_anchor_typed": {
+      "calls": 3,
+      "errors": 0,
+      "rows": 3,
+      "p50_ms": 3.08,
+      "p95_ms": 5.0,
+      "sum_ms": 10.76
+    },
+    "seed_edges": {
+      "calls": 10,
+      "errors": 0,
+      "rows": 300,
+      "p50_ms": 30.43,
+      "p95_ms": 86.03,
+      "sum_ms": 408.01
+    }
+  }
+}

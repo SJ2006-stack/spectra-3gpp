@@ -1,0 +1,152 @@
+[
+  {
+    "id": "d4a62473-4f8c-444c-94ed-b113bd70b5e5",
+    "label": "unclear",
+    "reason": "Both Case 1 antenna cells carry dashes. The directional configurations are all Case 5."
+  },
+  {
+    "id": "6cd4ce15-8b5a-42c4-b5a5-25531108d0b4",
+    "label": "ambiguous",
+    "reason": "Case 1 gives 3.31 Mbps at 20% RU and 1.75 Mbps at 50% RU. The question does not choose an RU."
+  },
+  {
+    "id": "106d8dba-fcae-41a7-a6cf-22235a648d78",
+    "label": "clear",
+    "reason": "Note 3 defines the stronger UE SINR from link-budget SNR plus the offset −6 − 10 log10(bandwidth in MHz) dB."
+  },
+  {
+    "id": "09aef86d-bab3-429f-b85f-5a842f9e65dc",
+    "label": "clear",
+    "reason": "The high-traffic non-enhanced PDCCH reliability cell is 92.13%."
+  },
+  {
+    "id": "fc187612-a669-49d4-83e2-b73914bfa5d1",
+    "label": "clear",
+    "reason": "Case 5 at 69.5% RU gives 0.64 Mbps in the 5% user throughput row."
+  },
+  {
+    "id": "22546951-4ddb-4fe8-b511-452ecae2e339",
+    "label": "unclear",
+    "reason": "The 80° column gives −2.31 for mean log-scale ASD, but the header does not identify the 80° angle as an angle of arrival."
+  },
+  {
+    "id": "fdfb0175-543a-41ac-8d2d-dbe8fe6b491a",
+    "label": "clear",
+    "reason": "The tap 4 power cell is −11.914 dB."
+  },
+  {
+    "id": "b38e6322-419b-412b-97c8-7a155e184170",
+    "label": "ambiguous",
+    "reason": "In UMi LOS, cluster and ray correlation distance is 12 m, while LOS/NLOS and indoor/outdoor state correlation distances are 50 m. The correlation-distance row is unspecified."
+  },
+  {
+    "id": "45ec7c24-ba36-4ecd-9595-a1c885f62693",
+    "label": "clear",
+    "reason": "The Edge network Delivery description lists media and entertainment such as live broadcasts, ad-hoc streams, group communications and mobile edge computing VNF updates."
+  },
+  {
+    "id": "5c78ef21-eca3-41f2-8e05-8041631fec6e",
+    "label": "clear",
+    "reason": "The requested row reports results under three source columns, R1-1714675, R1-1718019 and R1-1721196."
+  },
+  {
+    "id": "52605239-f0ad-40b9-80f2-8d84c7ae5110",
+    "label": "clear",
+    "reason": "The RMa LOS/NLOS row explicitly lists both LOS and NLOS."
+  },
+  {
+    "id": "55b23d24-bfc2-4ff2-a679-1e0db8ebf34d",
+    "label": "clear",
+    "reason": "The 120 kHz row gives 0.27 ms maximum initial-access timing advance."
+  },
+  {
+    "id": "a991932a-9470-4d72-8eee-e8fad82b7fff",
+    "label": "clear",
+    "reason": "The cluster 4 Laplacian row gives AOA 89.2°."
+  },
+  {
+    "id": "488e928d-6692-4cf7-bde7-9c7d9a4b4090",
+    "label": "clear",
+    "reason": "Ka-band shadow fading stays constant across the elevations, at 4 dB for LOS and 6 dB for NLOS."
+  },
+  {
+    "id": "6b351593-186a-457c-9baa-93f14b3f94b7",
+    "label": "clear",
+    "reason": "The Deployment scenarios row identifies Rural as the calibration baseline."
+  },
+  {
+    "id": "0a97c294-0945-47f8-840a-4c8a55facfd4",
+    "label": "clear",
+    "reason": "The scenario header lists A, B, C1, C2, D1 and D2, covering GEO and LEO with transparent and regenerative payloads."
+  },
+  {
+    "id": "0dad05ed-f836-4c6c-99af-1184ac0c2def",
+    "label": "clear",
+    "reason": "The 5% throughput cell for Case 5 at 75.13% RU gives 0.43 Mbps."
+  },
+  {
+    "id": "dfb63c05-d5a0-4221-9fa1-7635b08227bc",
+    "label": "clear",
+    "reason": "At 80°, Urban has the largest probability at 96.8%, ahead of 95.2% and 82.0%."
+  },
+  {
+    "id": "51b156ec-4214-4039-8f2c-db62cf822e4b",
+    "label": "ambiguous",
+    "reason": "The moving-beam LEO row gives Scenario C2 for a transparent satellite and Scenario D2 for a regenerative satellite. The satellite type is unspecified."
+  },
+  {
+    "id": "55014e25-a035-43fe-87c7-dc05da79091e",
+    "label": "clear",
+    "reason": "The Paris row and 30 GHz column give 2217 Hz."
+  },
+  {
+    "id": "bcb2aee0-71ca-4542-9bed-c5f8a479e610",
+    "label": "clear",
+    "reason": "The antenna configuration row specifies 2Tx2Rx."
+  },
+  {
+    "id": "180e531c-487c-4bf3-8ddc-3c8062523000",
+    "label": "clear",
+    "reason": "The RMa layout row specifies 19 macro sites."
+  },
+  {
+    "id": "6cd0ab14-531c-4def-9432-24848d1f1500",
+    "label": "clear",
+    "reason": "The Paris Doppler row gives 147 Hz at 2 GHz."
+  },
+  {
+    "id": "4d6bba53-84cf-4e2f-824b-14817aab3ea0",
+    "label": "clear",
+    "reason": "The corresponding assumptions cell belongs to the Stationary/Vehicular relay UE (eMBB) use case."
+  },
+  {
+    "id": "cbaaa732-4fb0-4b44-8eee-e0b35ce31ec1",
+    "label": "ambiguous",
+    "reason": "InF has r = 2.7 for LOS and r = 3 for NLOS. The propagation condition is unspecified."
+  },
+  {
+    "id": "d6132da0-53c7-4db0-bc61-b9138c6d81b9",
+    "label": "clear",
+    "reason": "The UE speed cells list 3 km/h for S-band and 0 and 1000 km/h for Ka-band."
+  },
+  {
+    "id": "0014f315-bb0b-42cd-b346-c3137abddb4c",
+    "label": "clear",
+    "reason": "The Urban LOS S-band 80° standard deviation cell for log-scale ZSA gives 1.82."
+  },
+  {
+    "id": "50399235-72c1-4424-b535-84aa8fe5b4cd",
+    "label": "clear",
+    "reason": "Note 1 identifies G as GOOD and B as BAD."
+  },
+  {
+    "id": "b5f283d9-a699-4606-959b-747ad7d38013",
+    "label": "clear",
+    "reason": "The Aeronautical row states that aerodynamic constraints prevent operation at lower angles."
+  },
+  {
+    "id": "347736f6-7927-46b0-92ce-c9465728e9a4",
+    "label": "clear",
+    "reason": "Both AOD cells for CDL-C cluster 3 give −22.8°."
+  }
+]

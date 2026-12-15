@@ -1,0 +1,220 @@
+{
+ "protocol": "STEP3.md",
+ "labels": {
+  "path": "ambiguity/test/labels-AC.json",
+  "sha256": "ee199a624aab08773a387ae6dfa9983707b135ee6aed2fb771e3c118bbdaa653"
+ },
+ "packs": [
+  {
+   "path": "ambiguity/test/pack-1.jsonl",
+   "sha256": "4c3e19184b9f802abdd4d5a36cb8915d15a9ae2b5f182d739011777738219e61"
+  },
+  {
+   "path": "ambiguity/test/pack-10.jsonl",
+   "sha256": "6e7520337986092a26b097ef3418de9a4987ee7746604a8e19ad316e0594889b"
+  },
+  {
+   "path": "ambiguity/test/pack-11.jsonl",
+   "sha256": "cc09b34364b281300baab22e61cd9f92c109a5431c9b0282185fae2f7fd72624"
+  },
+  {
+   "path": "ambiguity/test/pack-2.jsonl",
+   "sha256": "0127b143f9c418d61d0a7ec452071a4114204f5098138ce8a452a497b4dfeb44"
+  },
+  {
+   "path": "ambiguity/test/pack-3.jsonl",
+   "sha256": "c21b6e9f8a1edef8959c3c8fb564c72bbf57ea281b0b1d63902f46f1e875d1ac"
+  },
+  {
+   "path": "ambiguity/test/pack-4.jsonl",
+   "sha256": "b5671027b2192ee8151ad532d26318757c4f0b160823d3647d8baf5f923db949"
+  },
+  {
+   "path": "ambiguity/test/pack-5.jsonl",
+   "sha256": "b006e448a13828e7db8b63dd3e0807d7d10a60b03643f9a371aa4948aec32e29"
+  },
+  {
+   "path": "ambiguity/test/pack-6.jsonl",
+   "sha256": "9178d033519dd4bedacd9690a19ab5482e542b1469844f22bd0f8c7d33a1587b"
+  },
+  {
+   "path": "ambiguity/test/pack-7.jsonl",
+   "sha256": "76856ef40072eeb71e8f988d34ed8cf289cb8de8ef6f9bce8d71ea319aa802f4"
+  },
+  {
+   "path": "ambiguity/test/pack-8.jsonl",
+   "sha256": "21b9725240b5d5ea0750adc802ae5644855ec548df1b9cb134884b2d4c54f11a"
+  },
+  {
+   "path": "ambiguity/test/pack-9.jsonl",
+   "sha256": "b72644c8bf8730699fc20b2e6123ec91f0258ec30dd6478ebd3b3c71d00e009e"
+  }
+ ],
+ "populations": {
+  "AMBIGUOUS": 78,
+  "DISPUTED": 44,
+  "GOLD_ISSUE": 43,
+  "OTHER": 11,
+  "SINGLE": 343
+ },
+ "arms": {
+  "graph": {
+   "file": "ambiguity/step3/graph.jsonl",
+   "sha256": "3a292d29d7164a27df105585cc689d3b959f4f7d9f0a12466a1138e5badb7d0b",
+   "valid": true,
+   "primary_flag_recall": {
+    "n": 78,
+    "flagged": 38,
+    "rate": 0.4872,
+    "wilson95": [
+     0.3795,
+     0.5961
+    ]
+   },
+   "false_flag_on_single": {
+    "n": 343,
+    "flagged": 30,
+    "rate": 0.0875,
+    "wilson95": [
+     0.062,
+     0.1221
+    ]
+   },
+   "status_by_population": {
+    "AMBIGUOUS": {
+     "unresolved": 34,
+     "unsupported": 6,
+     "ambiguous": 38
+    },
+    "DISPUTED": {
+     "unresolved": 22,
+     "ambiguous": 12,
+     "single": 5,
+     "unsupported": 5
+    },
+    "GOLD_ISSUE": {
+     "unsupported": 7,
+     "unresolved": 29,
+     "ambiguous": 4,
+     "single": 3
+    },
+    "OTHER": {
+     "single": 1,
+     "unresolved": 9,
+     "unsupported": 1
+    },
+    "SINGLE": {
+     "unresolved": 224,
+     "single": 73,
+     "ambiguous": 30,
+     "unsupported": 16
+    }
+   },
+   "exploratory_value_overlap": {
+    "flagged": 38,
+    "checkable_numeric": 36,
+    "two_or_more_values_in_annotations": 36,
+    "share_of_checkable": 1.0,
+    "note": "Exploratory. Annotator competing values are free text; numeric matching only."
+   }
+  },
+  "flat": {
+   "file": "ambiguity/step3/flat.jsonl",
+   "sha256": "3a292d29d7164a27df105585cc689d3b959f4f7d9f0a12466a1138e5badb7d0b",
+   "valid": true,
+   "primary_flag_recall": {
+    "n": 78,
+    "flagged": 38,
+    "rate": 0.4872,
+    "wilson95": [
+     0.3795,
+     0.5961
+    ]
+   },
+   "false_flag_on_single": {
+    "n": 343,
+    "flagged": 30,
+    "rate": 0.0875,
+    "wilson95": [
+     0.062,
+     0.1221
+    ]
+   },
+   "status_by_population": {
+    "AMBIGUOUS": {
+     "unresolved": 34,
+     "unsupported": 6,
+     "ambiguous": 38
+    },
+    "DISPUTED": {
+     "unresolved": 22,
+     "ambiguous": 12,
+     "single": 5,
+     "unsupported": 5
+    },
+    "GOLD_ISSUE": {
+     "unsupported": 7,
+     "unresolved": 29,
+     "ambiguous": 4,
+     "single": 3
+    },
+    "OTHER": {
+     "single": 1,
+     "unresolved": 9,
+     "unsupported": 1
+    },
+    "SINGLE": {
+     "unresolved": 224,
+     "single": 73,
+     "ambiguous": 30,
+     "unsupported": 16
+    }
+   },
+   "exploratory_value_overlap": {
+    "flagged": 38,
+    "checkable_numeric": 36,
+    "two_or_more_values_in_annotations": 36,
+    "share_of_checkable": 1.0,
+    "note": "Exploratory. Annotator competing values are free text; numeric matching only."
+   }
+  }
+ },
+ "valid": true,
+ "comparison": {
+  "first": "graph",
+  "second": "flat",
+  "primary_ambiguous": {
+   "n": 78,
+   "first_only": 0,
+   "second_only": 0,
+   "both": 38,
+   "neither": 40,
+   "mcnemar_exact_p": 1.0,
+   "rate_difference": 0.0,
+   "cluster_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "clusters": 57
+  },
+  "false_flags_single": {
+   "n": 343,
+   "first_only": 0,
+   "second_only": 0,
+   "both": 30,
+   "neither": 313,
+   "mcnemar_exact_p": 1.0,
+   "rate_difference": 0.0,
+   "cluster_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "clusters": 194
+  },
+  "decision": {
+   "rule": "first better iff recall higher with McNemar p<0.05 on primary AND false-flag rate <= second + 0.05",
+   "first_better": false,
+   "false_flag_gap": 0.0
+  }
+ }
+}

@@ -1,0 +1,699 @@
+[
+  {
+    "id": "01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad",
+    "question": "When there are 20 clusters, what is the scaling factor for ZOA, ZOD generation?",
+    "target": "af99614a-ad3b-43fa-9273-4ae0de2a6528",
+    "original_control": [
+      "ca439975-615d-466c-b860-02dbb37a4496",
+      "eb3ac6d0-66b8-41a4-bce6-66ba903c51f6",
+      "89955469-7b46-42e5-8986-10b65686abdc",
+      "af99614a-ad3b-43fa-9273-4ae0de2a6528",
+      "ae96ad97-5895-4f5c-aac7-a5516bc1d9cd"
+    ],
+    "original_graph": [
+      "ca439975-615d-466c-b860-02dbb37a4496",
+      "eb3ac6d0-66b8-41a4-bce6-66ba903c51f6",
+      "af99614a-ad3b-43fa-9273-4ae0de2a6528",
+      "89955469-7b46-42e5-8986-10b65686abdc",
+      "b466b1fd-6a2a-4717-9e45-5dafb1c0e2dc"
+    ],
+    "replay_graph": [
+      "ca439975-615d-466c-b860-02dbb37a4496",
+      "eb3ac6d0-66b8-41a4-bce6-66ba903c51f6",
+      "af99614a-ad3b-43fa-9273-4ae0de2a6528",
+      "89955469-7b46-42e5-8986-10b65686abdc",
+      "b466b1fd-6a2a-4717-9e45-5dafb1c0e2dc"
+    ],
+    "same_order": true,
+    "route": [
+      "ca439975-615d-466c-b860-02dbb37a4496",
+      "REFERENCES_TABLE",
+      "Table 7.5-4",
+      "CONTAINS_TABLE",
+      "af99614a-ad3b-43fa-9273-4ae0de2a6528"
+    ]
+  },
+  {
+    "id": "022b34b5-1d92-4826-ad30-f3eb6eca96f9",
+    "question": "What is the 50% user throughput gain in Case 5 with an omni-directional antenna at aerial UE?",
+    "target": "aba3d703-e478-4ee9-9a99-285a66ae4c01",
+    "original_control": [
+      "16568d65-f3c8-40a4-b65a-ca4238f830cc",
+      "d0ea9a93-aca1-4177-b600-85b3586cd131",
+      "e367b230-471e-41c4-ad42-449eaf525f1e",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01",
+      "f6305925-cbe9-4716-b742-d44a5c774dc2"
+    ],
+    "original_graph": [
+      "16568d65-f3c8-40a4-b65a-ca4238f830cc",
+      "d0ea9a93-aca1-4177-b600-85b3586cd131",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01",
+      "e367b230-471e-41c4-ad42-449eaf525f1e",
+      "f6305925-cbe9-4716-b742-d44a5c774dc2"
+    ],
+    "replay_graph": [
+      "16568d65-f3c8-40a4-b65a-ca4238f830cc",
+      "d0ea9a93-aca1-4177-b600-85b3586cd131",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01",
+      "e367b230-471e-41c4-ad42-449eaf525f1e",
+      "f6305925-cbe9-4716-b742-d44a5c774dc2"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table F.3-4",
+      "HAS_ROW",
+      "50% user throughput gain [%]",
+      "HAS_CELL",
+      "0",
+      "IN_COLUMN",
+      "1.8 / Case 5",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01"
+    ]
+  },
+  {
+    "id": "00060870-ad56-4724-9507-d210ff161782",
+    "question": "In the channel model, what type of correlation is used for random coupling?",
+    "target": "21508bbb-76b8-43a4-992d-aac5b911c7be",
+    "original_control": [
+      "c2d8d8ec-6e94-4a96-9fe2-e6a47f83bef3",
+      "549da5c4-1ad8-4937-89aa-63df61c3f011",
+      "8a7fbd71-2df2-4ece-9bc1-ea7b263d5a1c",
+      "129900d1-805d-4595-9c20-9745ec165412",
+      "21508bbb-76b8-43a4-992d-aac5b911c7be"
+    ],
+    "original_graph": [
+      "21508bbb-76b8-43a4-992d-aac5b911c7be",
+      "c2d8d8ec-6e94-4a96-9fe2-e6a47f83bef3",
+      "549da5c4-1ad8-4937-89aa-63df61c3f011",
+      "8a7fbd71-2df2-4ece-9bc1-ea7b263d5a1c",
+      "129900d1-805d-4595-9c20-9745ec165412"
+    ],
+    "replay_graph": [
+      "21508bbb-76b8-43a4-992d-aac5b911c7be",
+      "c2d8d8ec-6e94-4a96-9fe2-e6a47f83bef3",
+      "549da5c4-1ad8-4937-89aa-63df61c3f011",
+      "8a7fbd71-2df2-4ece-9bc1-ea7b263d5a1c",
+      "129900d1-805d-4595-9c20-9745ec165412"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.901 Table 7.6.3.4-1",
+      "HAS_ROW",
+      "Random coupling",
+      "HAS_CELL",
+      "Site-specific",
+      "IN_COLUMN",
+      "Correlation type",
+      "21508bbb-76b8-43a4-992d-aac5b911c7be"
+    ]
+  },
+  {
+    "id": "8345fe7d-cd62-4b82-8284-ab04c9648f8c",
+    "question": "What is the aerial UE throughput for Case 3 with alpha = 1 and P0 = -105 in the high load scenario?",
+    "target": "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+    "original_control": [
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0"
+    ],
+    "original_graph": [
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0"
+    ],
+    "replay_graph": [
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table F.1.2-4",
+      "HAS_ROW",
+      "Case 3",
+      "HAS_CELL",
+      "alpha = 0.8 P0 = -83",
+      "IN_COLUMN",
+      "High Load",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7"
+    ]
+  },
+  {
+    "id": "7ee7c657-27c4-4500-aec8-9acdc39087b2",
+    "question": "Can you provide an example of Doppler shift at 30 GHz in the table?",
+    "target": "7974e068-66c1-4979-8b81-5451c9c22a69",
+    "original_control": [
+      "d15dc146-c993-46fd-b267-0565c4f94430",
+      "d2a26d88-7f9d-4848-b095-4bb34d5e89c5",
+      "595f4b61-5ba0-46ec-bc35-6396d0d0a986",
+      "7974e068-66c1-4979-8b81-5451c9c22a69",
+      "ad8a4d63-99b9-463d-9840-2858d2c572c0"
+    ],
+    "original_graph": [
+      "d15dc146-c993-46fd-b267-0565c4f94430",
+      "f5af4a46-1ae4-4887-bfa9-fa9abeb9d76e",
+      "7974e068-66c1-4979-8b81-5451c9c22a69",
+      "ad8a4d63-99b9-463d-9840-2858d2c572c0",
+      "d2a26d88-7f9d-4848-b095-4bb34d5e89c5"
+    ],
+    "replay_graph": [
+      "d15dc146-c993-46fd-b267-0565c4f94430",
+      "f5af4a46-1ae4-4887-bfa9-fa9abeb9d76e",
+      "7974e068-66c1-4979-8b81-5451c9c22a69",
+      "ad8a4d63-99b9-463d-9840-2858d2c572c0",
+      "d2a26d88-7f9d-4848-b095-4bb34d5e89c5"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 5.3.2.3-4",
+      "HAS_ROW",
+      "Doppler shift (Hz)",
+      "HAS_CELL",
+      "4434",
+      "IN_COLUMN",
+      "30 GHz",
+      "7974e068-66c1-4979-8b81-5451c9c22a69"
+    ]
+  },
+  {
+    "id": "4e3f6a0f-cd85-4a26-a470-f0b458baa989",
+    "question": "What is the mean throughput for Case 5 with a 35˚ HPBW directional antenna at aerial UE?",
+    "target": "90142145-6a7a-4526-aea1-e7b825873b7a",
+    "original_control": [
+      "03adda71-bb82-4f9c-a1cf-e405b596a175",
+      "f1b717fa-88cc-48b2-a2d8-090da33083ae",
+      "9cd7e7db-ea5d-4923-83ec-f2bfa3b21aa1",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01",
+      "90142145-6a7a-4526-aea1-e7b825873b7a"
+    ],
+    "original_graph": [
+      "03adda71-bb82-4f9c-a1cf-e405b596a175",
+      "f1b717fa-88cc-48b2-a2d8-090da33083ae",
+      "90142145-6a7a-4526-aea1-e7b825873b7a",
+      "9cd7e7db-ea5d-4923-83ec-f2bfa3b21aa1",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01"
+    ],
+    "replay_graph": [
+      "03adda71-bb82-4f9c-a1cf-e405b596a175",
+      "f1b717fa-88cc-48b2-a2d8-090da33083ae",
+      "90142145-6a7a-4526-aea1-e7b825873b7a",
+      "9cd7e7db-ea5d-4923-83ec-f2bfa3b21aa1",
+      "aba3d703-e478-4ee9-9a99-285a66ae4c01"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table E.2-2",
+      "HAS_ROW",
+      "Aerial UE antenna",
+      "HAS_CELL",
+      "Directional DoT",
+      "IN_COLUMN",
+      "3.6 / Case 5",
+      "90142145-6a7a-4526-aea1-e7b825873b7a"
+    ]
+  },
+  {
+    "id": "3d216de2-69de-4242-a94c-1ebb72df24aa",
+    "question": "What is the 5% user throughput gain for Case 3 with a RU of 15.8%?",
+    "target": "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+    "original_control": [
+      "b5708805-d470-4748-85a4-3b4462733579",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97",
+      "d7757e2b-d46d-4b0b-b497-40d9746c8d75",
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "7b85f470-91c8-4e91-ae11-13f383cb0353"
+    ],
+    "original_graph": [
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "d7757e2b-d46d-4b0b-b497-40d9746c8d75",
+      "7b85f470-91c8-4e91-ae11-13f383cb0353",
+      "b5708805-d470-4748-85a4-3b4462733579",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97"
+    ],
+    "replay_graph": [
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "d7757e2b-d46d-4b0b-b497-40d9746c8d75",
+      "7b85f470-91c8-4e91-ae11-13f383cb0353",
+      "b5708805-d470-4748-85a4-3b4462733579",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table D.2.2-7",
+      "HAS_ROW",
+      "5% user throughput gain [%]",
+      "HAS_CELL",
+      "0.00",
+      "IN_COLUMN",
+      "Offered Traffic Per Cell [Mbps] / Case 3",
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286"
+    ]
+  },
+  {
+    "id": "c4bbbe79-562a-4cdf-ac33-91b03aec38d9",
+    "question": "What are the Per-Cluster Parameters for XPR in [dB]?",
+    "target": "56e9957b-a188-41cb-a953-5cc1dfe86428",
+    "original_control": [
+      "18f4abe4-5442-4702-a7b4-5f771ac5f740",
+      "7077f211-4b2a-47f5-9a54-0be954955aea",
+      "47b57626-3c93-41d1-b407-ffa9517af483",
+      "ff546ede-0922-4748-a5b2-4bcd5c9cf90c",
+      "56e9957b-a188-41cb-a953-5cc1dfe86428"
+    ],
+    "original_graph": [
+      "18f4abe4-5442-4702-a7b4-5f771ac5f740",
+      "7077f211-4b2a-47f5-9a54-0be954955aea",
+      "56e9957b-a188-41cb-a953-5cc1dfe86428",
+      "47b57626-3c93-41d1-b407-ffa9517af483",
+      "ff546ede-0922-4748-a5b2-4bcd5c9cf90c"
+    ],
+    "replay_graph": [
+      "18f4abe4-5442-4702-a7b4-5f771ac5f740",
+      "7077f211-4b2a-47f5-9a54-0be954955aea",
+      "56e9957b-a188-41cb-a953-5cc1dfe86428",
+      "47b57626-3c93-41d1-b407-ffa9517af483",
+      "ff546ede-0922-4748-a5b2-4bcd5c9cf90c"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 6.9.1-4",
+      "HAS_ROW",
+      "Per-Cluster Parameters",
+      "HAS_CELL",
+      "Per-Cluster Parameters",
+      "IN_COLUMN",
+      "Cluster PAS",
+      "56e9957b-a188-41cb-a953-5cc1dfe86428"
+    ]
+  },
+  {
+    "id": "7716c2a7-01e2-4518-893b-86330b7c3add",
+    "question": "What is the 5% user throughput in Mbps for Case 3 with an offered traffic per cell of 4.15 Mbps?",
+    "target": "b9c7132c-4b05-4aad-839c-76d07c964237",
+    "original_control": [
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "9f6a2ded-6964-4bc3-8a1b-9e8b8cdc74eb",
+      "b5708805-d470-4748-85a4-3b4462733579",
+      "9ecba038-f645-4eb5-831d-6bcbe493b1e2",
+      "b9c7132c-4b05-4aad-839c-76d07c964237"
+    ],
+    "original_graph": [
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "9f6a2ded-6964-4bc3-8a1b-9e8b8cdc74eb",
+      "b9c7132c-4b05-4aad-839c-76d07c964237",
+      "9ecba038-f645-4eb5-831d-6bcbe493b1e2",
+      "b5708805-d470-4748-85a4-3b4462733579"
+    ],
+    "replay_graph": [
+      "3b3aa29d-e4d9-4b57-b38b-f30fc082d286",
+      "9f6a2ded-6964-4bc3-8a1b-9e8b8cdc74eb",
+      "b9c7132c-4b05-4aad-839c-76d07c964237",
+      "9ecba038-f645-4eb5-831d-6bcbe493b1e2",
+      "b5708805-d470-4748-85a4-3b4462733579"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table D.2.2-1",
+      "HAS_ROW",
+      "5% user throughput [Mbps]",
+      "HAS_CELL",
+      "18.33",
+      "IN_COLUMN",
+      "1.97 / Case 3",
+      "b9c7132c-4b05-4aad-839c-76d07c964237"
+    ]
+  },
+  {
+    "id": "05c16a93-0558-4dfd-8dfc-a6002c3fb8d1",
+    "question": "What is the terrestrial UE throughput for Case 5 with alpha = 0.8 and P0 = -89 in the high load scenario?",
+    "target": "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+    "original_control": [
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7"
+    ],
+    "original_graph": [
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692"
+    ],
+    "replay_graph": [
+      "dd2d0cb2-0f5f-4f9e-b0ea-908d4fd29edb",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7",
+      "f397a064-05e8-4fd8-a6bb-ae91cbf669b0",
+      "a040d7d3-9bc8-441a-ba45-0221a702ef44",
+      "d6178ee0-6ab5-4bba-b036-f5cb9d0ac692"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table F.1.2-4",
+      "HAS_ROW",
+      "Case 5",
+      "HAS_CELL",
+      "alpha = 0.8 P0 = -83",
+      "IN_COLUMN",
+      "High Load",
+      "aafc64df-38b5-42a3-88c9-67364aaae3f7"
+    ]
+  },
+  {
+    "id": "69dd8946-16f0-4e36-a69e-bced8da02b5c",
+    "question": "Which Case has a 50 percentile IoT value of 8.29 dB in the Uplink aerial IoT results for UMi-AV from Source 3?",
+    "target": "3b52e769-a39f-4e4c-8651-41bfedf54514",
+    "original_control": [
+      "ead5ed5d-bb11-4a16-8c96-99ece4bb5225",
+      "60349985-dc4f-4393-aacd-ec7e18b40d4d",
+      "0548b491-9af6-48e9-804c-6c5db0d09402",
+      "02870421-985c-4d80-a134-0f0ff59477f1",
+      "3b52e769-a39f-4e4c-8651-41bfedf54514"
+    ],
+    "original_graph": [
+      "02870421-985c-4d80-a134-0f0ff59477f1",
+      "0548b491-9af6-48e9-804c-6c5db0d09402",
+      "3b52e769-a39f-4e4c-8651-41bfedf54514",
+      "ead5ed5d-bb11-4a16-8c96-99ece4bb5225",
+      "60349985-dc4f-4393-aacd-ec7e18b40d4d"
+    ],
+    "replay_graph": [
+      "02870421-985c-4d80-a134-0f0ff59477f1",
+      "0548b491-9af6-48e9-804c-6c5db0d09402",
+      "3b52e769-a39f-4e4c-8651-41bfedf54514",
+      "ead5ed5d-bb11-4a16-8c96-99ece4bb5225",
+      "60349985-dc4f-4393-aacd-ec7e18b40d4d"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table D.3.2-5",
+      "HAS_ROW",
+      "50 percentile IoT [dB]",
+      "HAS_CELL",
+      "3.82",
+      "IN_COLUMN",
+      "Case 3",
+      "3b52e769-a39f-4e4c-8651-41bfedf54514"
+    ]
+  },
+  {
+    "id": "08e63625-2679-4309-be1d-4f8f153927b3",
+    "question": "How much is the maximum one-way propagation delay in the Cellular deployment?",
+    "target": "5c39480a-1fb4-483c-9d98-c885bd79a76e",
+    "original_control": [
+      "7839fdf1-ad3c-43f2-ae3a-5e293053c73b",
+      "46645555-b58f-455e-a024-63951e9f0c6f",
+      "d0cb3395-6450-44ce-9624-0dca8f2da2fc",
+      "5c39480a-1fb4-483c-9d98-c885bd79a76e",
+      "c0b4083f-6c2a-4e97-9c68-9836495effcf"
+    ],
+    "original_graph": [
+      "5c39480a-1fb4-483c-9d98-c885bd79a76e",
+      "7839fdf1-ad3c-43f2-ae3a-5e293053c73b",
+      "46645555-b58f-455e-a024-63951e9f0c6f",
+      "d0cb3395-6450-44ce-9624-0dca8f2da2fc",
+      "c0b4083f-6c2a-4e97-9c68-9836495effcf"
+    ],
+    "replay_graph": [
+      "5c39480a-1fb4-483c-9d98-c885bd79a76e",
+      "7839fdf1-ad3c-43f2-ae3a-5e293053c73b",
+      "46645555-b58f-455e-a024-63951e9f0c6f",
+      "d0cb3395-6450-44ce-9624-0dca8f2da2fc",
+      "c0b4083f-6c2a-4e97-9c68-9836495effcf"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 5.3.5-1",
+      "HAS_ROW",
+      "Max One way Propagation delay (ms)",
+      "HAS_CELL",
+      "Bentpipe: 272.37 ms gNB on board: 135.28 ms",
+      "IN_COLUMN",
+      "Deployment-D1",
+      "5c39480a-1fb4-483c-9d98-c885bd79a76e"
+    ]
+  },
+  {
+    "id": "d821875e-f244-4e5f-8903-87f7f7ba96a0",
+    "question": "What is the cross-correlation value between delay spread (DS) and shadow fading (SF) at a 90° angle for the Rural LOS scenario at Ka band?",
+    "target": "f64dd159-0359-4c40-b50e-03ce9d18e8a6",
+    "original_control": [
+      "ce6bf83b-10fa-4dd7-b4e6-85430129b7e6",
+      "9c7a56e5-f624-450b-abce-01cdea584c18",
+      "0395206c-d77c-4e38-95a9-c44516ae0ca8",
+      "f64dd159-0359-4c40-b50e-03ce9d18e8a6",
+      "13cc2912-0381-477a-acda-c69c9ab7d272"
+    ],
+    "original_graph": [
+      "0395206c-d77c-4e38-95a9-c44516ae0ca8",
+      "ce6bf83b-10fa-4dd7-b4e6-85430129b7e6",
+      "f64dd159-0359-4c40-b50e-03ce9d18e8a6",
+      "9c7a56e5-f624-450b-abce-01cdea584c18",
+      "13cc2912-0381-477a-acda-c69c9ab7d272"
+    ],
+    "replay_graph": [
+      "0395206c-d77c-4e38-95a9-c44516ae0ca8",
+      "ce6bf83b-10fa-4dd7-b4e6-85430129b7e6",
+      "f64dd159-0359-4c40-b50e-03ce9d18e8a6",
+      "9c7a56e5-f624-450b-abce-01cdea584c18",
+      "13cc2912-0381-477a-acda-c69c9ab7d272"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 6.7.2-7B",
+      "HAS_ROW",
+      "Shadow fading (SF) [dB]",
+      "HAS_CELL",
+      "Table 6.6.2-3",
+      "IN_COLUMN",
+      "Rural LOS",
+      "f64dd159-0359-4c40-b50e-03ce9d18e8a6"
+    ]
+  },
+  {
+    "id": "a911e5eb-523a-47de-bb7f-a5a46ab5329f",
+    "question": "What are the angles specified for the self-blocking region parameters in the table?",
+    "target": "e615716e-2d80-49dd-a831-a8fabe98b2be",
+    "original_control": [
+      "57a4d8ad-d44c-49f3-962e-4ae95fa80841",
+      "1bb00bf4-afea-4927-803f-2008fa6e7bd9",
+      "e811ac90-a91e-407a-a5cb-e244557afdf8",
+      "1d16bffe-257b-4ce8-8a34-3509b1c34ece",
+      "e615716e-2d80-49dd-a831-a8fabe98b2be"
+    ],
+    "original_graph": [
+      "57a4d8ad-d44c-49f3-962e-4ae95fa80841",
+      "e615716e-2d80-49dd-a831-a8fabe98b2be",
+      "1bb00bf4-afea-4927-803f-2008fa6e7bd9",
+      "e811ac90-a91e-407a-a5cb-e244557afdf8",
+      "1d16bffe-257b-4ce8-8a34-3509b1c34ece"
+    ],
+    "replay_graph": [
+      "57a4d8ad-d44c-49f3-962e-4ae95fa80841",
+      "e615716e-2d80-49dd-a831-a8fabe98b2be",
+      "1bb00bf4-afea-4927-803f-2008fa6e7bd9",
+      "e811ac90-a91e-407a-a5cb-e244557afdf8",
+      "1d16bffe-257b-4ce8-8a34-3509b1c34ece"
+    ],
+    "same_order": true,
+    "route": [
+      "57a4d8ad-d44c-49f3-962e-4ae95fa80841",
+      "REFERENCES_TABLE",
+      "Table 7.6.4.1-1",
+      "CONTAINS_TABLE",
+      "e615716e-2d80-49dd-a831-a8fabe98b2be"
+    ]
+  },
+  {
+    "id": "a012e3e4-3ca5-4e70-952d-7d6abb59d996",
+    "question": "What are the desired azimuth spread angles for UMa-AV LOS scenario?",
+    "target": "07b512f9-3ea8-49f3-887a-65d68bc33b54",
+    "original_control": [
+      "b2acb5a9-bec4-44ea-bce4-e6c60b355ec9",
+      "d3d8800f-8526-4c01-999d-7bf9bdcc3587",
+      "78ca9873-b058-478b-af5e-752a9db530a1",
+      "07b512f9-3ea8-49f3-887a-65d68bc33b54",
+      "d42143ab-a45f-43a9-a648-047b4edafccb"
+    ],
+    "original_graph": [
+      "07b512f9-3ea8-49f3-887a-65d68bc33b54",
+      "b2acb5a9-bec4-44ea-bce4-e6c60b355ec9",
+      "d3d8800f-8526-4c01-999d-7bf9bdcc3587",
+      "1e3d4a52-4f52-4d80-92be-34694cbf0800",
+      "78ca9873-b058-478b-af5e-752a9db530a1"
+    ],
+    "replay_graph": [
+      "07b512f9-3ea8-49f3-887a-65d68bc33b54",
+      "b2acb5a9-bec4-44ea-bce4-e6c60b355ec9",
+      "d3d8800f-8526-4c01-999d-7bf9bdcc3587",
+      "1e3d4a52-4f52-4d80-92be-34694cbf0800",
+      "78ca9873-b058-478b-af5e-752a9db530a1"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table B.1.1-2",
+      "HAS_ROW",
+      "UMa-AV LOS",
+      "HAS_CELL",
+      "20 dB",
+      "IN_COLUMN",
+      "Desired K",
+      "07b512f9-3ea8-49f3-887a-65d68bc33b54"
+    ]
+  },
+  {
+    "id": "6b6debca-de9a-4894-949a-7b165c89a147",
+    "question": "In which scenario do we see the highest LOS probability at an elevation of 60°?",
+    "target": "c991e744-8896-4559-9365-070c2e793b3a",
+    "original_control": [
+      "c145dce6-40cb-4be7-b4d9-87a43369b2ed",
+      "76df8ef3-0cc0-4fff-859a-1f81e5b2104e",
+      "9a2c5751-8c90-40e3-8a18-8033afc34e06",
+      "227b977b-0222-44e7-adc8-c25b882bf9ef",
+      "549da5c4-1ad8-4937-89aa-63df61c3f011"
+    ],
+    "original_graph": [
+      "c991e744-8896-4559-9365-070c2e793b3a",
+      "c145dce6-40cb-4be7-b4d9-87a43369b2ed",
+      "76df8ef3-0cc0-4fff-859a-1f81e5b2104e",
+      "9a2c5751-8c90-40e3-8a18-8033afc34e06",
+      "227b977b-0222-44e7-adc8-c25b882bf9ef"
+    ],
+    "replay_graph": [
+      "c991e744-8896-4559-9365-070c2e793b3a",
+      "c145dce6-40cb-4be7-b4d9-87a43369b2ed",
+      "76df8ef3-0cc0-4fff-859a-1f81e5b2104e",
+      "9a2c5751-8c90-40e3-8a18-8033afc34e06",
+      "227b977b-0222-44e7-adc8-c25b882bf9ef"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 6.6.1-1",
+      "HAS_ROW",
+      "60°",
+      "HAS_CELL",
+      "80.5%",
+      "IN_COLUMN",
+      "Urban scenario",
+      "c991e744-8896-4559-9365-070c2e793b3a"
+    ]
+  },
+  {
+    "id": "2edb4a87-5eed-4df6-be2c-4af5db7eb73b",
+    "question": "What is the layout type for the RMa scenario?",
+    "target": "9582d012-fe45-40f3-a194-5cbb8bab904d",
+    "original_control": [
+      "963ac6e7-4a9f-41f2-8a45-538a434d688a",
+      "cc77657a-b2a3-4243-b851-9fb1a96f367e",
+      "94f3cc20-7414-434f-bed5-903fd078260a",
+      "295a4b94-fed5-486d-b275-99d0c8cfd71a",
+      "9a2c5751-8c90-40e3-8a18-8033afc34e06"
+    ],
+    "original_graph": [
+      "cc77657a-b2a3-4243-b851-9fb1a96f367e",
+      "963ac6e7-4a9f-41f2-8a45-538a434d688a",
+      "9582d012-fe45-40f3-a194-5cbb8bab904d",
+      "94f3cc20-7414-434f-bed5-903fd078260a",
+      "295a4b94-fed5-486d-b275-99d0c8cfd71a"
+    ],
+    "replay_graph": [
+      "cc77657a-b2a3-4243-b851-9fb1a96f367e",
+      "963ac6e7-4a9f-41f2-8a45-538a434d688a",
+      "9582d012-fe45-40f3-a194-5cbb8bab904d",
+      "94f3cc20-7414-434f-bed5-903fd078260a",
+      "295a4b94-fed5-486d-b275-99d0c8cfd71a"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.901 Table 7.2-3",
+      "HAS_ROW",
+      "Layout",
+      "HAS_CELL",
+      "Hexagonal grid, 19 Macro sites, 3sectors per site, ISD = 1732m or 5000m",
+      "IN_COLUMN",
+      "RMa",
+      "9582d012-fe45-40f3-a194-5cbb8bab904d"
+    ]
+  },
+  {
+    "id": "7eaefc57-18d1-422d-98be-f46a3fe2c4ec",
+    "question": "What is the mean throughput for Case 5 with 95.4% RU for UMa-AV?",
+    "target": "a60a62c2-a668-4d99-be94-7145e2784c36",
+    "original_control": [
+      "bd714d68-82bb-483c-b063-d64bddbb7db2",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97",
+      "c0fce889-b208-4718-bd04-2b368766af49",
+      "a60a62c2-a668-4d99-be94-7145e2784c36",
+      "563a2765-ed2a-4e03-9088-28d4ad15c986"
+    ],
+    "original_graph": [
+      "bd714d68-82bb-483c-b063-d64bddbb7db2",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97",
+      "a60a62c2-a668-4d99-be94-7145e2784c36",
+      "c0fce889-b208-4718-bd04-2b368766af49",
+      "563a2765-ed2a-4e03-9088-28d4ad15c986"
+    ],
+    "replay_graph": [
+      "bd714d68-82bb-483c-b063-d64bddbb7db2",
+      "2e35b92f-6049-4726-97c3-cc6ba64b7b97",
+      "a60a62c2-a668-4d99-be94-7145e2784c36",
+      "c0fce889-b208-4718-bd04-2b368766af49",
+      "563a2765-ed2a-4e03-9088-28d4ad15c986"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 36.777 Table D.1.1-6",
+      "HAS_ROW",
+      "RU [%]",
+      "HAS_CELL",
+      "75.13",
+      "IN_COLUMN",
+      "Case 5",
+      "a60a62c2-a668-4d99-be94-7145e2784c36"
+    ]
+  },
+  {
+    "id": "0d9a4a25-a38a-4515-b63b-afb4b6e2501a",
+    "question": "How many rays per cluster are there in the Urban NLOS scenario at Ka band?",
+    "target": "3ccbc3f3-9241-4ff7-a52b-ef296dc3a297",
+    "original_control": [
+      "3cd4e9d1-080e-459a-849c-46f056ddb126",
+      "1b283968-97f5-4a7b-8813-7b046257b749",
+      "0bd75468-1998-4e65-95ea-0878178440cb",
+      "196eaa18-d274-4130-bca4-6995d3ade876",
+      "3ccbc3f3-9241-4ff7-a52b-ef296dc3a297"
+    ],
+    "original_graph": [
+      "3cd4e9d1-080e-459a-849c-46f056ddb126",
+      "1b283968-97f5-4a7b-8813-7b046257b749",
+      "3ccbc3f3-9241-4ff7-a52b-ef296dc3a297",
+      "0bd75468-1998-4e65-95ea-0878178440cb",
+      "196eaa18-d274-4130-bca4-6995d3ade876"
+    ],
+    "replay_graph": [
+      "3cd4e9d1-080e-459a-849c-46f056ddb126",
+      "1b283968-97f5-4a7b-8813-7b046257b749",
+      "3ccbc3f3-9241-4ff7-a52b-ef296dc3a297",
+      "0bd75468-1998-4e65-95ea-0878178440cb",
+      "196eaa18-d274-4130-bca4-6995d3ade876"
+    ],
+    "same_order": true,
+    "route": [
+      "3GPP 38.811 Table 6.7.2-4B",
+      "HAS_ROW",
+      "Number of rays per cluster",
+      "HAS_CELL",
+      "20",
+      "IN_COLUMN",
+      "Urban NLOS",
+      "3ccbc3f3-9241-4ff7-a52b-ef296dc3a297"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "be2bf071f54f02b6a2366d0ec2d025498a2203dd45a36ff18da314662d9e6f70",
+  "options": {
+    "temperature": 0,
+    "maxOutputTokens": 85,
+    "seed": 42
+  },
+  "files": {
+    "execute_cells.py": "9c84628c988e86f499d40019805c2448250e30ad353aa44a49ad2d8dff28daf8",
+    "extract.py": "59ce51f309d192d7730e72a815180c8a0ee9bbde74cf4e8c8b0951f278c24b2b",
+    "rerank.py": "c3e8de59414804c8399f0b196d4e0b791c9cf7b64d7a7cc68f3f9517f8f135a1",
+    "fusion.py": "c253f8b3740017dcbd40d81d0ccaef3f29c9d775e635ff37e1bd01843bd04566",
+    "reader_prompt.py": "1b9c87000cee9077c1acd634474246678bf4fd182c4b431f6171d34f7d7db587",
+    "packing.py": "03bf1f434b18db6c45c60fa26cc5ea9885aee5aaf72cbbf005b44e40f8d7cdc0",
+    "gemini.py": "a72bc2ea28fa03b5da88093cad23823415c3ae652af28aa47bfb9c13f559bb1f",
+    "engine.py": "6fededa2eff1bcca6f39d6f9fc34a797cb5e0857d6004006022bede39201dee3",
+    "corpus.py": "26f8928947cba1f14509f652e53954bab89e4a1774213f90008a537225f6b8f0",
+    "graph_engine.py": "f6a9d7085d7c0806c4bfad6d429291d4a6f3983ac31cd86f86b3be75910c9314",
+    "retrieval.py": "a58da84bea0b006e6294168dbc664ad7ee41b0299daa504817bc77b743791b55",
+    "data/manifest.json": "b476024460f6fcc9a064b9934061653cc44ca9b3128cf70c2e1cbb573ec68fa7"
+  }
+}

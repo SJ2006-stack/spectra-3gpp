@@ -1,0 +1,106 @@
+{
+  "upstream": "https://github.com/jorses/tabular-qa-amb",
+  "commit": "c3fac5286094af74f0b561242922f99c0407adfe",
+  "shuffle_seed": 20261215,
+  "inputs": {
+    "LICENSE": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/LICENSE",
+      "sha256": "b5c50dfc0e5ed3aeb8bf6ef13668f634be766079008ff9389a2a51005c6c0f60"
+    },
+    "qa/amb_expanded.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/qa/amb_expanded.csv",
+      "sha256": "ad7409a6736f2d8f76fdda1efa1adac8e0f0e20a6864d69d9a44042080b58c37"
+    },
+    "qa/nonamb_expanded.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/qa/nonamb_expanded.csv",
+      "sha256": "23cfce1caef97381937c8d8588f5f2a0ea785f17175242ad6f3c0ce6b074d8e4"
+    },
+    "src/data/001_Forbes/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/001_Forbes/sample_amb.csv",
+      "sha256": "9a845c0e7fe403ca33e91c1d82fd98bff2fb64ddd052f9fd7c429300e28d76fe"
+    },
+    "src/data/002_Titanic/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/002_Titanic/sample_amb.csv",
+      "sha256": "e4446b87255a01d854e8f7ad1f75131a988df68041aaeec8e0f3887b6d2bd071"
+    },
+    "src/data/003_Love/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/003_Love/sample_amb.csv",
+      "sha256": "f79dfe063dde91da8dfa3582a3f13345dcb110c46e0af5696a438f098fa2c480"
+    },
+    "src/data/004_Taxi/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/004_Taxi/sample_amb.csv",
+      "sha256": "cf4b018e1561fc58580a64eae65f5dcd78df0dcf04cd1402036cbc17b48653a9"
+    },
+    "src/data/005_NYC/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/005_NYC/sample_amb.csv",
+      "sha256": "37ee3416c1c2173daea73306749a33e6f16a33ceeffd1cd10f35316ca6831296"
+    },
+    "src/data/006_London/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/006_London/sample_amb.csv",
+      "sha256": "dc8ed8525a090987f591fe42d1533e983c3e2404d898b60800d27649147db0d6"
+    },
+    "src/data/007_Fifa/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/007_Fifa/sample_amb.csv",
+      "sha256": "ff672e10fe38fe54b3661b6c3ce6ac839d73f7880eac132840093e69b5c25769"
+    },
+    "src/data/008_Tornados/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/008_Tornados/sample_amb.csv",
+      "sha256": "b735c59925e0da957d7c2deb674435bcbf7be444d82d1c664619b627b657c07f"
+    },
+    "src/data/009_Central/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/009_Central/sample_amb.csv",
+      "sha256": "a96ad0b84fe023a4be496c26015d5f4c666fa107024592a91535ce0ad6264045"
+    },
+    "src/data/010_ECommerce/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/010_ECommerce/sample_amb.csv",
+      "sha256": "a5046e75cdefd28abf265827a47835f7a17257e5619ed919fb2b51ca175003bb"
+    },
+    "src/data/011_SF/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/011_SF/sample_amb.csv",
+      "sha256": "3f884220a3db15bf5fcb12fb4a7741b841dbd4e53fe018ba7b0d0724917d2d80"
+    },
+    "src/data/012_Heart/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/012_Heart/sample_amb.csv",
+      "sha256": "caac134f5993fef7f9a565605bc8e6f923dfe526c395b0c84e0b8ef4c2aa2732"
+    },
+    "src/data/013_Roller/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/013_Roller/sample_amb.csv",
+      "sha256": "094cf3209d6b1d52e867cb3314201532496353222ce157041a632cfdbf02750d"
+    },
+    "src/data/014_Airbnb/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/014_Airbnb/sample_amb.csv",
+      "sha256": "7fa1ce09196628391d9df1d2c811768fa4bb922ae8e8e0f3fbc673fde4c4e7cc"
+    },
+    "src/data/015_Food/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/015_Food/sample_amb.csv",
+      "sha256": "b808f82317658af954726c1db0677c6216b95bb39e300bf5618f7ac60066be92"
+    },
+    "src/data/016_Holiday/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/016_Holiday/sample_amb.csv",
+      "sha256": "f9bd625ae623d65299a478bbdfc29ad30d720bd27c3003d2e4d8fe020df27522"
+    },
+    "src/data/077_Gestational/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/077_Gestational/sample_amb.csv",
+      "sha256": "2bcfeecfaafbb2449a8dbe71b1ae8c55ea9f48809392e8691fb2c9ab78573150"
+    },
+    "src/data/078_Fires/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/078_Fires/sample_amb.csv",
+      "sha256": "d01d5752f27c018138a0b5bc09d473fb67805b139b8b409d7011d7eb4f9ee89f"
+    },
+    "src/data/079_Coffee/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/079_Coffee/sample_amb.csv",
+      "sha256": "d37ee8c73faab1bf00dc3167c39c2b5b540557c612b2174d3a5c413e255a351d"
+    },
+    "src/data/080_Books/sample_amb.csv": {
+      "url": "https://github.com/jorses/tabular-qa-amb/blob/c3fac5286094af74f0b561242922f99c0407adfe/src/data/080_Books/sample_amb.csv",
+      "sha256": "7e4822fe40ab671d9d55f85b6b11bb036ba7730336f14808eea0fee6855f43bc"
+    }
+  },
+  "outputs_sha256": {
+    "questions.jsonl": "dd823479761905e75c514aba85360945a51853e30ebfe40361b9f09f15dc0444",
+    "tables.json": "49d94762d7765a1831208853cd5dc09654596d426ba2b81d52911de54467e3ff",
+    "labels.json": "ab15b51204f2f9d5cceed0d9bd62a084d5c1a521dde1dd67cbc700f1cff1b416",
+    "source_rows.json": "272f292fd3f06946d9d5aa07387ba9056e77d892236ecbec0109f411b7306810",
+    "LICENSE.upstream": "b5c50dfc0e5ed3aeb8bf6ef13668f634be766079008ff9389a2a51005c6c0f60"
+  }
+}

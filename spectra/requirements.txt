@@ -1,0 +1,7 @@
+-r requirements-retrieval.txt
+duckdb==2.0.1
+selfgraph==0.3.0
+fastapi==0.168.1
+uvicorn==0.57.0
+httpx==0.29.0
+pytest==9.2.0

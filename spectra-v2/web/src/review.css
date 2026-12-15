@@ -1,0 +1,61 @@
+.rv { font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
+.rv p, .rv figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+.rv button, .rv textarea { color: var(--ink); background: white; border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; }
+.rv button, .rv-line, .rv-actions, .rv-path { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rv button { font-weight: 590; font-size: 13px; }
+.rv button:hover { border-color: var(--blue); color: var(--blue); }
+.rv button[aria-pressed=true] { background: var(--blue-light); border-color: var(--blue); color: var(--blue-ink); }
+.rv-line { justify-content: space-between; }
+.rv-grid { display: grid; grid-template-columns: minmax(220px, 29%) minmax(0, 1fr); gap: 18px; margin-top: 18px; align-items: start; }
+.rv-list { display: grid; gap: 8px; }
+.rv-list button { display: grid; text-align: left; padding: 15px; gap: 4px; }
+.rv-list strong { font-size: 15px; }
+.rv-list span { font-size: 12px; color: var(--muted); font-weight: 480; }
+.rv-list .rv-line { margin-top: 8px; }
+.rv b { font-size: 12px; padding: 3px 9px; border-radius: 6px; color: #805008; background: #fff2d2; }
+.rv b[data-status=conflict], .rv [role=alert] { background: #ffebe8; color: #a12e22; }
+.rv b[data-status=match] { color: var(--teal); background: var(--teal-light); }
+.rv article { padding: clamp(15px, 2vw, 28px); border-radius: 12px; background: white; box-shadow: var(--shadow); border: 1px solid var(--border); }
+.rv h2 { font-size: 22px; letter-spacing: -.035em; }
+.rv h3, .rv label { font-size: 13px; font-weight: 650; }
+.rv-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; margin: 20px 0; border-radius: 9px; overflow: hidden; }
+.rv-pair div { color: var(--muted); background: var(--canvas); padding: 14px; font-size: 12px; }
+.rv-pair strong { display: block; margin-top: 5px; color: var(--ink); font: 550 16px/1.5 var(--mono); }
+.rv-path { font: 12px/1.7 var(--mono); color: var(--blue-ink); margin-top: 5px; }
+.rv figure { margin: 18px 0; padding: 4px 16px; border-left: 3px solid var(--teal); }
+.rv blockquote { margin: 0; white-space: pre-wrap; }
+.rv textarea { display: block; width: 100%; resize: vertical; font-size: 14px; font-weight: 400; margin: 6px 0 15px; }
+@media (max-width: 900px) {
+  .rv-grid { grid-template-columns: minmax(0, 1fr); }
+  .rv-list { max-height: 230px; overflow: auto; padding: 5px; }
+}
+@media (max-width: 530px) {
+  .rv-pair { grid-template-columns: 1fr; }
+}
+.rv input { width: 100%; display: block; margin-top: 5px; border-radius: 6px; border: 1px solid var(--border); padding: 6px 9px; font: 550 16px/1.5 var(--mono); color: var(--ink); }
+.rv button:disabled { opacity: .55; }
+
+.rv-report { display: none; }
+
+@media print {
+  body:has(.rv-report) { color: #172333; background: white; }
+  .shell:has(.rv-report), .shell:has(.rv-report) > .workspace { display: block; min-height: 0; }
+  .shell:has(.rv-report) > :not(.workspace),
+  .workspace:has(.rv-report) > :not(.main-content),
+  .main-content:has(.rv-report) > :not(.rv-report) { display: none !important; }
+  .main-content:has(.rv-report) { max-width: none; padding: 0; margin: 0; }
+  .rv-report { display: block; font: 10pt/1.45 system-ui, sans-serif; overflow-wrap: anywhere; }
+  .rv-report header { border-bottom: 2px solid #294761; padding-bottom: 4mm; }
+  .rv-report h1 { margin: 1mm 0 2mm; font-size: 23pt; line-height: 1.1; }
+  .rv-report h2 { font-size: 13pt; margin: 0 0 1mm; }
+  .rv-report h3 { font-size: 10pt; margin: 2mm 0 0; }
+  .rv-report h2, .rv-report h3 { break-after: avoid; }
+  .rv-report p { margin: 1mm 0 0; }
+  .rv-report-brand { color: #294761; font-weight: 700; }
+  .rv-report-item { border-bottom: 1px solid #a3adb9; padding: 4mm 0; break-inside: avoid; }
+  .rv-report dl { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm 5mm; margin: 2mm 0; }
+  .rv-report dt { color: #40536a; font-size: 9pt; }
+  .rv-report dd { margin: 0; font-weight: 600; }
+  .rv-report blockquote { margin: 1mm 0; padding-left: 3mm; border-left: 1px solid #a3adb9; font-size: 9pt; }
+  .rv-report blockquote, .rv-report-notes { white-space: pre-wrap; }
+}

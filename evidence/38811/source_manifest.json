@@ -1,0 +1,45 @@
+{
+  "spec": "38.811",
+  "releases": [
+    {
+      "version": "15.3.0",
+      "document_date": "2020-07",
+      "portal_archive_date": "2020-07-22",
+      "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip",
+      "sha256": "d65cf853646ab96891776b20a93587191f64666a7f65c19fa6f0e8f009515f9f",
+      "member": "38811-f30.doc",
+      "member_sha256": "aa767198bab4ba56ed5ed6f9291a344969cb84438666f00913e2fade8974cf99"
+    },
+    {
+      "version": "15.4.0",
+      "document_date": "2020-09",
+      "portal_archive_date": "2020-10-08",
+      "url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f40.zip",
+      "sha256": "fff99141ab5f93fcfbca8321de8c4eb48b98347d01c5be53baf5c782308f37b3",
+      "member": "38811-f40.doc",
+      "member_sha256": "88fa9b28cc982a93affc40ec207bf17cfc25a83113c64ac2e3681532880620d6"
+    }
+  ],
+  "change_requests": [
+    {
+      "cr": "0007",
+      "tdoc": "RP-201919",
+      "meeting": "RAN#89-e",
+      "document_date": "2020-09",
+      "url": "https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_89e/Docs/RP-201919.zip",
+      "sha256": "d3e028bdeb47da424f9aabdfaa693aff08ac9ee05abdc01055efc01ce83a27f6",
+      "member": "RP-201919_38811_CR0007_(Rel-15).doc",
+      "member_sha256": "7cda9043644ed62bae24f74b93468dd24deda61ff49c2b682110317f61ee7ffc"
+    },
+    {
+      "cr": "0008",
+      "tdoc": "RP-201957",
+      "meeting": "RAN#89-e",
+      "document_date": "2020-09",
+      "url": "https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_89e/Docs/RP-201957.zip",
+      "sha256": "0f354595eedb85f2a641b8a79aebba056174be7eef153ae8f829f59b7b2e2a61",
+      "member": "RP-201957_38811_CR0008_(Rel-15).doc",
+      "member_sha256": "af39818f3f4f4ea5af4088aa3b6d4bff90116f88d773eecd2a19341c33e241d1"
+    }
+  ]
+}

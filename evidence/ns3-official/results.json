@@ -1,0 +1,131 @@
+{
+  "pins": {
+    "spec_zip": "fff99141ab5f93fcfbca8321de8c4eb48b98347d01c5be53baf5c782308f37b3",
+    "spec_doc": "88fa9b28cc982a93affc40ec207bf17cfc25a83113c64ac2e3681532880620d6",
+    "ns3": "68e235f90c87feb62dca9b96a944f0fd18c35b6fa1a27514d8671a07112d4de6"
+  },
+  "table_titles": {
+    "6.7.2-4a": "Table 6.7.2-4a: Channel model parameters for Urban Scenario (NLOS) at S band",
+    "6.7.2-4b": "Table 6.7.2-4b: Channel model parameters for Urban Scenario (NLOS) at Ka band",
+    "6.7.2-6a": "Table 6.7.2-6a: Channel model parameters for Suburban Scenario (NLOS) in S band",
+    "6.7.2-6b": "Table 6.7.2-6b: Channel model parameters for Suburban Scenario (NLOS) in Ka band"
+  },
+  "ns3_band_rule": "fc < 13 GHz -> S else Ka",
+  "ns3_urban_nlos_sqrtC_band_independent": true,
+  "ns3_lsp_S_block_equals_Ka_block": {
+    "NTNUrbanNLOS": true,
+    "NTNSuburbanNLOS": true
+  },
+  "spec_4a_vs_4b_corr_cells_differing": 94,
+  "spec_6a_vs_6b_corr_cells_differing": 0,
+  "spec_a_vs_b_lsp_cells_differing": {
+    "4": 119,
+    "6": 117
+  },
+  "ordering_test": {
+    "6.7.2-4a": {
+      "identity_max_abs": 0.12,
+      "best_max_abs": 0.12,
+      "best_perm": [
+        "SF",
+        "K",
+        "DS",
+        "ASD",
+        "ASA",
+        "ZSD",
+        "ZSA"
+      ],
+      "best_transposed": false,
+      "runner_up_max_abs": 0.26
+    },
+    "6.7.2-4b": {
+      "identity_max_abs": 0.0,
+      "best_max_abs": 0.0,
+      "best_perm": [
+        "SF",
+        "K",
+        "DS",
+        "ASD",
+        "ASA",
+        "ZSD",
+        "ZSA"
+      ],
+      "best_transposed": false,
+      "runner_up_max_abs": 0.28
+    }
+  },
+  "summary": {
+    "corr vs 6.7.2-4a": {
+      "match": 41,
+      "MISMATCH": 94,
+      "na": 54,
+      "max_abs_diff": 0.12
+    },
+    "corr vs 6.7.2-4b": {
+      "match": 135,
+      "MISMATCH": 0,
+      "na": 54,
+      "max_abs_diff": 0.0
+    },
+    "corr vs 6.7.2-6a": {
+      "match": 135,
+      "MISMATCH": 0,
+      "na": 54,
+      "max_abs_diff": 0.0
+    },
+    "corr vs 6.7.2-6b": {
+      "match": 135,
+      "MISMATCH": 0,
+      "na": 54,
+      "max_abs_diff": 0.0
+    },
+    "lsp(ns3 S) vs 6.7.2-4a": {
+      "match": 61,
+      "MISMATCH": 119,
+      "na": 18,
+      "max_abs_diff": 6.87
+    },
+    "lsp(ns3 Ka) vs 6.7.2-4a": {
+      "match": 61,
+      "MISMATCH": 119,
+      "na": 18,
+      "max_abs_diff": 6.87
+    },
+    "lsp(ns3 S) vs 6.7.2-4b": {
+      "match": 180,
+      "MISMATCH": 0,
+      "na": 18,
+      "max_abs_diff": 0.0
+    },
+    "lsp(ns3 Ka) vs 6.7.2-4b": {
+      "match": 180,
+      "MISMATCH": 0,
+      "na": 18,
+      "max_abs_diff": 0.0
+    },
+    "lsp(ns3 S) vs 6.7.2-6a": {
+      "match": 63,
+      "MISMATCH": 117,
+      "na": 18,
+      "max_abs_diff": 4.0
+    },
+    "lsp(ns3 Ka) vs 6.7.2-6a": {
+      "match": 63,
+      "MISMATCH": 117,
+      "na": 18,
+      "max_abs_diff": 4.0
+    },
+    "lsp(ns3 S) vs 6.7.2-6b": {
+      "match": 180,
+      "MISMATCH": 0,
+      "na": 18,
+      "max_abs_diff": 0.0
+    },
+    "lsp(ns3 Ka) vs 6.7.2-6b": {
+      "match": 180,
+      "MISMATCH": 0,
+      "na": 18,
+      "max_abs_diff": 0.0
+    }
+  }
+}

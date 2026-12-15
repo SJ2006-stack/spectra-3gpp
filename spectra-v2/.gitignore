@@ -1,0 +1,15 @@
+.venv/
+node_modules/
+.cache/
+.hydradb/
+.env*
+__pycache__/
+.pytest_cache/
+web/dist/
+*.log
+*.tsbuildinfo
+.DS_Store
+rerun-*/
+offline/
+results/
+*.partial

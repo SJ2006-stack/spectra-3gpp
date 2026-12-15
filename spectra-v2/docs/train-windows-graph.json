@@ -1,0 +1,14 @@
+{
+  "questions": 80,
+  "hits": 15,
+  "changed_excerpts": 2,
+  "labeled_retrieved": 64,
+  "original_visible": 43,
+  "original_clipped": 1,
+  "lexical_visible": 44,
+  "lexical_clipped": 0,
+  "graph_visible": 44,
+  "graph_clipped": 0,
+  "gained": 0,
+  "lost": 0
+}

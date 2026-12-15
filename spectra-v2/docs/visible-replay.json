@@ -1,0 +1,50 @@
+{
+  "vector": {
+    "n": 231,
+    "visible_misses": 33,
+    "changed": 0,
+    "before": 46,
+    "after": 46,
+    "gained": 0,
+    "lost": 0,
+    "visible_recovered": 0,
+    "verified_before": 42,
+    "verified_after": 42
+  },
+  "hybrid": {
+    "n": 231,
+    "visible_misses": 46,
+    "changed": 0,
+    "before": 65,
+    "after": 65,
+    "gained": 0,
+    "lost": 0,
+    "visible_recovered": 0,
+    "verified_before": 56,
+    "verified_after": 56
+  },
+  "graph_off": {
+    "n": 231,
+    "visible_misses": 53,
+    "changed": 0,
+    "before": 82,
+    "after": 82,
+    "gained": 0,
+    "lost": 0,
+    "visible_recovered": 0,
+    "verified_before": 75,
+    "verified_after": 75
+  },
+  "graph": {
+    "n": 231,
+    "visible_misses": 59,
+    "changed": 0,
+    "before": 83,
+    "after": 83,
+    "gained": 0,
+    "lost": 0,
+    "visible_recovered": 0,
+    "verified_before": 75,
+    "verified_after": 75
+  }
+}

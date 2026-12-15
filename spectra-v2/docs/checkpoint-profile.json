@@ -1,0 +1,34 @@
+{
+  "complete": 245,
+  "labeled": 241,
+  "methods": {
+    "vector": {
+      "exact": 47,
+      "verified": 43,
+      "retrieval_ms": 3.28,
+      "remaining_ms": 2600.97,
+      "estimated_usd": 0.00038174
+    },
+    "hybrid": {
+      "exact": 69,
+      "verified": 59,
+      "retrieval_ms": 16.74,
+      "remaining_ms": 2494.48,
+      "estimated_usd": 0.00038408
+    },
+    "graph_off": {
+      "exact": 87,
+      "verified": 79,
+      "retrieval_ms": 34.48,
+      "remaining_ms": 2614.53,
+      "estimated_usd": 0.00040008
+    },
+    "graph": {
+      "exact": 88,
+      "verified": 79,
+      "retrieval_ms": 2158.33,
+      "remaining_ms": 2504.78,
+      "estimated_usd": 0.00040735
+    }
+  }
+}

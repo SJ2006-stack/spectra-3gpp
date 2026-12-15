@@ -1,0 +1,131 @@
+{
+  "v1": {
+    "trace_sha256": "7ed309004e528c0f7192e426511da67d371d1a6e5a3085076e6c8d472d3b93e8",
+    "model": "gemini-3.1-flash-lite",
+    "arms": {
+      "vector": {
+        "questions": 523,
+        "input_tokens": 635255,
+        "output_tokens": 6664,
+        "total_estimated_usd": "0.16880975",
+        "mean_estimated_usd": "0.0003227720",
+        "retrieval_ms": {
+          "p50": "1.76",
+          "p95": "8.39"
+        },
+        "remainder_ms": {
+          "p50": "1948.05",
+          "p95": "6294.95"
+        },
+        "total_ms": {
+          "p50": "1949.20",
+          "p95": "6297.24"
+        }
+      },
+      "hybrid": {
+        "questions": 523,
+        "input_tokens": 633867,
+        "output_tokens": 6846,
+        "total_estimated_usd": "0.16873575",
+        "mean_estimated_usd": "0.0003226305",
+        "retrieval_ms": {
+          "p50": "11.31",
+          "p95": "41.33"
+        },
+        "remainder_ms": {
+          "p50": "2108.87",
+          "p95": "8315.80"
+        },
+        "total_ms": {
+          "p50": "2135.96",
+          "p95": "8331.77"
+        }
+      },
+      "graph_off": {
+        "questions": 523,
+        "input_tokens": 649721,
+        "output_tokens": 7530,
+        "total_estimated_usd": "0.17372525",
+        "mean_estimated_usd": "0.0003321707",
+        "retrieval_ms": {
+          "p50": "15.35",
+          "p95": "50.83"
+        },
+        "remainder_ms": {
+          "p50": "1878.85",
+          "p95": "7197.42"
+        },
+        "total_ms": {
+          "p50": "1898.98",
+          "p95": "7207.21"
+        }
+      },
+      "graph": {
+        "questions": 523,
+        "input_tokens": 650367,
+        "output_tokens": 7587,
+        "total_estimated_usd": "0.17397225",
+        "mean_estimated_usd": "0.0003326429",
+        "retrieval_ms": {
+          "p50": "168.03",
+          "p95": "829.67"
+        },
+        "remainder_ms": {
+          "p50": "1955.95",
+          "p95": "6189.72"
+        },
+        "total_ms": {
+          "p50": "2251.97",
+          "p95": "7409.06"
+        }
+      }
+    },
+    "paired_graph_minus_graph_off": {
+      "total_estimated_usd": "0.00024700",
+      "mean_estimated_usd": "4.723E-7",
+      "retrieval_ms": {
+        "p50": "149.30",
+        "p95": "810.47"
+      },
+      "total_ms": {
+        "p50": "359.74",
+        "p95": "4958.39"
+      }
+    }
+  },
+  "pilot": {
+    "fee_usd": 1500,
+    "checks": 30,
+    "target_time_reduction_percent": 25,
+    "assumed_extra_buyer_cost_usd": 0,
+    "scenarios": [
+      {
+        "loaded_usd_per_hour": 100,
+        "manual_minutes_per_check": 30,
+        "labor_savings_at_target_usd": "375.00",
+        "net_after_fee_at_target_usd": "-1125.00",
+        "break_even_hours_saved": "15.00",
+        "break_even_minutes_saved_per_check": "30.00",
+        "break_even_reduction_percent": "100.00"
+      },
+      {
+        "loaded_usd_per_hour": 150,
+        "manual_minutes_per_check": 60,
+        "labor_savings_at_target_usd": "1125.00",
+        "net_after_fee_at_target_usd": "-375.00",
+        "break_even_hours_saved": "10.00",
+        "break_even_minutes_saved_per_check": "20.00",
+        "break_even_reduction_percent": "33.33"
+      },
+      {
+        "loaded_usd_per_hour": 200,
+        "manual_minutes_per_check": 60,
+        "labor_savings_at_target_usd": "1500.00",
+        "net_after_fee_at_target_usd": "0.00",
+        "break_even_hours_saved": "7.50",
+        "break_even_minutes_saved_per_check": "15.00",
+        "break_even_reduction_percent": "25.00"
+      }
+    ]
+  }
+}

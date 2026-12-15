@@ -1,0 +1,49 @@
+item,id,label,competing_values,reason
+337,8e8134c5-e087-4db2-b473-9877583df1d5,SINGLE,,Aerial UEs closed loop 50% throughput cell is 18.96; one coherent cell matches.
+338,f093b304-f6ec-4c3f-8697-83b21d41eb18,SINGLE,,Config2 metrics 1-2 and 7-9 stated in calibration method row; gold matches.
+339,f099cb50-1b62-44bf-a894-554731b0a290,SINGLE,,D5 column header HAPS S band holds the 133 kHz value; unique.
+340,597c9578-4210-4ecf-a23e-70f79c70aac7,SINGLE,,Cluster 2 normalized delay 1.0811 is the only matching cell.
+341,65b4fcdb-6a9a-46a2-8ec4-c33577a7bc98,AMBIGUOUS,"0% (3.6 Mbps, DoT) || 0% (3.6 Mbps, non-ideal LOS) || 0% (3.6 Mbps, ideal LOS) || -2% (6.6 Mbps, DoT) || -7% (6.6 Mbps, non-ideal LOS) || 9% (6.6 Mbps, ideal LOS)",Offered traffic load and directional steering case are unstated; the matching gains differ.
+342,fc187612-a669-49d4-83e2-b73914bfa5d1,SINGLE,,Case 5 at 69.5% RU column gives 5% throughput 0.64; unique.
+343,3090684f-62cc-4cac-87c5-3ea5f0b184fc,SINGLE,,Maximum directional gain GE,max row is 8 dBi; unique.
+344,a7e6530d-f4ce-4024-929e-d0b602037845,SINGLE,,Subcarrier Spacing row gives 15/30 kHz (S-band) and 120/240 kHz (Ka-band); gold matches.
+345,c41433e7-84e9-42b9-923e-fd623331d0da,SINGLE,,RTD is 25.77 ms for every LEO transparent row, so all 1500 Byte rows agree.
+346,aa148944-f29b-4ad5-af43-c31e4d91bc86,SINGLE,,Case 5 Terrestrial UEs Source 1 cell is -2.38; unique.
+347,0d90dfd0-8530-4ca7-8a73-da44da7a666d,SINGLE,,Frequency Offset row carries the formula text; gold reproduces it with symbols lost.
+348,22f7dc7e-a616-4a37-af66-4b7f6af0f05b,AMBIGUOUS,"23.41 (Case 3, 3.85 Mbps offered) || 22.45 (Case 3, 7.45 Mbps offered)","Two Case 3 columns differ by offered traffic, which the question does not state."
+349,71b427a9-e3b9-472a-8308-f8e280e32429,SINGLE,,MEO 10000 km row at 20 GHz gives 0.00075 %; unique.
+350,04151631-f66c-43e8-98a7-d57cff977dcf,SINGLE,,Terrestrial UEs combination 1 5% gain cell is -15.44; unique.
+351,87479f00-07fc-4304-abfe-76f271273d52,AMBIGUOUS,UMi O2I || UMa O2I || RMa O2I || InH LOS || InH NLOS,5 m appears in five scenario columns and the question does not narrow the scenario.
+352,74874e18-bcf9-4bc7-a5f1-731dc2aedbc2,SINGLE,,LEO altitude range cell is 300 - 1500 km; unique.
+353,c0b27be1-50a5-4800-a239-e408c0ef8c9c,AMBIGUOUS,"0.15 (RU=20%, 50th percentile) || 0.58 (RU~50%, 50th percentile)","'RU=20% and 50%' reads as two RU levels or RU plus percentile; gold 0.3 belongs to study case 14."
+354,cf2e9333-d367-4bdc-bc24-597b9bf9930c,SINGLE,,Handheld/IoT Polarisation cell is Linear; unique.
+355,c57b5b51-7d5d-4294-abf4-308d5ad33693,SINGLE,,GEO 1000 km maximum delay difference cell is 6.44 ms; unique.
+356,43bfe728-21e7-48a7-98ce-1c3d1797a556,SINGLE,,Delays row correlation type is Site-specific; unique.
+357,55b23d24-bfc2-4ff2-a679-1e0db8ebf34d,SINGLE,,SCS 120 kHz row gives 0.27 ms; unique.
+358,70fda392-926d-4f8d-ad29-bf4be338d536,SINGLE,,S-band and Ka-band share identical Frequency Offset text; gold quotes its first item.
+359,fa1a06c1-93d6-448c-8a76-e664b6c0aebb,SINGLE,,Exception list under Table F.3-1 matches gold; all columns share the same list.
+360,e072f267-7277-46d1-8981-e485bf8d9a45,SINGLE,,International (GEO) Maritime row rationale is Addressing large ships; unique.
+361,05133aac-c0fb-48b5-9d8e-66377e84bc3a,SINGLE,,5 clusters column gives AOA scaling factor 0.86; unique.
+362,169ab52b-9fe8-4143-9d3e-cb2f14c2b18a,SINGLE,,8-50 km altitude row is UAS platform (including HAPS); unique.
+363,307af257-6462-413d-b367-1539e70e3704,AMBIGUOUS,"58.7% (50% gain vs baseline, P0=-89) || -9.4% (50% vs mean, 12.56 vs 13.86)","'Compared to the mean' leaves the reference unstated; gold 32.8% is the P0=-86 cell."
+364,cd3a9503-f43b-4256-9bf9-c34a405e8eaa,SINGLE,,Case 1 All UEs row gives three source values read as one coherent set.
+365,db7f6460-ff85-4b1e-ad6b-34c79fba226e,SINGLE,,Handheld column antenna type cell is (1, 1, 2) with omni-directional element; unique.
+366,d6c209f5-27c2-412e-b701-7d2dd2d5c56f,SINGLE,,Combination 3 50% gain cell is 17.37; unique.
+367,e9c649bc-84f8-40a8-aff4-e617d53d99be,SINGLE,,BS antenna height UMa column is 25m; unique.
+368,e50ad346-57e1-4ba9-b043-23dd3ae76c11,GOLD_ISSUE,,Table ends at ZSD vs SF with no XPR row; gold 19.4 cannot be derived from the passage.
+369,e9242ee3-f98a-445c-ae5e-4fd02d7df297,SINGLE,,Weak regime phase scintillation cell is sigma_phi < 0.25-0.3; matches gold.
+370,08e63625-2679-4309-be1d-4f8f153927b3,SINGLE,,Cellular column max one-way delay cell is 0.03333 ms; unique.
+371,7560b91c-c333-439f-8ebc-8c264f938383,AMBIGUOUS,"12.158 ms (satellite-UE, UE 10 deg) || 25.83 ms (bent pipe one-way) || 51.661 ms (bent pipe RTD) || 12.16 ms (regenerative one-way) || 24.32 ms (regenerative RTD)","Architecture and one-way versus RTD are unstated; gold 5 ms is the 90 deg row, not UE 10 deg."
+372,d4fce46f-7e95-4886-8c10-3e7e0fbe29e3,SINGLE,,SCS 60 row, Configuration type 2 column gives 300 kHz; unique.
+373,36ca1beb-a812-4125-adab-431d0c7fda20,SINGLE,,"Receive element phi-direction row gives F_rx,u,phi; unique."
+374,7dd6c5f9-cfaf-4a41-8fef-a334a59e9d3a,OTHER,,"Sign descriptors are stripped from the table cells; meaning of (+, +) is not stated in the passage."
+375,0446cb84-1e7a-4f04-90b1-54fb1b518295,AMBIGUOUS,"0.11 (5th percentile) || 0.30 (50th percentile) || 0.52 (95th percentile)",Percentile is unstated for the RU=20% study case 14 cell; three values match.
+376,ea99ebca-7350-4505-a7fa-6967ec12daa5,SINGLE,,"Case 5 at RU 75.13 column, 95 percent ile row gives 15.05(8%); unique."
+377,1317192d-db6e-4bd0-8136-9b5603e174f5,AMBIGUOUS,"21.05 (Case 1, 6.8 Mbps offered) || 49.91 (Case 1, 12 Mbps offered)",Case 1 appears at two offered-traffic loads; the load is not stated.
+378,15351519-3b3e-47e3-bb73-a489c252fbc3,AMBIGUOUS,"1.32 (Case 3, first block, RU 15.8%) || 0.86 (Case 3, second block, RU 47.5%)",Case 3 appears at two offered-traffic loads; the question does not state which.
+379,488e928d-6692-4cf7-bde7-9c7d9a4b4090,AMBIGUOUS,"4 dB (Ka LOS, constant) || 6 dB (Ka NLOS, constant) || 44.3 to 32.9 dB (Ka NLOS, third column, varies)","LOS/NLOS is unstated; Ka urban has LOS and two NLOS columns, only one of which varies."
+380,096e5ead-44e3-45f3-b6e1-ebe89d8290fe,SINGLE,,"1500 Byte, 3.0 s row gives 524 Mbps; unique."
+381,09aef86d-bab3-429f-b85f-5a842f9e65dc,SINGLE,,High traffic non-enhanced PDCCH cell is 92.13; unique.
+382,4821ddd9-f21d-477a-8aab-1464b6c3e2d1,SINGLE,,Handover margin row is 0dB for the indoor factory table; unique.
+383,0b5c89b5-167a-4c00-92a0-23a09113feca,SINGLE,,Oslo-Svalbard row gives -6.555 ms; unique.
+384,35b88f72-d9b4-42b2-a09e-ba82285ae123,GOLD_ISSUE,,"Case 3 alpha 0.8: 5% aerial 4.13 (P0=-86) minus 3.16 (P0=-89) is 0.97, not gold 0.48."
