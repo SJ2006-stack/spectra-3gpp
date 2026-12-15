@@ -1,14 +1,18 @@
 # SPECTRA · 3GPP engineering review
 
-[Trace a cell from the spec to ns-3](https://sj2006-stack.github.io/spectra-3gpp/impact.html) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare V1 and V2 on 523 questions](https://sj2006-stack.github.io/spectra-3gpp/compare.html)
+[Try the graph comparison](https://sj2006-stack.github.io/spectra-3gpp/impact.html#cutoff) · [Watch 60 seconds](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Compare 523 questions](https://sj2006-stack.github.io/spectra-3gpp/compare.html)
 
-[Trace CR0008 through ns-3](https://sj2006-stack.github.io/spectra-3gpp/ns3.html#impact) · [Open the workbench](https://sj2006-stack.github.io/spectra-3gpp/#analysis) · [Rebuild the analysis](spectra-v2/docs/analysis-tools.md)
+SPECTRA helps wireless validation engineers trace simulator inputs to a 3GPP edition, table and cell. SelfGraph extracts structured facts. HydraDB connects clauses, tables and cells.
 
-**Wrong edition or wrong band?** At 10° in Urban NLOS, the DS–ZSD correlation changed from 0.98 to 0.69. The baseline simulator matrix gives 0.68, exactly the Ka-band value. Of 77 changed S-band correlations, 52 baseline values matched neither S-band edition. All 52 matched their Ka-band counterparts. The [static audit](spectra-v2/docs/analysis-tools.md) joins coordinates by table, elevation and variable pair. It is separate from the HydraDB benchmark. All 77 proposed values match the corrected edition.
+**The reader sees three passages.** [Ask for the scaling factor at 20 clusters](https://sj2006-stack.github.io/spectra-3gpp/compare.html#01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad). The reference ranks fourth with the structured control, fourth with direct cell access and fourth when table references are disabled. Following the reference to Table 7.5-4 moves it to third. Gemini cites that passage and answers **1.178**.
 
-SPECTRA helps radio engineers check simulation inputs against the right 3GPP edition, table and configuration before sign-off. SelfGraph extracts structured facts, and HydraDB connects clauses, tables and cells. The public workbench uses recorded evidence and processes CSVs locally.
+**What changed across the official split?** The graph retrieved 414 of 523 mapped passages in the first three results versus 395 for the structured control, gaining 19 and losing none. With direct cell access retained, the gain was four net hits (five wins, one loss, p = 0.219). The V2 pipeline scored 35.65% exact versus 19.85% for vector RAG and statistically tied the structured control at 35.45%.
 
-**Prove It · HydraDB Hackathon** — On the official Telco-DPR split, V2 scored 35.65% exact accuracy against 19.85% for vector RAG with the same reader. The stronger structured control scored 35.45%. The graph retrieved 19 additional reference passages within three excerpts and lost none. Retaining direct cell access reduced that advantage to four net hits.
+**Where the gain went.** On the 19 retrieval gains, the graph produced nine exact answers versus one for the control. All nine cited the mapped passage. This subset was selected by retrieval outcome. Across the other 194 labeled questions with changed context, verified answers fell from 73 to 64. The full result was 172 versus 171 verified answers across 519 labels. [Reproduce the breakdown](podium-review/JUDGE-NOTES.md).
+
+**Who would pay?** We propose a [$1,500 two-week pilot](https://sj2006-stack.github.io/spectra-3gpp/pilot.html) for a wireless validation lead. Compare 30 checks on one sheet, targeting 25% less review time, no additional errors and zero wrong-edition approvals. These are targets. No paid adoption is claimed.
+
+[**Wrong edition or wrong band?**](https://sj2006-stack.github.io/spectra-3gpp/impact.html) At 10° in Urban NLOS, the DS–ZSD correlation changed from 0.98 to 0.69. The baseline simulator matrix gives 0.68, exactly the Ka-band value. Of 77 changed S-band correlations, 52 baseline values matched neither S-band edition. All 52 matched their Ka-band counterparts. The [static audit](spectra-v2/docs/analysis-tools.md) joins coordinates by table, elevation and variable pair. It is separate from the HydraDB benchmark. All 77 proposed values match the corrected edition.
 
 **Real-world check.** We independently verified an [existing ns-3 fix](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3096). Static comparison against four tables found 330 discrepancies in the reference revision and none in the proposed revision across 1,260 comparable values. The ns-3 developers authored the fix.
 

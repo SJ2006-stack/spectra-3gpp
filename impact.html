@@ -45,12 +45,20 @@ footer p{margin:5px 0}
 .node{min-height:55px;display:flex;gap:12px;align-items:center;justify-content:space-between;text-align:left}
 .node strong{margin:0;text-align:right}
 }
+#modes button{border:1px solid #95aab9;color:#163551;background:white;padding:10px 14px;cursor:pointer;font:inherit;border-radius:7px}
+#modes button[aria-pressed=true]{background:#075e57;color:white}
+#positions{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:0 0 20px}
+#positions span{padding:14px 0;text-align:center;background:#ddeae9;border-radius:4px}
+#positions span:nth-child(n+4){background:#e3e6ea}
+#positions span:nth-child(3){border-right:3px solid #0b7769}
+#positions span.hit{color:white;background:#07665c}
+#positions span.miss{color:white;background:#994629}
 </style>
 </head>
 <body>
 <header>
 <div class="wrap">
-<nav aria-label="Related SPECTRA pages"><a href="./index.html#analysis">← SPECTRA analysis</a><a href="./ns3.html#impact">ns-3 audit table</a><a href="#retrieval">19 HydraDB paths</a><a href="./walkthrough.mp4">Watch 60 seconds</a></nav>
+<nav aria-label="Related SPECTRA pages"><a href="./index.html#analysis">← SPECTRA analysis</a><a href="./ns3.html#impact">ns-3 audit table</a><a href="#cutoff">Test the graph cutoff</a><a href="#retrieval">19 HydraDB paths</a><a href="./walkthrough.mp4">Watch 60 seconds</a></nav>
 <h1>Wrong edition or wrong band?</h1>
 <p>52 of 77 baseline values matched neither S-band edition. All 52 matched Ka-band. Select a step to inspect its source.</p>
 </div>
@@ -88,9 +96,32 @@ footer p{margin:5px 0}
 <p>Recorded static joins by table, correlation pair and elevation. These source checks do not establish which edition the developer used or validate runtime behavior.</p>
 <p>Across the 77 corrections, 52 baseline values match neither S-band edition and match the corresponding Ka-band cells at the audit precision. All 77 proposed values match the corrected S-band references at the audit precision.</p>
 </footer>
+<section id="cutoff" class="panel" style="margin-bottom:24px">
+<h2>Can one table reference change the answer?</h2>
+<p>Telco-DPR · Recorded V2 rankings. The reader sees only the first three passages. Switch methods to see where the mapped source landed.</p>
+<label>All six cases where neighbor scoring changed top-three coverage
+<select id="case-choice" style="min-width:0;width:100%"></select></label>
+<p id="case-question"></p>
+<div id="modes" style="display:flex;flex-wrap:wrap;gap:8px">
+<button type="button" data-method="control">Structured control</button>
+<button type="button" data-method="direct">Direct cell access</button>
+<button type="button" data-method="no_ref">No table references</button>
+<button type="button" data-method="full">Full graph</button>
+</div>
+<div class="detail" aria-live="polite">
+<div id="positions" aria-hidden="true"></div>
+<h2 id="visibility"></h2>
+<p id="case-answer"></p>
+<a id="case-link">See the original answers and citations</a>
+</div>
+<p>Against direct cell access, the full graph gained five top-three hits and lost one across 523 questions (p = 0.219). Only one of those five gains produced an exact answer with the mapped citation. The two middle settings were tested for retrieval only.</p>
+<a href="https://github.com/SJ2006-stack/spectra-3gpp/blob/main/podium-review/JUDGE-NOTES.md">Inspect the six cases and the full breakdown</a>
+</section>
+<script id="cuts-data" type="application/json">[{"id": "01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad", "question": "When there are 20 clusters, what is the scaling factor for ZOA, ZOD generation?", "rank": {"full": 3, "direct": 4, "no_ref": 4, "control": 4}, "graph_answer": "1.178", "control_answer": "Insufficient evidence", "control_verified": 0, "verified": 1}, {"id": "c4bbbe79-562a-4cdf-ac33-91b03aec38d9", "question": "What are the Per-Cluster Parameters for XPR in [dB]?", "rank": {"full": 3, "direct": 4, "no_ref": 3, "control": 5}, "graph_answer": "Insufficient evidence", "control_answer": "Insufficient evidence", "control_verified": 0, "verified": 0}, {"id": "7716c2a7-01e2-4518-893b-86330b7c3add", "question": "What is the 5% user throughput in Mbps for Case 3 with an offered traffic per cell of 4.15 Mbps?", "rank": {"full": 3, "direct": 4, "no_ref": 3, "control": 5}, "graph_answer": "12.93 Mbps", "control_answer": "Insufficient evidence", "control_verified": 0, "verified": 0}, {"id": "7b64a5de-1ee1-4d10-94ef-fd88cd655956", "question": "What are the AOD and AOA in [\u00b0] for Cluster #10 in CDL-A?", "rank": {"full": 4, "direct": 3, "no_ref": 3, "control": null}, "graph_answer": "Insufficient evidence", "control_answer": "Insufficient evidence", "control_verified": 0, "verified": 0}, {"id": "a911e5eb-523a-47de-bb7f-a5a46ab5329f", "question": "What are the angles specified for the self-blocking region parameters in the table?", "rank": {"full": 2, "direct": 5, "no_ref": 5, "control": 5}, "graph_answer": "Portrait mode: 260o, 120o, 100o, 80o; Landscape mode: 40o, 160o, 110o, 75o", "control_answer": "Insufficient evidence", "control_verified": 0, "verified": 0}, {"id": "7eaefc57-18d1-422d-98be-f46a3fe2c4ec", "question": "What is the mean throughput for Case 5 with 95.4% RU for UMa-AV?", "rank": {"full": 3, "direct": 4, "no_ref": 3, "control": 4}, "graph_answer": "8.82", "control_answer": "8.82", "control_verified": 0, "verified": 0}]</script>
 <section id="retrieval" class="panel">
 <h2>What did the graph retrieve?</h2>
 <p>Separate from the simulator audit, these recorded HydraDB paths show all 19 questions where the graph brought the mapped passage into the first three results. It lost no top-three hits against the structured control on 523 Telco-DPR questions. Giving the control direct cell access reduced the net gain to four hits.</p>
+<p>Among those 19, the graph pipeline got nine exact answers versus one for the control. All nine cited the mapped source. These questions were selected by the retrieval outcome. Across the 194 other labeled questions with changed context, verified answers fell from 73 to 64. Across all 519 labeled questions, the total was 172 versus 171.</p>
 <label>Choose a retrieval win<select style="width:100%;min-width:0" id="win"></select></label>
 <div class="detail" style="overflow-wrap:anywhere" aria-live="polite">
 <h2 id="ranks"></h2><p id="question"></p><p id="route"></p>
@@ -186,6 +217,31 @@ function showWin(){
 win.selectedIndex=wins.findIndex(w=>!w.original_control.includes(w.target));
 win.onchange=showWin;
 showWin();
+const cuts=JSON.parse(byId('cuts-data').textContent);
+const chooser=byId('case-choice');
+cuts.forEach((x,i)=>chooser.add(new Option((i+1)+' · '+x.question,i)));
+let method='control';
+function drawCut(){
+  const item=cuts[Number(chooser.value)];
+  const rank=item.rank[method];
+  const seen=rank!==null && rank<=3;
+  byId('case-question').textContent=item.question;
+  document.querySelectorAll('[data-method]').forEach(b=>b.setAttribute('aria-pressed',String(method===b.dataset.method)));
+  byId('positions').replaceChildren(...[1,2,3,4,5].map(i=>{
+    const el=document.createElement('span');
+    el.textContent='#'+i;
+    if(i===rank) el.className=seen?'hit':'miss';
+    return el;
+  }));
+  byId('visibility').textContent=(rank?'Rank '+rank:'Outside top five')+' · '+(seen?'Source in reader context':'Source outside reader context');
+  byId('case-answer').textContent=['full','control'].includes(method)
+    ? 'Recorded response · '+(method==='full'?item.graph_answer:item.control_answer)+' · '+((method==='full'?item.verified:item.control_verified)?'Exact answer and mapped citation':'Did not pass both checks')
+    : 'Retrieval only. No answer was generated for this setting.';
+  byId('case-link').href='./compare.html#'+item.id;
+}
+document.querySelectorAll('[data-method]').forEach(b=>b.onclick=()=>{method=b.dataset.method;drawCut()});
+chooser.onchange=drawCut;
+drawCut();
 </script>
 </body>
 </html>

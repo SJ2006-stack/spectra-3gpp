@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad",
+    "question": "When there are 20 clusters, what is the scaling factor for ZOA, ZOD generation?",
+    "rank": {
+      "full": 3,
+      "direct": 4,
+      "no_ref": 4,
+      "control": 4
+    },
+    "graph_answer": "1.178",
+    "control_answer": "Insufficient evidence",
+    "control_verified": 0,
+    "verified": 1
+  },
+  {
+    "id": "c4bbbe79-562a-4cdf-ac33-91b03aec38d9",
+    "question": "What are the Per-Cluster Parameters for XPR in [dB]?",
+    "rank": {
+      "full": 3,
+      "direct": 4,
+      "no_ref": 3,
+      "control": 5
+    },
+    "graph_answer": "Insufficient evidence",
+    "control_answer": "Insufficient evidence",
+    "control_verified": 0,
+    "verified": 0
+  },
+  {
+    "id": "7716c2a7-01e2-4518-893b-86330b7c3add",
+    "question": "What is the 5% user throughput in Mbps for Case 3 with an offered traffic per cell of 4.15 Mbps?",
+    "rank": {
+      "full": 3,
+      "direct": 4,
+      "no_ref": 3,
+      "control": 5
+    },
+    "graph_answer": "12.93 Mbps",
+    "control_answer": "Insufficient evidence",
+    "control_verified": 0,
+    "verified": 0
+  },
+  {
+    "id": "7b64a5de-1ee1-4d10-94ef-fd88cd655956",
+    "question": "What are the AOD and AOA in [\u00b0] for Cluster #10 in CDL-A?",
+    "rank": {
+      "full": 4,
+      "direct": 3,
+      "no_ref": 3,
+      "control": null
+    },
+    "graph_answer": "Insufficient evidence",
+    "control_answer": "Insufficient evidence",
+    "control_verified": 0,
+    "verified": 0
+  },
+  {
+    "id": "a911e5eb-523a-47de-bb7f-a5a46ab5329f",
+    "question": "What are the angles specified for the self-blocking region parameters in the table?",
+    "rank": {
+      "full": 2,
+      "direct": 5,
+      "no_ref": 5,
+      "control": 5
+    },
+    "graph_answer": "Portrait mode: 260o, 120o, 100o, 80o; Landscape mode: 40o, 160o, 110o, 75o",
+    "control_answer": "Insufficient evidence",
+    "control_verified": 0,
+    "verified": 0
+  },
+  {
+    "id": "7eaefc57-18d1-422d-98be-f46a3fe2c4ec",
+    "question": "What is the mean throughput for Case 5 with 95.4% RU for UMa-AV?",
+    "rank": {
+      "full": 3,
+      "direct": 4,
+      "no_ref": 3,
+      "control": 4
+    },
+    "graph_answer": "8.82",
+    "control_answer": "8.82",
+    "control_verified": 0,
+    "verified": 0
+  }
+]

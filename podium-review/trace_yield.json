@@ -1,0 +1,314 @@
+{
+  "spectra": {
+    "unit": "context hash",
+    "groups": {
+      "other changes": {
+        "n": 88,
+        "graph_exact": 47,
+        "graph_verified": 45,
+        "control_exact": 44,
+        "control_verified": 43,
+        "verified_wins": 3,
+        "verified_losses": 1,
+        "graph_cited": 67
+      },
+      "same": {
+        "n": 425,
+        "graph_exact": 136,
+        "graph_verified": 126,
+        "control_exact": 137,
+        "control_verified": 127,
+        "verified_wins": 0,
+        "verified_losses": 1,
+        "graph_cited": 243
+      },
+      "rescued": {
+        "n": 6,
+        "graph_exact": 2,
+        "graph_verified": 2,
+        "control_exact": 0,
+        "control_verified": 0,
+        "verified_wins": 2,
+        "verified_losses": 0,
+        "graph_cited": 6
+      }
+    },
+    "examples": [
+      {
+        "id": "01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "When there are 20 clusters, what is the scaling factor for ZOA, ZOD generation?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad"
+      },
+      {
+        "id": "a587a5a9-05a1-4035-9f7a-f0c74312ab2f",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "What is the normalized delay for Tap #2 in the NTN-TDL-A at elevation channel model?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#a587a5a9-05a1-4035-9f7a-f0c74312ab2f"
+      },
+      {
+        "id": "aa82fb96-33a8-4ada-a011-09043b319adc",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "What is the mean throughput for Case 3 with an offered traffic of 4.2 Mbps?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#aa82fb96-33a8-4ada-a011-09043b319adc"
+      },
+      {
+        "id": "4821ddd9-f21d-477a-8aab-1464b6c3e2d1",
+        "group": "same",
+        "graph_verified": 0,
+        "question": "What is the handover margin used for calibration in the indoor factory scenario as per Table 7.8-7?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#4821ddd9-f21d-477a-8aab-1464b6c3e2d1"
+      },
+      {
+        "id": "180e531c-487c-4bf3-8ddc-3c8062523000",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "How many macro sites are there in the layout for the RMa scenario?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#180e531c-487c-4bf3-8ddc-3c8062523000"
+      },
+      {
+        "id": "8d12872f-f44c-4e32-bae2-571dd2de5f56",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "What is the value of \u03bc2 for traditional buildings in Table 6.6.3-1?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#8d12872f-f44c-4e32-bae2-571dd2de5f56"
+      },
+      {
+        "id": "b3698073-dfe0-461f-b448-201051e0fba9",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "What is the maximum supported RLC data rate for a 500Byte RLC SDU size in a LEO satellite system with transparent architecture?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#b3698073-dfe0-461f-b448-201051e0fba9"
+      }
+    ]
+  },
+  "spectra-v2": {
+    "unit": "context hash",
+    "groups": {
+      "other changes": {
+        "n": 194,
+        "graph_exact": 71,
+        "graph_verified": 64,
+        "control_exact": 79,
+        "control_verified": 73,
+        "verified_wins": 3,
+        "verified_losses": 12,
+        "graph_cited": 110
+      },
+      "same": {
+        "n": 306,
+        "graph_exact": 105,
+        "graph_verified": 99,
+        "control_exact": 104,
+        "control_verified": 98,
+        "verified_wins": 2,
+        "verified_losses": 1,
+        "graph_cited": 183
+      },
+      "rescued": {
+        "n": 19,
+        "graph_exact": 9,
+        "graph_verified": 9,
+        "control_exact": 1,
+        "control_verified": 0,
+        "verified_wins": 9,
+        "verified_losses": 0,
+        "graph_cited": 13
+      }
+    },
+    "examples": [
+      {
+        "id": "45ad105d-3100-469d-a624-35831c54b467",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the Phase noise Model for Ka-band?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#45ad105d-3100-469d-a624-35831c54b467"
+      },
+      {
+        "id": "01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "When there are 20 clusters, what is the scaling factor for ZOA, ZOD generation?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#01ef7bd8-aa2b-4aac-ab24-dcfb3da943ad"
+      },
+      {
+        "id": "3ebe55d9-df0e-4a00-a7e7-b3f63b207d96",
+        "group": "same",
+        "graph_verified": 1,
+        "question": "What is the adjacent beam spacing (ABS) on UV plane for Scenario A in S-band Set 2?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#3ebe55d9-df0e-4a00-a7e7-b3f63b207d96"
+      },
+      {
+        "id": "00060870-ad56-4724-9507-d210ff161782",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "In the channel model, what type of correlation is used for random coupling?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#00060870-ad56-4724-9507-d210ff161782"
+      },
+      {
+        "id": "a65f3af0-c1a6-44ff-b3d6-05bf02f6a435",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the carrier frequency for DL in Ka-band?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#a65f3af0-c1a6-44ff-b3d6-05bf02f6a435"
+      },
+      {
+        "id": "11676c15-f3ef-482e-b1f5-7ba164a56225",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the 5% user throughput gain when using a directional antenna in DOT mode?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#11676c15-f3ef-482e-b1f5-7ba164a56225"
+      },
+      {
+        "id": "6867ce4d-3cb0-423b-bb04-e93bd5a93cd8",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What type of UT location is considered for both indoor-office scenarios?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#6867ce4d-3cb0-423b-bb04-e93bd5a93cd8"
+      },
+      {
+        "id": "3d216de2-69de-4242-a94c-1ebb72df24aa",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "What is the 5% user throughput gain for Case 3 with a RU of 15.8%?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#3d216de2-69de-4242-a94c-1ebb72df24aa"
+      },
+      {
+        "id": "0492a4a4-d25d-4ff3-8c87-d0801651a955",
+        "group": "same",
+        "graph_verified": 0,
+        "question": "Is the UT location for UMi - street canyon scenario both outdoor and indoor?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#0492a4a4-d25d-4ff3-8c87-d0801651a955"
+      },
+      {
+        "id": "b6d42a1f-d9c9-44e0-a73f-031fc19d6a93",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "Which notation represents the Transmit antenna element s field pattern in the direction of the spherical basis vector for the elevation angle?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#b6d42a1f-d9c9-44e0-a73f-031fc19d6a93"
+      },
+      {
+        "id": "6f031699-26ee-41db-82ae-1d6975bf8046",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the 95% user throughput for Case 4 with an Offered Traffic Per Cell of 1.97 Mbps?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#6f031699-26ee-41db-82ae-1d6975bf8046"
+      },
+      {
+        "id": "acde091f-3536-4f15-9bd2-44d5b526ee6f",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the mean throughput gain for Case 4 with RMa-AV from Source 1?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#acde091f-3536-4f15-9bd2-44d5b526ee6f"
+      },
+      {
+        "id": "ce8c3a05-5f6c-431f-9980-0c2e149443d7",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "In Case 5 for UMa-AV from Source 5, what is the 50% user throughput gain compared to Case 1?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#ce8c3a05-5f6c-431f-9980-0c2e149443d7"
+      },
+      {
+        "id": "69dd8946-16f0-4e36-a69e-bced8da02b5c",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "Which Case has a 50 percentile IoT value of 8.29 dB in the Uplink aerial IoT results for UMi-AV from Source 3?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#69dd8946-16f0-4e36-a69e-bced8da02b5c"
+      },
+      {
+        "id": "04151631-f66c-43e8-98a7-d57cff977dcf",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the 5% user throughput gain for Terrestrial UEs in UE specific combination 1?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#04151631-f66c-43e8-98a7-d57cff977dcf"
+      },
+      {
+        "id": "08e63625-2679-4309-be1d-4f8f153927b3",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "How much is the maximum one-way propagation delay in the Cellular deployment?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#08e63625-2679-4309-be1d-4f8f153927b3"
+      },
+      {
+        "id": "78dbe5ee-0171-4ee6-a00d-43ec733a05d7",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the throughput for the 95th percentile of aerial UE in Mbps in Case 3 with alpha = 1 and P0 = -105 for high load conditions?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#78dbe5ee-0171-4ee6-a00d-43ec733a05d7"
+      },
+      {
+        "id": "d821875e-f244-4e5f-8903-87f7f7ba96a0",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "What is the cross-correlation value between delay spread (DS) and shadow fading (SF) at a 90\u00b0 angle for the Rural LOS scenario at Ka band?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#d821875e-f244-4e5f-8903-87f7f7ba96a0"
+      },
+      {
+        "id": "180e531c-487c-4bf3-8ddc-3c8062523000",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "How many macro sites are there in the layout for the RMa scenario?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#180e531c-487c-4bf3-8ddc-3c8062523000"
+      },
+      {
+        "id": "8d12872f-f44c-4e32-bae2-571dd2de5f56",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the value of \u03bc2 for traditional buildings in Table 6.6.3-1?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#8d12872f-f44c-4e32-bae2-571dd2de5f56"
+      },
+      {
+        "id": "1d047d8e-2ef8-465d-96e4-ec3a2d21c29c",
+        "group": "other changes",
+        "graph_verified": 1,
+        "question": "What is the 5 percentile IoT value for Case 3 in the Uplink aerial IoT results for UMi-AV from Source 3?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#1d047d8e-2ef8-465d-96e4-ec3a2d21c29c"
+      },
+      {
+        "id": "784bd41a-651a-4a4f-b5ab-7f1d4f21eb1d",
+        "group": "same",
+        "graph_verified": 1,
+        "question": "What is the extended CP length for a subcarrier spacing configuration of 60 kHz?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#784bd41a-651a-4a4f-b5ab-7f1d4f21eb1d"
+      },
+      {
+        "id": "a012e3e4-3ca5-4e70-952d-7d6abb59d996",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "What are the desired azimuth spread angles for UMa-AV LOS scenario?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#a012e3e4-3ca5-4e70-952d-7d6abb59d996"
+      },
+      {
+        "id": "3c3d6858-a695-4407-a32f-863d633347c3",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "How many rays per cluster are considered in Table 7.8-4?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#3c3d6858-a695-4407-a32f-863d633347c3"
+      },
+      {
+        "id": "b7e73c16-e739-4815-9969-030b53830c89",
+        "group": "other changes",
+        "graph_verified": 0,
+        "question": "What is the correlation distance for RMa NLOS state?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#b7e73c16-e739-4815-9969-030b53830c89"
+      },
+      {
+        "id": "2edb4a87-5eed-4df6-be2c-4af5db7eb73b",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "What is the layout type for the RMa scenario?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#2edb4a87-5eed-4df6-be2c-4af5db7eb73b"
+      },
+      {
+        "id": "0d9a4a25-a38a-4515-b63b-afb4b6e2501a",
+        "group": "rescued",
+        "graph_verified": 1,
+        "question": "How many rays per cluster are there in the Urban NLOS scenario at Ka band?",
+        "link": "https://sj2006-stack.github.io/spectra-3gpp/compare.html#0d9a4a25-a38a-4515-b63b-afb4b6e2501a"
+      }
+    ]
+  }
+}
