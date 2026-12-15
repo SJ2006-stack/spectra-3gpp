@@ -4,7 +4,7 @@
 
 [Trace CR0008 through ns-3](https://sj2006-stack.github.io/spectra-3gpp/ns3.html#impact) · [Open all six tools](https://sj2006-stack.github.io/spectra-3gpp/#analysis) · [Rebuild the analysis](spectra-v2/docs/analysis-tools.md)
 
-**Would an edition check alone explain the mismatch?** Of 77 changed S-band correlations, 52 baseline values matched neither edition. Filter those coordinates, export the review list and inspect the upstream revision. All 77 proposed values match the corrected edition.
+**Would an edition check alone explain the mismatch?** Of 77 changed S-band correlations, 52 baseline values matched neither S-band edition. All 52 matched their Ka-band counterparts. Filter those coordinates, export the review list and inspect the upstream revision. All 77 proposed values match the corrected edition.
 
 SPECTRA helps radio engineers check simulation inputs against the right 3GPP edition, table and configuration before sign-off. SelfGraph extracts structured facts, and HydraDB connects clauses, tables and cells. The public workbench uses recorded evidence and processes CSVs locally.
 

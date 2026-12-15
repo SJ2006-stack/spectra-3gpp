@@ -4,7 +4,7 @@
 
 The [verified changes](../../evidence/38811/changes.csv) identify 77 correlations in TR 38.811 Table 6.7.2-4a. We join by table, elevation and unordered variable pair because correlation matrices are symmetric. We check both ns-3 revisions against v15.4.0 and compare the baseline against v15.3.0 at the [audit precision](../../evidence/ns3-official/REPORT.md).
 
-Of those 77 baseline values, 23 match v15.4.0, two match v15.3.0 and 52 match neither. The proposed upstream revision matches all 77. This is a subset of the 1,260 comparable source checks. The audit cannot establish developer intent, the effect on simulation output or a unique advantage over a relational join. The upstream developers authored [!3096](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3096).
+Of those 77 baseline values, 23 match v15.4.0, two match v15.3.0 and 52 match neither. All 52 match the corresponding Ka-band value in Table 6.7.2-4b. At 10°, DS–ZSD was 0.98 in the older S-band table and 0.69 in the newer one. The baseline used 0.68, the Ka-band value. The proposed upstream revision matches all 77 corrected S-band values. This is a subset of the 1,260 comparable source checks. The audit cannot establish developer intent, the effect on simulation output or a unique advantage over a relational join. The upstream developers authored [!3096](https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/3096).
 
 ## Rebuild the recorded tools
 

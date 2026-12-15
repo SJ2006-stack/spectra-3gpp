@@ -83,9 +83,12 @@ def read_rows(spec_zip, proposed_source):
                 raise ValueError("Invalid correction or duplicate coordinate")
             old = change["old"]
             old_match = verify.cmp(float(cell[6]), old)[0] == "match"
+            ka = cells[key("6.7.2-4b", angle, pair)]
+            if ka[9] != "match" or ka[6] != cell[6]:
+                raise ValueError("Baseline does not reproduce the corresponding Ka-band value")
             cell.extend([old, "Already matches" if cell[9] == "match" else
-                         "Matches older spec" if old_match else "Matches neither"])
-    if sum(len(r) == 13 for r in rows) != 77:
+                         "Matches older spec" if old_match else "Matches neither", ka[8]])
+    if sum(len(r) == 14 for r in rows) != 77:
         raise ValueError("Incomplete CR0008 evidence")
     return rows
 
@@ -170,7 +173,7 @@ footer p{max-width:90ch}
 </section>
 <section id="impact" class="panel" style="margin-top:20px">
 <strong>RELEASE IMPACT &nbsp; / &nbsp; TR 38.811 · Table 6.7.2-4a</strong>
-<h2>Would an edition check alone catch the discrepancy?</h2>
+<h2>Wrong edition or wrong band?</h2>
 <p><a href="https://www.3gpp.org/ftp/TSG_RAN/TSG_RAN/TSGR_89e/Docs/RP-201957.zip">CR0008</a> changed 77 Urban NLOS S-band correlations between <a href="https://www.3gpp.org/ftp/Specs/archive/38_series/38.811/38811-f30.zip">v15.3.0</a> and v15.4.0. Follow each changed coordinate through both ns-3 revisions.</p>
 <p id="diagnosis"></p>
 <div class="toolbar"><label>Baseline classification<select id="impact-filter"><option value="">All changes</option><option>Matches neither</option><option>Matches older spec</option><option>Already matches</option></select></label>
@@ -237,16 +240,16 @@ function render() {
 }
 document.querySelectorAll('input, select').forEach(control => control.addEventListener('change', render));
 render();
-const changes = rows.filter(r=>r.length===13);
-const headings = ['Elevation (deg)','Pair','v15.3.0','v15.4.0','Baseline','Proposed','Baseline classification'];
+const changes = rows.filter(r=>r.length===14);
+const headings = ['Elevation (deg)','Pair','S v15.3.0','S v15.4.0','Baseline','Ka v15.4.0','Proposed','Baseline classification'];
 const total = name => changes.filter(r=>r[12]===name).length;
-get('diagnosis').textContent = total('Already matches')+' baseline values already match the correction. '+total('Matches older spec')+' match the older value. '+total('Matches neither')+' match neither edition. For those, check the band selection before attributing the difference to an outdated spec.';
+get('diagnosis').textContent = total('Already matches')+' baseline values already match the correction. '+total('Matches older spec')+' match the older value. '+total('Matches neither')+' match neither S-band edition. Every one of those values matches the Ka-band column in Table 6.7.2-4b. Check the band selection first.';
 for(const title of headings) {
   const th=document.createElement('th'); th.textContent=title; get('impact-head').append(th);
 }
 function selectedChanges(){
   return changes.filter(r=>!get('impact-filter').value || get('impact-filter').value===r[12])
-    .map(r=>[r[3],r[5],r[11],r[8],r[6],r[7],r[12]]);
+    .map(r=>[r[3],r[5],r[11],r[8],r[6],r[13],r[7],r[12]]);
 }
 function showChanges(){
   const body=get('impact-body'); body.replaceChildren();
