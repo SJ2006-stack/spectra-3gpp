@@ -1,7 +1,12 @@
 PY=$(CURDIR)/spectra-v2/.venv/bin/python
-.PHONY: setup verify eval test
+.PHONY: setup verify eval test audit
 setup:
 	$(MAKE) -C spectra-v2 setup
+audit: eval-python
+	@echo "AUDIT: score the bundled coherence-bandwidth sample against recorded cells"
+	cd spectra-v2 && "$(PY)" review_audit.py
+	cd spectra-v2 && "$(PY)" audit_csv.py ../examples/coherence-bandwidth.csv
+	cd spectra-v2 && "$(PY)" audit_csv.py docs/synthetic-input.csv
 verify:
 	"$(PY)" evidence/dependency/run.py --replay
 	$(MAKE) -C spectra-v2 verify-editions
@@ -14,7 +19,7 @@ verify:
 	$(MAKE) -C spectra-v2 verify PY="$(PY)"
 	cd spectra-v2 && "$(PY)" full_stats.py ../spectra/results/answers.jsonl
 	cd spectra-v2 && "$(PY)" full_stats.py results/answers.jsonl | diff -u docs/v2-complete.json -
-test:
+test: eval-python
 	"$(PY)" -m pytest -q evidence/dependency/test_flat.py
 	$(MAKE) -C spectra test PY="$(PY)"
 	$(MAKE) -C spectra-v2 test PY="$(PY)"
