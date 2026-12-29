@@ -84,23 +84,16 @@ The same command then scores the 32-row synthetic sheet in `spectra-v2/docs/synt
 
 ## Quickstart
 
-Requires Python 3.12 and Make. `uv` is used when present. Node.js 22 or later is required for `make test`. No Gemini key, HydraDB container, or paid API is required for the commands below.
+Requires Make, Python 3.12 and [uv](https://docs.astral.sh/uv/getting-started/installation/). Node.js 22 or later is required for `make test`. No Gemini key, HydraDB container, or paid API is required for the commands below.
 
 ```sh
+curl -LsSf https://astral.sh/uv/install.sh | sh
 git clone https://github.com/SJ2006-stack/spectra-3gpp.git
 cd spectra-3gpp
 make audit
 make eval LIVE=0
 make test
 ```
-
-Install `uv` first if you want the documented installer path:
-
-```sh
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-If `uv` is absent, setup falls back to `python3.12 -m venv` and `pip`.
 
 | Root command | Purpose | Keys |
 |---|---|---|

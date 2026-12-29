@@ -3,13 +3,9 @@ PY=.venv/bin/python
 setup: setup-python web
 .PHONY: setup-python
 setup-python:
-	@if command -v uv >/dev/null 2>&1; then \
-		uv venv --allow-existing --python 3.12 .venv; \
-		uv pip install --python .venv/bin/python -r requirements.txt; \
-	else \
-		python3.12 -m venv .venv; \
-		.venv/bin/python -m pip install -r requirements.txt; \
-	fi
+	@command -v uv >/dev/null 2>&1 || (echo 'Install uv first: https://docs.astral.sh/uv/getting-started/installation/' && exit 1)
+	uv venv --allow-existing --python 3.12 .venv
+	uv pip install --python .venv/bin/python -r requirements.txt
 web:
 	cd web && npm ci && npm run build
 index:
