@@ -1,22 +1,112 @@
-# SPECTRA · Check wireless simulations against 3GPP reports
+# SPECTRA: audit 3GPP simulation inputs against published table cells
 
-[**Open guided demo**](https://spectra-live.shrianshjaiswal.me/) · [60-second video](https://sj2006-stack.github.io/spectra-3gpp/walkthrough.mp4) · [Architecture](ARCHITECTURE.md) · [Run the benchmark](#run-the-submission-from-the-repository-root) · [Pilot](https://sj2006-stack.github.io/spectra-3gpp/pilot.html)
+SPECTRA checks proposed wireless simulation inputs against 3GPP reports. A value can appear in the right table and still fail review when the edition, configuration column, or deciding condition is wrong. Each check returns a recorded source cell, a graph path, and a pass, fail, or unresolved decision. An engineer still inspects the original table before sign-off.
 
-**120 kHz is a real value in the right table. It still fails this review.** The engineer selected configuration 2, which requires 300 kHz. SPECTRA shows the two columns side by side and blocks approval until the input matches. [Inspect the source row](https://spectra-live.shrianshjaiswal.me/#review).
+[Guided demo](https://spectra-live.shrianshjaiswal.me/) · [Architecture](ARCHITECTURE.md) · [Quickstart](#quickstart) · [V2 results](#v2-results)
+
+**120 kHz is a real value in the right table. It still fails this review.** Configuration type 2 requires 300 kHz. SPECTRA shows the two columns side by side and withholds approval until the input matches.
 
 SPECTRA uses SelfGraph to organize facts from telecom reports and HydraDB to follow references between sections, tables and cells.
 
-## Start here
+## What it audits
 
-| Time | What to do | What to look for |
+| Input | Source of truth | Check |
 |---|---|---|
-| 15 seconds | [Try the demo](https://spectra-live.shrianshjaiswal.me/) and select **v19.1.0** | The proposed value stays at 0.0352. The published value changes to 0.2397. |
-| 30 seconds | Choose **Trace the graph → With graph** | Table 7.5-4 moves from fourth to third. Gemini can now cite the answer, **1.178**. |
-| 60 seconds | Choose **See results** or [compare any test question](https://sj2006-stack.github.io/spectra-3gpp/compare.html) | Compare four methods using the same text, model and three-excerpt limit. |
+| Proposed coherence-bandwidth rows for TR 38.811 Release 15, Table 7.3.5.1.1-1 | Recorded HydraDB paths in `spectra-v2/frozen/batch-paths.json`, rechecked against the bundled table hash, row, column and value | CSV audit: `supported`, `contradicted`, or `unresolved` |
+| Three curated review proposals for the same table | Recorded paths in `spectra-v2/frozen/review-paths.json` | Review Desk: `match`, `conflict`, or `ambiguous`. Approval stays disabled unless the status is `match` |
+| Edition-specific cell lookups for TR 38.811 and TR 38.901 | Official document extracts in `evidence/release-test/` | Deterministic lookup: `single`, `ambiguous`, `unresolved`, or `unsupported` |
+| Simulator source values against published tables | Recorded ns-3 comparison in `evidence/ns3-official/` | Cell equality at published precision. This is a source audit, not a simulation run |
+| Telco-DPR questions and recorded reader traces | Frozen V2 traces in `spectra-v2/results/` | Retrieval hit in the top three excerpts, strict exact match, and exact match with the cited source |
 
-The website replays recorded evidence. [Backup demo](https://sj2006-stack.github.io/spectra-3gpp/?demo=guided) · [Workspace tour](spectra-v2/DEMO.md) · [Follow one request through the code](ARCHITECTURE.md#follow-one-question)
+The CSV and Review Desk checks cover eight recorded cells: SCS 15, 30, 60 and 120 kHz, each with configuration type 1 and type 2. Other releases stay unresolved.
 
-**Quick verification** · Run `make eval LIVE=0` from the repository root. No API key or Docker required. [Setup and fresh inference](#run-the-submission-from-the-repository-root)
+## How a check decides pass or fail
+
+**CSV audit** (`spectra-v2/audit_csv.py`, same rules as the browser checker in `spectra-v2/web/src/batchLogic.ts`):
+
+1. Load the eight recorded cells and reject the archive if a path, coordinate, value, release or table hash does not match the bundled source.
+2. Accept only Release 15. Any other release is `unresolved`.
+3. If configuration type 1 or 2 is missing and both columns exist for that SCS, the row is `unresolved` and both candidate values are listed.
+4. If SCS or bandwidth is not a positive number, or no unique cell matches, the row is `unresolved`.
+5. If the proposed bandwidth equals the unique verified cell, the row is `supported`. Otherwise it is `contradicted`.
+
+**Review Desk** (`spectra-v2/review_desk.py`):
+
+1. Recheck each recorded graph path against the source table. A damaged path raises an error and produces no approval.
+2. `match` when the proposal equals the unique cell. `conflict` when a unique cell exists and the proposal differs. `ambiguous` when the configuration type is missing.
+3. Approval is enabled only for `match`. A reviewer still has to record the decision.
+
+**Edition lookup** (`evidence/release-test/lookup.py`): a pinned version with one remaining value is `single`. Distinct values for a release-only request are `ambiguous`. No remaining value is `unresolved`. An unsupported question form is `unsupported`.
+
+**Answer eval** (`spectra-v2/full_stats.py`): a labeled question is exact when the reader status is `ok` and the normalized answer equals the gold string. It is verified when that exact answer also cites the gold source passage. Blank gold labels are excluded. Failures and abstentions count as incorrect.
+
+## Example output
+
+From a fresh environment, `make audit` scores the bundled sample with no API key and no Docker:
+
+```
+AUDIT: score the bundled coherence-bandwidth sample against recorded cells
+{
+  "sample_decisions": 3,
+  "blocked_approvals": 2,
+  "blocked_by_reason": {
+    "conflict": 1,
+    "missing_condition": 1
+  },
+  "decisions": [
+    {
+      "id": "A01",
+      "status": "conflict",
+      "approval_enabled": false
+    },
+    {
+      "id": "A02",
+      "status": "match",
+      "approval_enabled": true
+    },
+    {
+      "id": "A03",
+      "status": "ambiguous",
+      "approval_enabled": false
+    }
+  ]
+}
+3GPP TR 38.811 · Release 15 · Table 7.3.5.1.1-1
+3 rows: 1 supported, 1 contradicted, 1 unresolved
+A01: contradicted. The verified cell gives 300 kHz.
+A02: supported. Bandwidth matches the verified cell.
+A03: unresolved. Specify the configuration. Type 1 → 120 kHz · Type 2 → 300 kHz
+```
+
+The same command then scores the 32-row synthetic sheet in `spectra-v2/docs/synthetic-input.csv`: 8 supported, 8 contradicted, 16 unresolved. Those 32 rows are deterministic regression cases, not a field study.
+
+`make eval LIVE=0` rescoring of the published V2 traces currently reports `methods.graph.exact` **185** and `methods.vector.exact` **103**. Those figures come from the archived run, not from a new model call.
+
+## Quickstart
+
+Requires Make, Python 3.12 and [uv](https://docs.astral.sh/uv/getting-started/installation/). Node.js 22 or later is required for `make test`. No Gemini key, HydraDB container, or paid API is required for the commands below.
+
+```sh
+curl -LsSf https://astral.sh/uv/install.sh | sh
+git clone https://github.com/SJ2006-stack/spectra-3gpp.git
+cd spectra-3gpp
+make audit
+make eval LIVE=0
+make test
+```
+
+| Root command | Purpose | Keys |
+|---|---|---|
+| `make audit` | Score the bundled review sample and CSV sheets against recorded cells | None |
+| `make eval LIVE=0` | Rescore 2,092 recorded V2 responses and the saved ns-3 source audit | None |
+| `make test` | Run the repository unit tests | None. Node.js 22+ for the Review Desk UI agreement test |
+| `make eval LIVE=1` | Fresh V2 inference after the archive score | `GEMINI_KEY_FILE` and Docker |
+
+**Plain `make eval` chooses the mode from your environment.** It replays the archive when `GEMINI_KEY_FILE` is unset. Use `LIVE=0` to guarantee a free replay.
+
+**Fresh inference costs money.** With Docker running and `GEMINI_KEY_FILE` set to a private key file outside the repository, `make eval LIVE=1` builds the HydraDB index and runs 523 questions across four methods using Gemini 3.5 Flash-Lite. It writes new traces to `spectra-v2/rerun-523/` and computes a separate live report. Allow quota for 2,092 reader requests plus retries. New model outputs and timings can vary. Run from a clean checkout to avoid overwriting an existing rerun. V1 and V2 share Docker ports and a container name, so use separate live environments.
+
+`make setup && make verify` replays supplemental studies and frozen hashes, including the historical 245-question checkpoint. Setup also needs Node.js 22+ and npm.
 
 ## V2 results
 
@@ -59,22 +149,11 @@ Our [separate source-code audit](evidence/ns3-official/REPORT.md) compared four 
 
 ## Run the submission from the repository root
 
-With Make, uv and Python 3.12 installed, run these commands in a terminal.
-
-```sh
-git clone https://github.com/SJ2006-stack/spectra-3gpp.git
-cd spectra-3gpp
-make eval LIVE=0
-```
-
-This installs the Python dependencies and scores 2,092 recorded responses. Check `methods.graph.exact` for **185** and `methods.vector.exact` for **103**. The report recomputes averages from historical timings and estimated model costs. It also checks citations, retrieval comparisons and saved simulator audit counts.
-
-**Plain `make eval` chooses the mode from your environment.** It replays the archive when `GEMINI_KEY_FILE` is unset. Use `LIVE=0` to guarantee a free replay.
-
-**Fresh inference costs money.** With Docker running and `GEMINI_KEY_FILE` set to a private key file outside the repository, the same `make eval` command additionally builds the HydraDB index and runs 523 questions across four methods using Gemini 3.5 Flash-Lite. It writes new traces to `spectra-v2/rerun-523/` and computes a separate live report. Allow quota for 2,092 reader requests plus retries. New model outputs and timings can vary. Run from a clean checkout to avoid overwriting an existing rerun. V1 and V2 share Docker ports and a container name, so use separate live environments.
+The archive replay is the same `make eval LIVE=0` command in [Quickstart](#quickstart). Check `methods.graph.exact` for **185** and `methods.vector.exact` for **103**. The report recomputes averages from historical timings and estimated model costs. It also checks citations, retrieval comparisons and saved simulator audit counts.
 
 | Root command | Purpose |
 |---|---|
+| `make audit` | Score bundled inputs against recorded cells |
 | `make eval LIVE=0` | Force archive-only scoring even with a key set |
 | `make eval LIVE=1` | Require a key and run fresh V2 inference after scoring the archive |
 | `make eval VERSION=v1` | Use the earlier reader, with the same key selection rules |

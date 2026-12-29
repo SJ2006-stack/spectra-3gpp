@@ -3,6 +3,7 @@ PY=.venv/bin/python
 setup: setup-python web
 .PHONY: setup-python
 setup-python:
+	@command -v uv >/dev/null 2>&1 || (echo 'Install uv first: https://docs.astral.sh/uv/getting-started/installation/' && exit 1)
 	uv venv --allow-existing --python 3.12 .venv
 	uv pip install --python .venv/bin/python -r requirements.txt
 web:

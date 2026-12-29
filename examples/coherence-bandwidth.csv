@@ -1,0 +1,4 @@
+id,release,scs_khz,configuration,bandwidth_khz
+A01,15,60,2,120
+A02,15,30,1,60
+A03,15,60,,120
